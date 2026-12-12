@@ -1,10 +1,11 @@
+
 ---
 title: "Projects"
 ---
 
-Here are a few projects that highlight my experience across business intelligence, data analytics, machine learning, and AI. Click on a project to learn more about the methods, analysis, and results.
+Here are a few projects that highlight my experience across business intelligence, data analytics, cloud computing, machine learning, and AI. Click on a project to learn more about the methods, analysis, and results.
 
-::: {.grid}
+:::: {.grid}
 
 ::: {.g-col-12 .g-col-md-4 .project-card}
 
@@ -54,29 +55,20 @@ Python • FastAPI • Gemini API • ChromaDB • Streamlit • RAG • NLP
 
 :::
 
+::: {.g-col-12 .g-col-md-4 .project-card}
 
-## Data Science Career Market Analytics | AWS & PySpark
+### Data Science Career Market Analytics
 
-**Boston University | Graduate Cloud Computing Project**
+**Cloud Computing & Machine Learning**
 
-An end-to-end cloud analytics project analyzing 760 Data Scientist job postings using AWS, PySpark, exploratory data analysis, skill gap assessment, and K-Means clustering to identify market trends and develop actionable career recommendations.
+Collaborative graduate project analyzing 760 Data Scientist job postings using AWS, PySpark, exploratory data analysis, skill gap assessment, and K-Means clustering to identify labor market trends and develop actionable career recommendations.
 
-<div class="project-tech">
-<span>AWS</span>
-<span>Amazon EC2</span>
-<span>Python</span>
-<span>PySpark</span>
-<span>Apache Spark</span>
-<span>Parquet</span>
-<span>Scikit-learn</span>
-<span>Machine Learning</span>
+<div class="project-tools">
+AWS • Amazon EC2 • Python • PySpark • Apache Spark • Parquet • Scikit-learn • K-Means • Quarto
+</div>
 
-**Status:** Completed
-
-[View Project](projects/career-analytics.qmd){.btn .btn-outline-primary}
-
-[Live Website](https://rs-nayak.github.io/ad688-career-evaluation-group5/){.btn .btn-outline-primary target="_blank"}
-
-[GitHub](https://github.com/rs-nayak/ad688-career-evaluation-group5){.btn .btn-outline-primary target="_blank"}
+[View Project →](projects/career-analytics.qmd){.project-link}
 
 :::
+
+::::

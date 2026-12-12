@@ -25,5 +25,8 @@
   },
   "projects.qmd": {
     "projects.html": "f689a0fe"
+  },
+  "projects/career-analytics.qmd": {
+    "career-analytics.html": "22cb79d5"
   }
 }

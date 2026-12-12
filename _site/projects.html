@@ -162,21 +162,31 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <p><a href="./projects/airbnb-zurich.html" class="project-link">View Project →</a></p>
 </section>
-<section id="retrieval-augmented-generation-rag" class="level3 g-col-12 g-col-md-4 project-card">
-<h3 class="anchored" data-anchor-id="retrieval-augmented-generation-rag">Retrieval-Augmented Generation (RAG)</h3>
-<div class="project-status">
-<p><span class="status-dot"></span> In Progress</p>
-</div>
+<section id="skinsense-ai-retrieval-augmented-generation-rag" class="level3 g-col-12 g-col-md-4 project-card">
+<h3 class="anchored" data-anchor-id="skinsense-ai-retrieval-augmented-generation-rag">SkinSense AI | Retrieval-Augmented Generation (RAG)</h3>
 <p><strong>AI Engineering</strong></p>
-<p>Currently developing a RAG system that combines document retrieval, vector search, and large language models to generate responses grounded in relevant source information.</p>
+<p>An end-to-end AI-powered skincare assistant leveraging semantic search, vector databases, and large language models to deliver context-grounded answers with source attribution through an interactive chatbot.</p>
 <div class="project-tools">
-<p>Python • FastAPI • LLMs • Embeddings • Vector Search • RAG • NLP</p>
+<p>Python • FastAPI • Gemini API • ChromaDB • Streamlit • RAG • NLP</p>
 </div>
 <p><a href="./projects/rag-system.html" class="project-link">View Project →</a></p>
 </section>
+<section id="data-science-career-market-analytics-aws-pyspark" class="level2">
+<h2 class="anchored" data-anchor-id="data-science-career-market-analytics-aws-pyspark">Data Science Career Market Analytics | AWS &amp; PySpark</h2>
+<p><strong>Boston University | Graduate Cloud Computing Project</strong></p>
+<p>An end-to-end cloud analytics project analyzing 760 Data Scientist job postings using AWS, PySpark, exploratory data analysis, skill gap assessment, and K-Means clustering to identify market trends and develop actionable career recommendations.</p>
+<div class="project-tech">
+<p><span>AWS</span> <span>Amazon EC2</span> <span>Python</span> <span>PySpark</span> <span>Apache Spark</span> <span>Parquet</span> <span>Scikit-learn</span> <span>Machine Learning</span></p>
+<p><strong>Status:</strong> Completed</p>
+<p><a href="./projects/career-analytics.html" class="btn btn-outline-primary">View Project</a></p>
+<p><a href="https://rs-nayak.github.io/ad688-career-evaluation-group5/" class="btn btn-outline-primary" target="_blank">Live Website</a></p>
+<p><a href="https://github.com/rs-nayak/ad688-career-evaluation-group5" class="btn btn-outline-primary" target="_blank">GitHub</a></p>
+<p>:::</p>
+
+
 </div>
-
-
+</section>
+</div>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -252,7 +262,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/rs-nayak\.github\.io\/");
+        var filterRegex = new RegExp('/' + window.location.host + '/');
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
