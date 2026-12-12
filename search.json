@@ -1,257 +1,5 @@
 [
   {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
-    "section": "",
-    "text": "Thanks for visiting my portfolio! I’m always happy to connect with people in analytics, technology, and related fields.\nWhether you’d like to discuss an opportunity, a project, or just connect, feel free to reach out.\n\n\nEmail\nrsnayak@bu.edu\nGitHub\nView my GitHub!"
-  },
-  {
-    "objectID": "contact.html#contact-me",
-    "href": "contact.html#contact-me",
-    "title": "Contact",
-    "section": "",
-    "text": "Email\nrsnayak@bu.edu\nGitHub\nView my GitHub!"
-  },
-  {
-    "objectID": "projects/career-analytics.html",
-    "href": "projects/career-analytics.html",
-    "title": "Data Science Career Market Analytics | AWS & PySpark",
-    "section": "",
-    "text": "← Back to Projects\nCloud Computing & Machine Learning Project | Boston University — AD688\nStatus: Completed\nProject Type: Collaborative Graduate Academic Project\nTeam: Richa Nayak, Benjamin Nagle, James Lillis, Victoria Loukas\nView Live Project\nView GitHub Repository"
-  },
-  {
-    "objectID": "projects/career-analytics.html#project-overview",
-    "href": "projects/career-analytics.html#project-overview",
-    "title": "Data Science Career Market Analytics | AWS & PySpark",
-    "section": "Project Overview",
-    "text": "Project Overview\nThis project explores career opportunities for Data Scientists within the Scientific Research and Development Services industry (NAICS 5417) using real-world labor market data from the Boston University MET Career Compass dataset.\nAs part of a four-person graduate project team, I worked on an end-to-end analytics workflow combining cloud computing, data engineering, exploratory data analysis, skill gap evaluation, and unsupervised machine learning.\nThe project translates raw job-posting data into actionable insights that help students, early-career professionals, and career transitioners understand employer expectations, identify technical skill gaps, and make informed career decisions.\nOur final deliverable was a publicly accessible analytics website developed using Quarto, supported by a documented GitHub repository."
-  },
-  {
-    "objectID": "projects/career-analytics.html#project-at-a-glance",
-    "href": "projects/career-analytics.html#project-at-a-glance",
-    "title": "Data Science Career Market Analytics | AWS & PySpark",
-    "section": "Project at a Glance",
-    "text": "Project at a Glance\n\n\n\nMetric\nResult\n\n\n\n\nJob postings analyzed\n760\n\n\nAnalytical variables\n27\n\n\nDuplicate records removed\n190\n\n\nMedian advertised salary midpoint\n$187,675\n\n\nRemote or hybrid opportunities\n320\n\n\nMachine learning segments\n5\n\n\nClustering silhouette score\n0.40"
-  },
-  {
-    "objectID": "projects/career-analytics.html#business-problem",
-    "href": "projects/career-analytics.html#business-problem",
-    "title": "Data Science Career Market Analytics | AWS & PySpark",
-    "section": "Business Problem",
-    "text": "Business Problem\nThe technical requirements for Data Scientist positions vary significantly across employers, industries, experience levels, and job responsibilities.\nJob seekers often face uncertainty about which technical skills to prioritize, what salary ranges to expect, and which types of opportunities align with their qualifications.\nOur project addressed the following central research question:\nWhat skills are most in demand for Data Scientists within Scientific Research and Development Services?\nTo answer this question, we evaluated:\n\nTechnical and software skill requirements.\nSalary distributions and compensation expectations.\nGeographic concentration of job opportunities.\nExperience and education requirements.\nRemote, hybrid, and onsite work arrangements.\nHiring employers and related job titles.\nSkill gaps between current capabilities and market demand."
-  },
-  {
-    "objectID": "projects/career-analytics.html#cloud-computing-and-technical-workflow",
-    "href": "projects/career-analytics.html#cloud-computing-and-technical-workflow",
-    "title": "Data Science Career Market Analytics | AWS & PySpark",
-    "section": "Cloud Computing and Technical Workflow",
-    "text": "Cloud Computing and Technical Workflow\nWe leveraged Amazon EC2 (Elastic Compute Cloud) to establish a cloud-based computing environment for data processing and analytics.\nUsing PySpark within the AWS environment, we processed raw Parquet files, performed data cleaning and transformations, and prepared structured datasets for exploratory analysis and machine learning.\nThe overall workflow followed:\nAWS EC2 → PySpark → Parquet Data Processing → Data Cleaning → Feature Engineering → Exploratory Analysis → Machine Learning → Quarto Website"
-  },
-  {
-    "objectID": "projects/career-analytics.html#data-source",
-    "href": "projects/career-analytics.html#data-source",
-    "title": "Data Science Career Market Analytics | AWS & PySpark",
-    "section": "Data Source",
-    "text": "Data Source\nThe project utilized the MET Career Compass 2026 job-posting dataset provided by Boston University Metropolitan College.\nThe source data was supplied in Apache Parquet format and contained structured information about job advertisements, employers, compensation, location, technical skills, education, and experience requirements.\n\n\n\nComponent\nSelection\n\n\n\n\nIndustry\nScientific Research and Development Services\n\n\nNAICS code\n5417\n\n\nO*NET occupation\nData Scientists\n\n\nAnalysis period\nJanuary 6 – August 23, 2026\n\n\nFinal dataset\n760 postings\n\n\nAnalytical variables\n27\n\n\nSource file format\nApache Parquet\n\n\n\nRather than filtering exclusively by job title, we used the O*NET occupational classification to capture related positions such as Machine Learning Engineer, AI Engineer, and Machine Learning Research Engineer."
-  },
-  {
-    "objectID": "projects/career-analytics.html#data-engineering-and-preparation",
-    "href": "projects/career-analytics.html#data-engineering-and-preparation",
-    "title": "Data Science Career Market Analytics | AWS & PySpark",
-    "section": "Data Engineering and Preparation",
-    "text": "Data Engineering and Preparation\n\n1. Data Ingestion and Filtering\nWe processed the raw Parquet files using PySpark and applied industry, occupation, and date filters to create a focused analytical dataset.\nThe data preparation workflow reduced the initial filtered dataset as follows:\n\n\n\nProcessing Stage\nRecords\n\n\n\n\nInitial industry and occupation filter\n1,120\n\n\nAfter duplicate removal\n930\n\n\nFinal 2026 analytical dataset\n760\n\n\n\nPotential duplicate advertisements were identified using posting-level characteristics, including employer, job title, location, posting date, and salary information.\n\n\n2. Data Cleaning\nWe implemented several data cleaning and transformation procedures:\n\nRemoved duplicate job advertisements.\nStandardized inconsistent categorical values.\nCorrected identifiable city and state formatting inconsistencies.\nConverted salary and experience fields into numerical formats.\nRetained missing information without making unsupported assumptions.\nStandardized education and work arrangement categories.\nFlagged potential salary outliers using the interquartile range method.\n\nThese procedures improved consistency while preserving useful information from incomplete job postings.\n\n\n3. Salary Standardization\nJob postings reported compensation using different pay periods, making direct comparisons difficult.\nWe standardized reported compensation to an annual basis and calculated annual salary midpoints for usable salary ranges.\nPotential extreme values were flagged rather than automatically removed.\nMissing salary information was not imputed, ensuring that compensation findings reflected actual reported values.\n\n\n4. Feature Engineering\nWe prepared analytical features to support market analysis and machine learning, including:\n\nAnnual salary midpoint.\nMinimum experience requirements.\nStandardized experience categories.\nStandardized work arrangements.\nCleaned geographic fields.\nTechnical and software skill information.\nNumber of listed skills.\nNumber of listed software skills.\n\n\n\n5. Analytical Dataset\nThe final cleaned dataset contained 760 job postings and 27 variables.\nWe exported the analytical dataset and accompanying data dictionary to:\n\noutput/career_market_panel.csv\noutput/data_dictionary.csv\n\nThese files provided a consistent foundation for the subsequent analytical stages."
-  },
-  {
-    "objectID": "projects/career-analytics.html#exploratory-data-analysis",
-    "href": "projects/career-analytics.html#exploratory-data-analysis",
-    "title": "Data Science Career Market Analytics | AWS & PySpark",
-    "section": "Exploratory Data Analysis",
-    "text": "Exploratory Data Analysis\nWe conducted exploratory data analysis to establish a baseline understanding of the selected Data Scientist labor market.\n\nSalary Analysis\nAmong the 240 postings with usable compensation information:\n\n\n\nSalary Metric\nResult\n\n\n\n\nMedian annual salary midpoint\n$187,675\n\n\nMean annual salary midpoint\n$195,417\n\n\nSalary data coverage\n31.6%\n\n\n\nSalary distributions were examined using descriptive statistics and box plots to understand compensation variability and identify potential outliers.\nBecause only 31.6% of postings contained usable salary information, these figures represent salary-reporting postings rather than the entire labor market.\n\n\nGeographic Analysis\nCalifornia had the largest number of postings among identifiable states, followed by New York and Virginia.\n\n\n\nState\nJob Postings\n\n\n\n\nCalifornia\n136\n\n\nNew York\n75\n\n\nVirginia\n37\n\n\n\nGeographic analysis helped identify potential hiring hubs, although incomplete location information limited the conclusions that could be drawn.\n\n\nWork Arrangement Analysis\nWe standardized work arrangements into four categories.\n\n\n\nWork Arrangement\nJob Postings\n\n\n\n\nRemote\n150\n\n\nHybrid\n170\n\n\nOnsite\n51\n\n\nUnknown\n389\n\n\n\nA total of 320 postings explicitly offered remote or hybrid work.\nThis represents approximately 86.3% of postings with a known work arrangement.\n\n\nEmployer and Job Title Analysis\nWe examined hiring activity across employers and related job titles.\nAmazon was the most frequently identified employer in the dataset, with 55 postings.\nThe occupational classification also included related roles such as:\n\nData Scientist.\nMachine Learning Engineer.\nSenior Data Scientist.\nAI Engineer.\nMachine Learning Research Engineer.\nAgentic AI Engineer.\n\nThis demonstrated the importance of exploring related job titles rather than limiting a job search to one specific position name."
-  },
-  {
-    "objectID": "projects/career-analytics.html#technical-skill-demand-analysis",
-    "href": "projects/career-analytics.html#technical-skill-demand-analysis",
-    "title": "Data Science Career Market Analytics | AWS & PySpark",
-    "section": "Technical Skill Demand Analysis",
-    "text": "Technical Skill Demand Analysis\nA central objective of the project was identifying the technical skills employers most frequently requested.\nWe examined skill information across the cleaned job-posting dataset and identified Python, Machine Learning, and SQL as the leading skill priorities.\nAdditional skills examined included:\n\nTensorFlow.\nStatistics.\nDeep Learning.\nData Pipelines.\nTableau.\nDatabricks.\nKubernetes.\nPower BI.\nCloud Computing.\n\nPython appeared in 416 postings, making it the most frequently identified skill in the market analysis.\nThe results demonstrate the importance of combining foundational programming and analytical capabilities with machine learning and complementary technical tools."
-  },
-  {
-    "objectID": "projects/career-analytics.html#skill-gap-analysis",
-    "href": "projects/career-analytics.html#skill-gap-analysis",
-    "title": "Data Science Career Market Analytics | AWS & PySpark",
-    "section": "Skill Gap Analysis",
-    "text": "Skill Gap Analysis\nWe developed a skill gap analysis to compare our team’s self-assessed technical capabilities against observed market demand.\nThe analysis involved:\n\nIdentifying frequently requested technical skills.\nAssessing current team proficiency using a standardized rating scale.\nConstructing a market-demand-based skill benchmark.\nComparing current proficiency with the benchmark.\nIdentifying priority areas for professional development.\n\n\n\n\nSkill\nAverage Team Skill Gap\n\n\n\n\nMachine Learning\n2.6\n\n\nPython\n2.0\n\n\nSQL\n0.4\n\n\nTensorFlow\n0.1\n\n\n\nMachine Learning and Python emerged as the largest development priorities.\nWe used heatmaps and comparative visualizations to communicate skill differences and develop targeted learning recommendations.\nThe market benchmark was a project-defined prioritization measure rather than a directly observed employer proficiency requirement."
-  },
-  {
-    "objectID": "projects/career-analytics.html#machine-learning-and-career-segmentation",
-    "href": "projects/career-analytics.html#machine-learning-and-career-segmentation",
-    "title": "Data Science Career Market Analytics | AWS & PySpark",
-    "section": "Machine Learning and Career Segmentation",
-    "text": "Machine Learning and Career Segmentation\n\nObjective\nBeyond descriptive analysis, we applied unsupervised machine learning to identify groups of job postings with similar characteristics.\nThe goal was to uncover meaningful career segments that could help job seekers evaluate opportunities based on experience requirements, technical expectations, and work arrangements.\n\n\nK-Means Clustering\nWe implemented K-Means clustering using Scikit-learn.\nThe clustering features included:\n\nMinimum years of experience.\nNumber of listed technical skills.\nNumber of listed software skills.\nWork arrangement.\n\nK-Means groups observations based on similarities in their feature values, allowing patterns to emerge without requiring predefined target labels.\n\n\nPrincipal Component Analysis\nPrincipal Component Analysis (PCA) was used to visualize the resulting clusters in a lower-dimensional representation.\nThis helped communicate the structure of the job segments and examine their separation visually.\n\n\nModel Evaluation\n\n\n\nModel Component\nResult\n\n\n\n\nAlgorithm\nK-Means\n\n\nLearning approach\nUnsupervised learning\n\n\nNumber of clusters\n5\n\n\nVisualization method\nPCA\n\n\nEvaluation metric\nSilhouette score\n\n\nSilhouette score\n0.40\n\n\n\nThe silhouette score indicates moderate separation between the resulting clusters, suggesting that the segments capture meaningful patterns while retaining some overlap.\nThe model was used for exploratory segmentation rather than predicting future salaries or hiring outcomes."
-  },
-  {
-    "objectID": "projects/career-analytics.html#career-segmentation-results",
-    "href": "projects/career-analytics.html#career-segmentation-results",
-    "title": "Data Science Career Market Analytics | AWS & PySpark",
-    "section": "Career Segmentation Results",
-    "text": "Career Segmentation Results\nThe clustering analysis identified five job-market segments.\n\n\n\nSegment\nPostings\nWork Arrangement\nMedian Salary\n\n\n\n\n1\n261\nNot specified\n$200,000\n\n\n2\n170\nHybrid\n$186,125\n\n\n3\n150\nRemote\n$187,000\n\n\n4\n128\nNot specified\n$200,500\n\n\n5\n51\nOnsite\n$126,325\n\n\n\nThe segments were further evaluated using salary distributions and experience requirements.\nKey observations included:\n\nSegment 1 had a median minimum experience requirement of zero years, making it a potentially accessible starting point for early-career applicants.\nSegment 3 represented 150 remote opportunities with a median advertised salary midpoint of approximately $187,000.\nSegment 5 represented onsite opportunities and had the lowest median advertised salary midpoint.\n\nSalary comparisons are based on postings with usable compensation information within each segment.\nThese findings illustrate how machine learning can supplement traditional market analysis by identifying groups of opportunities with similar characteristics."
-  },
-  {
-    "objectID": "projects/career-analytics.html#business-and-career-recommendations",
-    "href": "projects/career-analytics.html#business-and-career-recommendations",
-    "title": "Data Science Career Market Analytics | AWS & PySpark",
-    "section": "Business and Career Recommendations",
-    "text": "Business and Career Recommendations\nWe translated our analytical findings into practical recommendations for students and job seekers.\n\nPrioritize Foundational Technical Skills\nFocus on Python, Machine Learning, and SQL before expanding into specialized frameworks and complementary technologies.\n\n\nExplore Related Career Pathways\nConsider related job titles such as Machine Learning Engineer and AI Engineer rather than searching exclusively for Data Scientist positions.\n\n\nEvaluate Early-Career Opportunities\nReview positions with limited or zero minimum experience requirements and assess the full job description before deciding whether to apply.\n\n\nConsider Flexible Work Arrangements\nExplore remote and hybrid opportunities to broaden the potential job market.\n\n\nDevelop Targeted Learning Plans\nUse observed skill demand and individual proficiency assessments to identify professional development priorities.\n\n\nResearch Compensation Carefully\nUse advertised salary distributions as reference points while accounting for location, experience, job responsibilities, and incomplete salary coverage."
-  },
-  {
-    "objectID": "projects/career-analytics.html#analytics-website-and-project-deliverables",
-    "href": "projects/career-analytics.html#analytics-website-and-project-deliverables",
-    "title": "Data Science Career Market Analytics | AWS & PySpark",
-    "section": "Analytics Website and Project Deliverables",
-    "text": "Analytics Website and Project Deliverables\nOur team developed a multi-page Quarto website to communicate the complete analytical workflow and findings.\nThe website includes:\n\nProject introduction and research scope.\nData preparation methodology.\nExploratory data analysis.\nMarket baseline findings.\nSkill gap analysis.\nMachine learning methodology.\nCareer evaluation.\nFinal recommendations.\n\nThe GitHub repository contains the analytical code, Jupyter notebooks, Quarto source files, cleaned dataset, data dictionary, visualizations, and supporting documentation.\nThis approach combines reproducible analytics with accessible communication for both technical and non-technical audiences.\nExplore the Full Analytics Website"
-  },
-  {
-    "objectID": "projects/career-analytics.html#project-limitations",
-    "href": "projects/career-analytics.html#project-limitations",
-    "title": "Data Science Career Market Analytics | AWS & PySpark",
-    "section": "Project Limitations",
-    "text": "Project Limitations\nSeveral limitations should be considered when interpreting the findings.\n\nThe dataset covers January through August 2026 rather than a complete calendar year.\nThe analysis focuses on one industry and occupational classification.\nOnly 240 of 760 postings contain usable salary information.\nState information is unavailable for 264 postings.\nWork arrangement information is unavailable for 389 postings.\nExperience requirements are unspecified for 257 postings.\nThe clustering results depend on the selected features and model configuration.\nSkill gap assessments are based on self-reported proficiency and a project-defined market benchmark.\n\nThe findings describe the observed dataset rather than the entire Data Scientist labor market."
-  },
-  {
-    "objectID": "projects/career-analytics.html#future-enhancements",
-    "href": "projects/career-analytics.html#future-enhancements",
-    "title": "Data Science Career Market Analytics | AWS & PySpark",
-    "section": "Future Enhancements",
-    "text": "Future Enhancements\nPotential extensions of the project include:\n\nExpanding the analysis across additional industries.\nComparing technical skill demand across career pathways.\nIncorporating additional months and years of job-posting data.\nEvaluating alternative clustering features and algorithms.\nImproving salary and location data coverage.\nDeveloping an interactive dashboard with user-controlled filters.\nExtending the cloud-based data processing workflow to support larger datasets."
-  },
-  {
-    "objectID": "projects/career-analytics.html#what-i-learned",
-    "href": "projects/career-analytics.html#what-i-learned",
-    "title": "Data Science Career Market Analytics | AWS & PySpark",
-    "section": "What I Learned",
-    "text": "What I Learned\nThis project strengthened my understanding of how cloud computing, data engineering, machine learning, and business analytics can work together to address a practical decision-making problem.\nI gained experience working with structured Parquet datasets, AWS computing concepts, PySpark transformations, data cleaning, feature engineering, exploratory analysis, unsupervised learning, and analytical communication.\nThe project also reinforced the importance of reproducibility, collaborative development, transparent data-quality decisions, and communicating the limitations of analytical results.\nBeyond developing technical skills, I gained experience translating complex analytical findings into recommendations that are meaningful to real users."
-  },
-  {
-    "objectID": "projects/career-analytics.html#project-resources",
-    "href": "projects/career-analytics.html#project-resources",
-    "title": "Data Science Career Market Analytics | AWS & PySpark",
-    "section": "Project Resources",
-    "text": "Project Resources\nLive Analytics Website\nGitHub Repository\nData Preparation Documentation\n\n← Back to Projects"
-  },
-  {
-    "objectID": "projects/airbnb-zurich.html",
-    "href": "projects/airbnb-zurich.html",
-    "title": "Airbnb Rentals in Zurich",
-    "section": "",
-    "text": "← Back to Projects\nMachine Learning & Analytics Project | Boston University"
-  },
-  {
-    "objectID": "projects/airbnb-zurich.html#project-overview",
-    "href": "projects/airbnb-zurich.html#project-overview",
-    "title": "Airbnb Rentals in Zurich",
-    "section": "Project Overview",
-    "text": "Project Overview\nFor this team project, we analyzed 2,534 Airbnb listings across Zurich to explore the city’s short-term rental market and understand how different listing, location, host, and review characteristics relate to price and other outcomes.\nRather than using one model to answer a single question, we applied several analytical and machine learning techniques to the same dataset. These included exploratory data analysis, multiple regression, K-nearest neighbors, a classification tree, a DistilBERT transformer model, and K-means clustering."
-  },
-  {
-    "objectID": "projects/airbnb-zurich.html#project-questions",
-    "href": "projects/airbnb-zurich.html#project-questions",
-    "title": "Airbnb Rentals in Zurich",
-    "section": "Project Questions",
-    "text": "Project Questions\nOur analysis focused on several different questions:\n\nHow do Airbnb listings differ across Zurich’s districts?\nWhich listing characteristics are associated with price?\nCan listing characteristics predict whether an Airbnb has a workspace?\nWhich factors help predict how quickly a host responds?\nCan listing text be used to classify properties into different price ranges?\nCan listings be grouped into meaningful market segments based on their characteristics?"
-  },
-  {
-    "objectID": "projects/airbnb-zurich.html#data-preparation",
-    "href": "projects/airbnb-zurich.html#data-preparation",
-    "title": "Airbnb Rentals in Zurich",
-    "section": "Data Preparation",
-    "text": "Data Preparation\nThe original dataset contained 2,534 listings and 75 variables. Before modeling, we cleaned the data by addressing missing values, removing irrelevant variables, and preparing features differently depending on the analysis being performed.\nFor the regression analysis, this also included creating new variables such as host tenure, converting bathroom information into a numerical variable, handling a price outlier, filling missing values with appropriate median or mode values, and creating dummy variables for categorical features."
-  },
-  {
-    "objectID": "projects/airbnb-zurich.html#multiple-regression-understanding-price",
-    "href": "projects/airbnb-zurich.html#multiple-regression-understanding-price",
-    "title": "Airbnb Rentals in Zurich",
-    "section": "Multiple Regression: Understanding Price",
-    "text": "Multiple Regression: Understanding Price\nOne part of the project focused on identifying which listing characteristics were associated with Airbnb prices.\nWe considered variables related to property size and type, location, availability, minimum stay requirements, host characteristics, reviews, and booking behavior. Backward elimination was then used to refine the regression model.\n\nThe final regression model was statistically significant and had an R² of 0.476, meaning the model explained approximately 47.6% of the variation in price within the modeling data.\nWhen evaluated separately on validation data, the model achieved:\n\nR²: 0.506\nRMSE: 96.30\nMAE: 67.07\nMAPE: 51.48\n\nOverall, the model showed moderate predictive performance. It captured a meaningful portion of the variation in Airbnb prices, while also showing that other factors affecting price were not fully represented by the available variables."
-  },
-  {
-    "objectID": "projects/airbnb-zurich.html#classification-models",
-    "href": "projects/airbnb-zurich.html#classification-models",
-    "title": "Airbnb Rentals in Zurich",
-    "section": "Classification Models",
-    "text": "Classification Models\nWe also explored whether listing and host characteristics could be used to predict different types of behavior.\n\nK-Nearest Neighbors\nThe K-nearest neighbors model was used to predict whether a listing included a workspace. The target was created from the amenities information, and the model used ten numerical predictors related to price, property size, geography, demand, and host scale.\nThe final KNN model provided some predictive improvement over the majority-class baseline, although the improvement was modest. It performed better at identifying listings that had a workspace than listings that did not.\n\n\nClassification Tree\nA classification tree was used to predict host response time using host behavior, listing characteristics, demand, and review information.\nThe tree achieved 73.9% test accuracy compared with a 61.9% baseline, representing approximately a 12 percentage-point improvement.\nTwo variables were especially important: host acceptance rate and host response rate. Together, they accounted for more than 75% of the model’s feature importance, suggesting that existing host behavior was particularly useful for predicting response time."
-  },
-  {
-    "objectID": "projects/airbnb-zurich.html#distilbert-using-listing-text",
-    "href": "projects/airbnb-zurich.html#distilbert-using-listing-text",
-    "title": "Airbnb Rentals in Zurich",
-    "section": "DistilBERT: Using Listing Text",
-    "text": "DistilBERT: Using Listing Text\nTo explore unstructured text data, we used DistilBERT, a pretrained transformer-based NLP model, to classify listings into four price quartiles.\nThe model combined text from listing descriptions, host information, and amenities into a single input. After cleaning and tokenizing the text, we fine-tuned DistilBERT to predict whether a listing belonged to price quartile Q1, Q2, Q3, or Q4.\n\nThe model reached its highest validation accuracy at approximately 52%.\nPerformance differed across price groups. The model performed particularly well in precision for the highest price quartile, but overall performance showed that text alone could not fully capture the factors that determine Airbnb pricing.\nOne important limitation was that the transformer only used textual information. Variables such as property size and other structured listing characteristics can be strong indicators of price but were not included in the text-based model.\nA possible improvement would be a hybrid approach that combines transformer outputs with structured numerical and categorical variables."
-  },
-  {
-    "objectID": "projects/airbnb-zurich.html#market-segmentation-with-k-means-clustering",
-    "href": "projects/airbnb-zurich.html#market-segmentation-with-k-means-clustering",
-    "title": "Airbnb Rentals in Zurich",
-    "section": "Market Segmentation with K-Means Clustering",
-    "text": "Market Segmentation with K-Means Clustering\nThe final part of the project used K-means clustering to identify groups of Airbnb listings with similar characteristics.\nThe clustering analysis used:\n\nPrice\nNumber of guests accommodated\nNumber of bathrooms\nAnnual availability\nNumber of reviews\nReview score\nPrice per person\nReview value relative to price\n\nAfter cleaning the data and handling outliers, the variables were standardized and the elbow method was used to determine an appropriate number of clusters.\nFour distinct groups emerged:\n\nCluster 0: Mid-priced, well-rounded listings\nCluster 1: Expensive, larger listings\nCluster 2: Affordable, high-value listings\nCluster 3: Overpriced or inconsistent listings\n\n\nPrice Differences Between Clusters\n\nThe price distributions showed clear differences between the four groups.\nCluster 2 contained the lowest-priced listings, while Cluster 3 contained the highest-priced listings. Clusters 0 and 1 represented more moderate price ranges, although Cluster 0 showed greater variation."
-  },
-  {
-    "objectID": "projects/airbnb-zurich.html#price-vs.-customer-value",
-    "href": "projects/airbnb-zurich.html#price-vs.-customer-value",
-    "title": "Airbnb Rentals in Zurich",
-    "section": "Price vs. Customer Value",
-    "text": "Price vs. Customer Value\nPrice alone did not tell the entire story, so we also compared the clusters using a review-versus-price measure.\n\nCluster 2 had the highest average review-to-price score, meaning these listings provided strong guest ratings relative to their price.\nIn contrast, Cluster 3 had the lowest review-to-price score despite having the highest prices. This suggested that the higher prices within this segment were not necessarily matched by proportionally stronger guest ratings.\nInterestingly, review scores themselves were generally high across all four clusters. This meant that price and value relative to price were more useful for distinguishing the market segments than review scores alone."
-  },
-  {
-    "objectID": "projects/airbnb-zurich.html#key-findings",
-    "href": "projects/airbnb-zurich.html#key-findings",
-    "title": "Airbnb Rentals in Zurich",
-    "section": "Key Findings",
-    "text": "Key Findings\nLooking across the different parts of the project, several findings stood out:\n\nZurich’s Airbnb market varies considerably across districts and listing types.\nListing characteristics explained a meaningful, but incomplete, portion of variation in price.\nHost acceptance and response behavior were strong predictors of host response time.\nListing text contained useful information about price category, but text alone was not enough to accurately capture all of the factors affecting price.\nClustering revealed distinct market segments that were not as obvious from individual variables alone.\nThe lowest-priced cluster also provided the strongest review value relative to price, while the highest-priced cluster provided the weakest relative value."
-  },
-  {
-    "objectID": "projects/airbnb-zurich.html#real-world-applications",
-    "href": "projects/airbnb-zurich.html#real-world-applications",
-    "title": "Airbnb Rentals in Zurich",
-    "section": "Real-World Applications",
-    "text": "Real-World Applications\nUsing several models on the same dataset helped show how different analytical methods can answer different questions about the same market.\nThe results could potentially help:\n\nHosts better understand pricing and how their listings are positioned within the market.\nTravelers identify listings that provide stronger value relative to price.\nInvestors compare different types of properties and market segments.\nPlatforms improve recommendation and pricing tools by incorporating both structured listing information and unstructured text."
-  },
-  {
-    "objectID": "projects/airbnb-zurich.html#takeaway",
-    "href": "projects/airbnb-zurich.html#takeaway",
-    "title": "Airbnb Rentals in Zurich",
-    "section": "Takeaway",
-    "text": "Takeaway\nThe biggest takeaway from this project was that there was no single model that explained the entire Airbnb market. Regression helped us investigate price, classification models explored listing and host behavior, the transformer allowed us to work with unstructured text, and clustering revealed broader market segments.\nWorking with several approaches on the same dataset also showed me how important it is to choose a method based on the question being asked rather than simply applying the most complex model available.\n← Back to Projects"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About Me",
-    "section": "",
-    "text": "Exploring |"
-  },
-  {
-    "objectID": "about.html#a-little-about-me",
-    "href": "about.html#a-little-about-me",
-    "title": "About Me",
-    "section": "A Little About Me",
-    "text": "A Little About Me\nI’m a graduate student studying analytics at Boston University with a background in cognitive science and computer science. I’ve always been interested in understanding how things work, especially when it comes to the connection between people, technology, and data.\nThrough school and my professional experience, I’ve had the opportunity to work with real datasets and business problems across several industries, including EV charging and energy infrastructure, HVAC and building technology, sales, logistics and delivery operations, digital health and telehealth, short-term rentals, and the job market. These experiences have exposed me to different types of data and business questions, from analyzing sales and operational performance to exploring user behavior, customer needs, and market trends.\nI’ve found that I especially enjoy working through large or messy datasets, figuring out which patterns actually matter, and using what I find to answer practical business questions and support better decisions.\n\nEV Charging & Energy HVAC Manufacturing Sales Logistics & Delivery Digital Health & Telehealth Job Market Analytics"
-  },
-  {
-    "objectID": "about.html#my-interests",
-    "href": "about.html#my-interests",
-    "title": "About Me",
-    "section": "My Interests",
-    "text": "My Interests\n\nData Analytics Business Intelligence Machine Learning AI & LLMs Data Visualization Operations Analytics Process Improvement\n\nI’m especially interested in the point where technical analysis meets real business decisions. I enjoy exploring why performance changes, identifying patterns that are not immediately obvious, and thinking about how data can be used to improve operations, strategy, and decision-making.\nMore recently, I’ve also been interested in how AI tools such as large language models and retrieval systems can be incorporated into practical applications. As I continue learning, I’m interested in building experience across both traditional analytics and newer AI-driven technologies."
-  },
-  {
-    "objectID": "about.html#career-goals",
-    "href": "about.html#career-goals",
-    "title": "About Me",
-    "section": "Career Goals",
-    "text": "Career Goals\nAs I continue building my experience, I hope to pursue roles in data analytics, business intelligence, and related areas where I can work with real business problems from beginning to end.\nI’m particularly interested in opportunities where I can combine technical analysis with business context, whether that means investigating performance trends, building dashboards and analytical tools, developing data-driven recommendations, or working with emerging technologies."
-  },
-  {
     "objectID": "projects/rag-system.html",
     "href": "projects/rag-system.html",
     "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
@@ -445,6 +193,258 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Here are a few projects that highlight my experience across business intelligence, data analytics, cloud computing, machine learning, and AI. Click on a project to learn more about the methods, analysis, and results.\n\n\nDelivery Performance Analysis\nBusiness Intelligence & Operations Analytics\nAnalyzed delivery operations from 2022–2025 to understand seasonal demand, truck capacity constraints, rescheduling patterns, and the relationship between temperature and operational performance.\n\nPython • Pandas • NumPy • Matplotlib • Seaborn • Statistical Analysis • Correlation Analysis\n\nView Project →\n\n\nAirbnb Rentals in Zurich\nMachine Learning & Market Analytics\nAnalyzed 2,534 Airbnb listings across Zurich using statistical modeling, machine learning, NLP, and clustering to explore pricing, host behavior, and distinct market segments.\n\nPython • Pandas • NumPy • Scikit-learn • Statsmodels • DistilBERT • K-Means • NLP\n\nView Project →\n\n\nSkinSense AI | Retrieval-Augmented Generation (RAG)\nAI Engineering\nAn end-to-end AI-powered skincare assistant leveraging semantic search, vector databases, and large language models to deliver context-grounded answers with source attribution through an interactive chatbot.\n\nPython • FastAPI • Gemini API • ChromaDB • Streamlit • RAG • NLP\n\nView Project →\n\n\nData Science Career Market Analytics\nCloud Computing & Machine Learning\nCollaborative graduate project analyzing 760 Data Scientist job postings using AWS, PySpark, exploratory data analysis, skill gap assessment, and K-Means clustering to identify labor market trends and develop actionable career recommendations.\n\nAWS • Amazon EC2 • Python • PySpark • Apache Spark • Parquet • Scikit-learn • K-Means • Quarto\n\nView Project →"
+    "text": "Selected work across AI engineering, cloud computing, machine learning, and business analytics.\n\n\n\n01\n\n\nAI Engineering\n\n\nSkinSense AI\nAn end-to-end RAG-powered skincare assistant combining semantic search, vector databases, and large language models to generate context-grounded answers with source attribution.\n\nPython Gemini API ChromaDB FastAPI Streamlit RAG\n\nExplore Project →\n\n\n\n\n02\n\n\nCloud Computing & Machine Learning\n\n\nCareer Market Analytics\nA collaborative cloud analytics project analyzing 760 Data Scientist job postings using distributed data processing, skill gap analysis, and machine learning.\n\nAWS Amazon EC2 PySpark Parquet K-Means Quarto\n\nExplore Project →\n\n\n\n\n03\n\n\nMachine Learning & Market Analytics\n\n\nAirbnb Rentals in Zurich\nAnalyzed 2,534 Airbnb listings using statistical modeling, natural language processing, and clustering to explore pricing, host behavior, and market segmentation.\n\nPython Scikit-learn Statsmodels DistilBERT NLP\n\nExplore Project →\n\n\n\n\n04\n\n\nBusiness Intelligence & Operations\n\n\nDelivery Performance Analysis\nAnalyzed delivery operations from 2022–2025 to identify seasonal demand patterns, truck capacity constraints, and factors influencing operational performance.\n\nPython Pandas NumPy Matplotlib Statistical Analysis\n\nExplore Project →"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "Exploring |"
+  },
+  {
+    "objectID": "about.html#a-little-about-me",
+    "href": "about.html#a-little-about-me",
+    "title": "About Me",
+    "section": "A Little About Me",
+    "text": "A Little About Me\nI’m a graduate student studying analytics at Boston University with a background in cognitive science and computer science. I’ve always been interested in understanding how things work, especially when it comes to the connection between people, technology, and data.\nThrough school and my professional experience, I’ve had the opportunity to work with real datasets and business problems across several industries, including EV charging and energy infrastructure, HVAC and building technology, sales, logistics and delivery operations, digital health and telehealth, short-term rentals, and the job market. These experiences have exposed me to different types of data and business questions, from analyzing sales and operational performance to exploring user behavior, customer needs, and market trends.\nI’ve found that I especially enjoy working through large or messy datasets, figuring out which patterns actually matter, and using what I find to answer practical business questions and support better decisions.\n\nEV Charging & Energy HVAC Manufacturing Sales Logistics & Delivery Digital Health & Telehealth Job Market Analytics"
+  },
+  {
+    "objectID": "about.html#my-interests",
+    "href": "about.html#my-interests",
+    "title": "About Me",
+    "section": "My Interests",
+    "text": "My Interests\n\nData Analytics Business Intelligence Machine Learning AI & LLMs Data Visualization Operations Analytics Process Improvement\n\nI’m especially interested in the point where technical analysis meets real business decisions. I enjoy exploring why performance changes, identifying patterns that are not immediately obvious, and thinking about how data can be used to improve operations, strategy, and decision-making.\nMore recently, I’ve also been interested in how AI tools such as large language models and retrieval systems can be incorporated into practical applications. As I continue learning, I’m interested in building experience across both traditional analytics and newer AI-driven technologies."
+  },
+  {
+    "objectID": "about.html#career-goals",
+    "href": "about.html#career-goals",
+    "title": "About Me",
+    "section": "Career Goals",
+    "text": "Career Goals\nAs I continue building my experience, I hope to pursue roles in data analytics, business intelligence, and related areas where I can work with real business problems from beginning to end.\nI’m particularly interested in opportunities where I can combine technical analysis with business context, whether that means investigating performance trends, building dashboards and analytical tools, developing data-driven recommendations, or working with emerging technologies."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Thanks for visiting my portfolio! I’m always happy to connect with people in analytics, technology, and related fields.\nWhether you’d like to discuss an opportunity, a project, or just connect, feel free to reach out.\n\n\nEmail\nrsnayak@bu.edu\nGitHub\nView my GitHub!"
+  },
+  {
+    "objectID": "contact.html#contact-me",
+    "href": "contact.html#contact-me",
+    "title": "Contact",
+    "section": "",
+    "text": "Email\nrsnayak@bu.edu\nGitHub\nView my GitHub!"
+  },
+  {
+    "objectID": "projects/airbnb-zurich.html",
+    "href": "projects/airbnb-zurich.html",
+    "title": "Airbnb Rentals in Zurich",
+    "section": "",
+    "text": "← Back to Projects\nMachine Learning & Analytics Project | Boston University"
+  },
+  {
+    "objectID": "projects/airbnb-zurich.html#project-overview",
+    "href": "projects/airbnb-zurich.html#project-overview",
+    "title": "Airbnb Rentals in Zurich",
+    "section": "Project Overview",
+    "text": "Project Overview\nFor this team project, we analyzed 2,534 Airbnb listings across Zurich to explore the city’s short-term rental market and understand how different listing, location, host, and review characteristics relate to price and other outcomes.\nRather than using one model to answer a single question, we applied several analytical and machine learning techniques to the same dataset. These included exploratory data analysis, multiple regression, K-nearest neighbors, a classification tree, a DistilBERT transformer model, and K-means clustering."
+  },
+  {
+    "objectID": "projects/airbnb-zurich.html#project-questions",
+    "href": "projects/airbnb-zurich.html#project-questions",
+    "title": "Airbnb Rentals in Zurich",
+    "section": "Project Questions",
+    "text": "Project Questions\nOur analysis focused on several different questions:\n\nHow do Airbnb listings differ across Zurich’s districts?\nWhich listing characteristics are associated with price?\nCan listing characteristics predict whether an Airbnb has a workspace?\nWhich factors help predict how quickly a host responds?\nCan listing text be used to classify properties into different price ranges?\nCan listings be grouped into meaningful market segments based on their characteristics?"
+  },
+  {
+    "objectID": "projects/airbnb-zurich.html#data-preparation",
+    "href": "projects/airbnb-zurich.html#data-preparation",
+    "title": "Airbnb Rentals in Zurich",
+    "section": "Data Preparation",
+    "text": "Data Preparation\nThe original dataset contained 2,534 listings and 75 variables. Before modeling, we cleaned the data by addressing missing values, removing irrelevant variables, and preparing features differently depending on the analysis being performed.\nFor the regression analysis, this also included creating new variables such as host tenure, converting bathroom information into a numerical variable, handling a price outlier, filling missing values with appropriate median or mode values, and creating dummy variables for categorical features."
+  },
+  {
+    "objectID": "projects/airbnb-zurich.html#multiple-regression-understanding-price",
+    "href": "projects/airbnb-zurich.html#multiple-regression-understanding-price",
+    "title": "Airbnb Rentals in Zurich",
+    "section": "Multiple Regression: Understanding Price",
+    "text": "Multiple Regression: Understanding Price\nOne part of the project focused on identifying which listing characteristics were associated with Airbnb prices.\nWe considered variables related to property size and type, location, availability, minimum stay requirements, host characteristics, reviews, and booking behavior. Backward elimination was then used to refine the regression model.\n\nThe final regression model was statistically significant and had an R² of 0.476, meaning the model explained approximately 47.6% of the variation in price within the modeling data.\nWhen evaluated separately on validation data, the model achieved:\n\nR²: 0.506\nRMSE: 96.30\nMAE: 67.07\nMAPE: 51.48\n\nOverall, the model showed moderate predictive performance. It captured a meaningful portion of the variation in Airbnb prices, while also showing that other factors affecting price were not fully represented by the available variables."
+  },
+  {
+    "objectID": "projects/airbnb-zurich.html#classification-models",
+    "href": "projects/airbnb-zurich.html#classification-models",
+    "title": "Airbnb Rentals in Zurich",
+    "section": "Classification Models",
+    "text": "Classification Models\nWe also explored whether listing and host characteristics could be used to predict different types of behavior.\n\nK-Nearest Neighbors\nThe K-nearest neighbors model was used to predict whether a listing included a workspace. The target was created from the amenities information, and the model used ten numerical predictors related to price, property size, geography, demand, and host scale.\nThe final KNN model provided some predictive improvement over the majority-class baseline, although the improvement was modest. It performed better at identifying listings that had a workspace than listings that did not.\n\n\nClassification Tree\nA classification tree was used to predict host response time using host behavior, listing characteristics, demand, and review information.\nThe tree achieved 73.9% test accuracy compared with a 61.9% baseline, representing approximately a 12 percentage-point improvement.\nTwo variables were especially important: host acceptance rate and host response rate. Together, they accounted for more than 75% of the model’s feature importance, suggesting that existing host behavior was particularly useful for predicting response time."
+  },
+  {
+    "objectID": "projects/airbnb-zurich.html#distilbert-using-listing-text",
+    "href": "projects/airbnb-zurich.html#distilbert-using-listing-text",
+    "title": "Airbnb Rentals in Zurich",
+    "section": "DistilBERT: Using Listing Text",
+    "text": "DistilBERT: Using Listing Text\nTo explore unstructured text data, we used DistilBERT, a pretrained transformer-based NLP model, to classify listings into four price quartiles.\nThe model combined text from listing descriptions, host information, and amenities into a single input. After cleaning and tokenizing the text, we fine-tuned DistilBERT to predict whether a listing belonged to price quartile Q1, Q2, Q3, or Q4.\n\nThe model reached its highest validation accuracy at approximately 52%.\nPerformance differed across price groups. The model performed particularly well in precision for the highest price quartile, but overall performance showed that text alone could not fully capture the factors that determine Airbnb pricing.\nOne important limitation was that the transformer only used textual information. Variables such as property size and other structured listing characteristics can be strong indicators of price but were not included in the text-based model.\nA possible improvement would be a hybrid approach that combines transformer outputs with structured numerical and categorical variables."
+  },
+  {
+    "objectID": "projects/airbnb-zurich.html#market-segmentation-with-k-means-clustering",
+    "href": "projects/airbnb-zurich.html#market-segmentation-with-k-means-clustering",
+    "title": "Airbnb Rentals in Zurich",
+    "section": "Market Segmentation with K-Means Clustering",
+    "text": "Market Segmentation with K-Means Clustering\nThe final part of the project used K-means clustering to identify groups of Airbnb listings with similar characteristics.\nThe clustering analysis used:\n\nPrice\nNumber of guests accommodated\nNumber of bathrooms\nAnnual availability\nNumber of reviews\nReview score\nPrice per person\nReview value relative to price\n\nAfter cleaning the data and handling outliers, the variables were standardized and the elbow method was used to determine an appropriate number of clusters.\nFour distinct groups emerged:\n\nCluster 0: Mid-priced, well-rounded listings\nCluster 1: Expensive, larger listings\nCluster 2: Affordable, high-value listings\nCluster 3: Overpriced or inconsistent listings\n\n\nPrice Differences Between Clusters\n\nThe price distributions showed clear differences between the four groups.\nCluster 2 contained the lowest-priced listings, while Cluster 3 contained the highest-priced listings. Clusters 0 and 1 represented more moderate price ranges, although Cluster 0 showed greater variation."
+  },
+  {
+    "objectID": "projects/airbnb-zurich.html#price-vs.-customer-value",
+    "href": "projects/airbnb-zurich.html#price-vs.-customer-value",
+    "title": "Airbnb Rentals in Zurich",
+    "section": "Price vs. Customer Value",
+    "text": "Price vs. Customer Value\nPrice alone did not tell the entire story, so we also compared the clusters using a review-versus-price measure.\n\nCluster 2 had the highest average review-to-price score, meaning these listings provided strong guest ratings relative to their price.\nIn contrast, Cluster 3 had the lowest review-to-price score despite having the highest prices. This suggested that the higher prices within this segment were not necessarily matched by proportionally stronger guest ratings.\nInterestingly, review scores themselves were generally high across all four clusters. This meant that price and value relative to price were more useful for distinguishing the market segments than review scores alone."
+  },
+  {
+    "objectID": "projects/airbnb-zurich.html#key-findings",
+    "href": "projects/airbnb-zurich.html#key-findings",
+    "title": "Airbnb Rentals in Zurich",
+    "section": "Key Findings",
+    "text": "Key Findings\nLooking across the different parts of the project, several findings stood out:\n\nZurich’s Airbnb market varies considerably across districts and listing types.\nListing characteristics explained a meaningful, but incomplete, portion of variation in price.\nHost acceptance and response behavior were strong predictors of host response time.\nListing text contained useful information about price category, but text alone was not enough to accurately capture all of the factors affecting price.\nClustering revealed distinct market segments that were not as obvious from individual variables alone.\nThe lowest-priced cluster also provided the strongest review value relative to price, while the highest-priced cluster provided the weakest relative value."
+  },
+  {
+    "objectID": "projects/airbnb-zurich.html#real-world-applications",
+    "href": "projects/airbnb-zurich.html#real-world-applications",
+    "title": "Airbnb Rentals in Zurich",
+    "section": "Real-World Applications",
+    "text": "Real-World Applications\nUsing several models on the same dataset helped show how different analytical methods can answer different questions about the same market.\nThe results could potentially help:\n\nHosts better understand pricing and how their listings are positioned within the market.\nTravelers identify listings that provide stronger value relative to price.\nInvestors compare different types of properties and market segments.\nPlatforms improve recommendation and pricing tools by incorporating both structured listing information and unstructured text."
+  },
+  {
+    "objectID": "projects/airbnb-zurich.html#takeaway",
+    "href": "projects/airbnb-zurich.html#takeaway",
+    "title": "Airbnb Rentals in Zurich",
+    "section": "Takeaway",
+    "text": "Takeaway\nThe biggest takeaway from this project was that there was no single model that explained the entire Airbnb market. Regression helped us investigate price, classification models explored listing and host behavior, the transformer allowed us to work with unstructured text, and clustering revealed broader market segments.\nWorking with several approaches on the same dataset also showed me how important it is to choose a method based on the question being asked rather than simply applying the most complex model available.\n← Back to Projects"
+  },
+  {
+    "objectID": "projects/career-analytics.html",
+    "href": "projects/career-analytics.html",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "",
+    "text": "← Back to Projects\nCloud Computing & Machine Learning Project | Boston University — AD688\nStatus: Completed\nProject Type: Collaborative Graduate Academic Project\nTeam: Richa Nayak, Benjamin Nagle, James Lillis, Victoria Loukas\nView Live Project\nView GitHub Repository"
+  },
+  {
+    "objectID": "projects/career-analytics.html#project-overview",
+    "href": "projects/career-analytics.html#project-overview",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Project Overview",
+    "text": "Project Overview\nThis project explores career opportunities for Data Scientists within the Scientific Research and Development Services industry (NAICS 5417) using real-world labor market data from the Boston University MET Career Compass dataset.\nAs part of a four-person graduate project team, I worked on an end-to-end analytics workflow combining cloud computing, data engineering, exploratory data analysis, skill gap evaluation, and unsupervised machine learning.\nThe project translates raw job-posting data into actionable insights that help students, early-career professionals, and career transitioners understand employer expectations, identify technical skill gaps, and make informed career decisions.\nOur final deliverable was a publicly accessible analytics website developed using Quarto, supported by a documented GitHub repository."
+  },
+  {
+    "objectID": "projects/career-analytics.html#project-at-a-glance",
+    "href": "projects/career-analytics.html#project-at-a-glance",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Project at a Glance",
+    "text": "Project at a Glance\n\n\n\nMetric\nResult\n\n\n\n\nJob postings analyzed\n760\n\n\nAnalytical variables\n27\n\n\nDuplicate records removed\n190\n\n\nMedian advertised salary midpoint\n$187,675\n\n\nRemote or hybrid opportunities\n320\n\n\nMachine learning segments\n5\n\n\nClustering silhouette score\n0.40"
+  },
+  {
+    "objectID": "projects/career-analytics.html#business-problem",
+    "href": "projects/career-analytics.html#business-problem",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Business Problem",
+    "text": "Business Problem\nThe technical requirements for Data Scientist positions vary significantly across employers, industries, experience levels, and job responsibilities.\nJob seekers often face uncertainty about which technical skills to prioritize, what salary ranges to expect, and which types of opportunities align with their qualifications.\nOur project addressed the following central research question:\nWhat skills are most in demand for Data Scientists within Scientific Research and Development Services?\nTo answer this question, we evaluated:\n\nTechnical and software skill requirements.\nSalary distributions and compensation expectations.\nGeographic concentration of job opportunities.\nExperience and education requirements.\nRemote, hybrid, and onsite work arrangements.\nHiring employers and related job titles.\nSkill gaps between current capabilities and market demand."
+  },
+  {
+    "objectID": "projects/career-analytics.html#cloud-computing-and-technical-workflow",
+    "href": "projects/career-analytics.html#cloud-computing-and-technical-workflow",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Cloud Computing and Technical Workflow",
+    "text": "Cloud Computing and Technical Workflow\nWe leveraged Amazon EC2 (Elastic Compute Cloud) to establish a cloud-based computing environment for data processing and analytics.\nUsing PySpark within the AWS environment, we processed raw Parquet files, performed data cleaning and transformations, and prepared structured datasets for exploratory analysis and machine learning.\nThe overall workflow followed:\nAWS EC2 → PySpark → Parquet Data Processing → Data Cleaning → Feature Engineering → Exploratory Analysis → Machine Learning → Quarto Website"
+  },
+  {
+    "objectID": "projects/career-analytics.html#data-source",
+    "href": "projects/career-analytics.html#data-source",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Data Source",
+    "text": "Data Source\nThe project utilized the MET Career Compass 2026 job-posting dataset provided by Boston University Metropolitan College.\nThe source data was supplied in Apache Parquet format and contained structured information about job advertisements, employers, compensation, location, technical skills, education, and experience requirements.\n\n\n\nComponent\nSelection\n\n\n\n\nIndustry\nScientific Research and Development Services\n\n\nNAICS code\n5417\n\n\nO*NET occupation\nData Scientists\n\n\nAnalysis period\nJanuary 6 – August 23, 2026\n\n\nFinal dataset\n760 postings\n\n\nAnalytical variables\n27\n\n\nSource file format\nApache Parquet\n\n\n\nRather than filtering exclusively by job title, we used the O*NET occupational classification to capture related positions such as Machine Learning Engineer, AI Engineer, and Machine Learning Research Engineer."
+  },
+  {
+    "objectID": "projects/career-analytics.html#data-engineering-and-preparation",
+    "href": "projects/career-analytics.html#data-engineering-and-preparation",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Data Engineering and Preparation",
+    "text": "Data Engineering and Preparation\n\n1. Data Ingestion and Filtering\nWe processed the raw Parquet files using PySpark and applied industry, occupation, and date filters to create a focused analytical dataset.\nThe data preparation workflow reduced the initial filtered dataset as follows:\n\n\n\nProcessing Stage\nRecords\n\n\n\n\nInitial industry and occupation filter\n1,120\n\n\nAfter duplicate removal\n930\n\n\nFinal 2026 analytical dataset\n760\n\n\n\nPotential duplicate advertisements were identified using posting-level characteristics, including employer, job title, location, posting date, and salary information.\n\n\n2. Data Cleaning\nWe implemented several data cleaning and transformation procedures:\n\nRemoved duplicate job advertisements.\nStandardized inconsistent categorical values.\nCorrected identifiable city and state formatting inconsistencies.\nConverted salary and experience fields into numerical formats.\nRetained missing information without making unsupported assumptions.\nStandardized education and work arrangement categories.\nFlagged potential salary outliers using the interquartile range method.\n\nThese procedures improved consistency while preserving useful information from incomplete job postings.\n\n\n3. Salary Standardization\nJob postings reported compensation using different pay periods, making direct comparisons difficult.\nWe standardized reported compensation to an annual basis and calculated annual salary midpoints for usable salary ranges.\nPotential extreme values were flagged rather than automatically removed.\nMissing salary information was not imputed, ensuring that compensation findings reflected actual reported values.\n\n\n4. Feature Engineering\nWe prepared analytical features to support market analysis and machine learning, including:\n\nAnnual salary midpoint.\nMinimum experience requirements.\nStandardized experience categories.\nStandardized work arrangements.\nCleaned geographic fields.\nTechnical and software skill information.\nNumber of listed skills.\nNumber of listed software skills.\n\n\n\n5. Analytical Dataset\nThe final cleaned dataset contained 760 job postings and 27 variables.\nWe exported the analytical dataset and accompanying data dictionary to:\n\noutput/career_market_panel.csv\noutput/data_dictionary.csv\n\nThese files provided a consistent foundation for the subsequent analytical stages."
+  },
+  {
+    "objectID": "projects/career-analytics.html#exploratory-data-analysis",
+    "href": "projects/career-analytics.html#exploratory-data-analysis",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Exploratory Data Analysis",
+    "text": "Exploratory Data Analysis\nWe conducted exploratory data analysis to establish a baseline understanding of the selected Data Scientist labor market.\n\nSalary Analysis\nAmong the 240 postings with usable compensation information:\n\n\n\nSalary Metric\nResult\n\n\n\n\nMedian annual salary midpoint\n$187,675\n\n\nMean annual salary midpoint\n$195,417\n\n\nSalary data coverage\n31.6%\n\n\n\nSalary distributions were examined using descriptive statistics and box plots to understand compensation variability and identify potential outliers.\nBecause only 31.6% of postings contained usable salary information, these figures represent salary-reporting postings rather than the entire labor market.\n\n\nGeographic Analysis\nCalifornia had the largest number of postings among identifiable states, followed by New York and Virginia.\n\n\n\nState\nJob Postings\n\n\n\n\nCalifornia\n136\n\n\nNew York\n75\n\n\nVirginia\n37\n\n\n\nGeographic analysis helped identify potential hiring hubs, although incomplete location information limited the conclusions that could be drawn.\n\n\nWork Arrangement Analysis\nWe standardized work arrangements into four categories.\n\n\n\nWork Arrangement\nJob Postings\n\n\n\n\nRemote\n150\n\n\nHybrid\n170\n\n\nOnsite\n51\n\n\nUnknown\n389\n\n\n\nA total of 320 postings explicitly offered remote or hybrid work.\nThis represents approximately 86.3% of postings with a known work arrangement.\n\n\nEmployer and Job Title Analysis\nWe examined hiring activity across employers and related job titles.\nAmazon was the most frequently identified employer in the dataset, with 55 postings.\nThe occupational classification also included related roles such as:\n\nData Scientist.\nMachine Learning Engineer.\nSenior Data Scientist.\nAI Engineer.\nMachine Learning Research Engineer.\nAgentic AI Engineer.\n\nThis demonstrated the importance of exploring related job titles rather than limiting a job search to one specific position name."
+  },
+  {
+    "objectID": "projects/career-analytics.html#technical-skill-demand-analysis",
+    "href": "projects/career-analytics.html#technical-skill-demand-analysis",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Technical Skill Demand Analysis",
+    "text": "Technical Skill Demand Analysis\nA central objective of the project was identifying the technical skills employers most frequently requested.\nWe examined skill information across the cleaned job-posting dataset and identified Python, Machine Learning, and SQL as the leading skill priorities.\nAdditional skills examined included:\n\nTensorFlow.\nStatistics.\nDeep Learning.\nData Pipelines.\nTableau.\nDatabricks.\nKubernetes.\nPower BI.\nCloud Computing.\n\nPython appeared in 416 postings, making it the most frequently identified skill in the market analysis.\nThe results demonstrate the importance of combining foundational programming and analytical capabilities with machine learning and complementary technical tools."
+  },
+  {
+    "objectID": "projects/career-analytics.html#skill-gap-analysis",
+    "href": "projects/career-analytics.html#skill-gap-analysis",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Skill Gap Analysis",
+    "text": "Skill Gap Analysis\nWe developed a skill gap analysis to compare our team’s self-assessed technical capabilities against observed market demand.\nThe analysis involved:\n\nIdentifying frequently requested technical skills.\nAssessing current team proficiency using a standardized rating scale.\nConstructing a market-demand-based skill benchmark.\nComparing current proficiency with the benchmark.\nIdentifying priority areas for professional development.\n\n\n\n\nSkill\nAverage Team Skill Gap\n\n\n\n\nMachine Learning\n2.6\n\n\nPython\n2.0\n\n\nSQL\n0.4\n\n\nTensorFlow\n0.1\n\n\n\nMachine Learning and Python emerged as the largest development priorities.\nWe used heatmaps and comparative visualizations to communicate skill differences and develop targeted learning recommendations.\nThe market benchmark was a project-defined prioritization measure rather than a directly observed employer proficiency requirement."
+  },
+  {
+    "objectID": "projects/career-analytics.html#machine-learning-and-career-segmentation",
+    "href": "projects/career-analytics.html#machine-learning-and-career-segmentation",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Machine Learning and Career Segmentation",
+    "text": "Machine Learning and Career Segmentation\n\nObjective\nBeyond descriptive analysis, we applied unsupervised machine learning to identify groups of job postings with similar characteristics.\nThe goal was to uncover meaningful career segments that could help job seekers evaluate opportunities based on experience requirements, technical expectations, and work arrangements.\n\n\nK-Means Clustering\nWe implemented K-Means clustering using Scikit-learn.\nThe clustering features included:\n\nMinimum years of experience.\nNumber of listed technical skills.\nNumber of listed software skills.\nWork arrangement.\n\nK-Means groups observations based on similarities in their feature values, allowing patterns to emerge without requiring predefined target labels.\n\n\nPrincipal Component Analysis\nPrincipal Component Analysis (PCA) was used to visualize the resulting clusters in a lower-dimensional representation.\nThis helped communicate the structure of the job segments and examine their separation visually.\n\n\nModel Evaluation\n\n\n\nModel Component\nResult\n\n\n\n\nAlgorithm\nK-Means\n\n\nLearning approach\nUnsupervised learning\n\n\nNumber of clusters\n5\n\n\nVisualization method\nPCA\n\n\nEvaluation metric\nSilhouette score\n\n\nSilhouette score\n0.40\n\n\n\nThe silhouette score indicates moderate separation between the resulting clusters, suggesting that the segments capture meaningful patterns while retaining some overlap.\nThe model was used for exploratory segmentation rather than predicting future salaries or hiring outcomes."
+  },
+  {
+    "objectID": "projects/career-analytics.html#career-segmentation-results",
+    "href": "projects/career-analytics.html#career-segmentation-results",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Career Segmentation Results",
+    "text": "Career Segmentation Results\nThe clustering analysis identified five job-market segments.\n\n\n\nSegment\nPostings\nWork Arrangement\nMedian Salary\n\n\n\n\n1\n261\nNot specified\n$200,000\n\n\n2\n170\nHybrid\n$186,125\n\n\n3\n150\nRemote\n$187,000\n\n\n4\n128\nNot specified\n$200,500\n\n\n5\n51\nOnsite\n$126,325\n\n\n\nThe segments were further evaluated using salary distributions and experience requirements.\nKey observations included:\n\nSegment 1 had a median minimum experience requirement of zero years, making it a potentially accessible starting point for early-career applicants.\nSegment 3 represented 150 remote opportunities with a median advertised salary midpoint of approximately $187,000.\nSegment 5 represented onsite opportunities and had the lowest median advertised salary midpoint.\n\nSalary comparisons are based on postings with usable compensation information within each segment.\nThese findings illustrate how machine learning can supplement traditional market analysis by identifying groups of opportunities with similar characteristics."
+  },
+  {
+    "objectID": "projects/career-analytics.html#business-and-career-recommendations",
+    "href": "projects/career-analytics.html#business-and-career-recommendations",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Business and Career Recommendations",
+    "text": "Business and Career Recommendations\nWe translated our analytical findings into practical recommendations for students and job seekers.\n\nPrioritize Foundational Technical Skills\nFocus on Python, Machine Learning, and SQL before expanding into specialized frameworks and complementary technologies.\n\n\nExplore Related Career Pathways\nConsider related job titles such as Machine Learning Engineer and AI Engineer rather than searching exclusively for Data Scientist positions.\n\n\nEvaluate Early-Career Opportunities\nReview positions with limited or zero minimum experience requirements and assess the full job description before deciding whether to apply.\n\n\nConsider Flexible Work Arrangements\nExplore remote and hybrid opportunities to broaden the potential job market.\n\n\nDevelop Targeted Learning Plans\nUse observed skill demand and individual proficiency assessments to identify professional development priorities.\n\n\nResearch Compensation Carefully\nUse advertised salary distributions as reference points while accounting for location, experience, job responsibilities, and incomplete salary coverage."
+  },
+  {
+    "objectID": "projects/career-analytics.html#analytics-website-and-project-deliverables",
+    "href": "projects/career-analytics.html#analytics-website-and-project-deliverables",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Analytics Website and Project Deliverables",
+    "text": "Analytics Website and Project Deliverables\nOur team developed a multi-page Quarto website to communicate the complete analytical workflow and findings.\nThe website includes:\n\nProject introduction and research scope.\nData preparation methodology.\nExploratory data analysis.\nMarket baseline findings.\nSkill gap analysis.\nMachine learning methodology.\nCareer evaluation.\nFinal recommendations.\n\nThe GitHub repository contains the analytical code, Jupyter notebooks, Quarto source files, cleaned dataset, data dictionary, visualizations, and supporting documentation.\nThis approach combines reproducible analytics with accessible communication for both technical and non-technical audiences.\nExplore the Full Analytics Website"
+  },
+  {
+    "objectID": "projects/career-analytics.html#project-limitations",
+    "href": "projects/career-analytics.html#project-limitations",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Project Limitations",
+    "text": "Project Limitations\nSeveral limitations should be considered when interpreting the findings.\n\nThe dataset covers January through August 2026 rather than a complete calendar year.\nThe analysis focuses on one industry and occupational classification.\nOnly 240 of 760 postings contain usable salary information.\nState information is unavailable for 264 postings.\nWork arrangement information is unavailable for 389 postings.\nExperience requirements are unspecified for 257 postings.\nThe clustering results depend on the selected features and model configuration.\nSkill gap assessments are based on self-reported proficiency and a project-defined market benchmark.\n\nThe findings describe the observed dataset rather than the entire Data Scientist labor market."
+  },
+  {
+    "objectID": "projects/career-analytics.html#future-enhancements",
+    "href": "projects/career-analytics.html#future-enhancements",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Future Enhancements",
+    "text": "Future Enhancements\nPotential extensions of the project include:\n\nExpanding the analysis across additional industries.\nComparing technical skill demand across career pathways.\nIncorporating additional months and years of job-posting data.\nEvaluating alternative clustering features and algorithms.\nImproving salary and location data coverage.\nDeveloping an interactive dashboard with user-controlled filters.\nExtending the cloud-based data processing workflow to support larger datasets."
+  },
+  {
+    "objectID": "projects/career-analytics.html#what-i-learned",
+    "href": "projects/career-analytics.html#what-i-learned",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "What I Learned",
+    "text": "What I Learned\nThis project strengthened my understanding of how cloud computing, data engineering, machine learning, and business analytics can work together to address a practical decision-making problem.\nI gained experience working with structured Parquet datasets, AWS computing concepts, PySpark transformations, data cleaning, feature engineering, exploratory analysis, unsupervised learning, and analytical communication.\nThe project also reinforced the importance of reproducibility, collaborative development, transparent data-quality decisions, and communicating the limitations of analytical results.\nBeyond developing technical skills, I gained experience translating complex analytical findings into recommendations that are meaningful to real users."
+  },
+  {
+    "objectID": "projects/career-analytics.html#project-resources",
+    "href": "projects/career-analytics.html#project-resources",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Project Resources",
+    "text": "Project Resources\nLive Analytics Website\nGitHub Repository\nData Preparation Documentation\n\n← Back to Projects"
   }
 ]

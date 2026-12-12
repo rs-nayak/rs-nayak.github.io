@@ -1,35 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://rs-nayak.github.io/contact.html</loc>
-    <lastmod>2026-12-12T05:17:56.999Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rs-nayak.github.io/projects/career-analytics.html</loc>
-    <lastmod>2026-12-12T05:17:57.013Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rs-nayak.github.io/projects/airbnb-zurich.html</loc>
-    <lastmod>2026-12-12T05:17:57.011Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rs-nayak.github.io/index.html</loc>
-    <lastmod>2026-12-12T05:17:57.011Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rs-nayak.github.io/about.html</loc>
-    <lastmod>2026-12-12T05:17:56.999Z</lastmod>
-  </url>
-  <url>
     <loc>https://rs-nayak.github.io/projects/rag-system.html</loc>
-    <lastmod>2026-12-12T05:17:57.013Z</lastmod>
+    <lastmod>2026-12-12T05:18:20.074Z</lastmod>
   </url>
   <url>
     <loc>https://rs-nayak.github.io/projects/delivery-analysis.html</loc>
-    <lastmod>2026-12-12T05:17:57.013Z</lastmod>
+    <lastmod>2026-12-12T05:18:20.074Z</lastmod>
   </url>
   <url>
     <loc>https://rs-nayak.github.io/projects.html</loc>
-    <lastmod>2026-12-12T05:17:57.011Z</lastmod>
+    <lastmod>2026-12-12T05:18:20.072Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rs-nayak.github.io/about.html</loc>
+    <lastmod>2026-12-12T05:18:20.061Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rs-nayak.github.io/contact.html</loc>
+    <lastmod>2026-12-12T05:18:20.061Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rs-nayak.github.io/index.html</loc>
+    <lastmod>2026-12-12T05:18:20.072Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rs-nayak.github.io/projects/airbnb-zurich.html</loc>
+    <lastmod>2026-12-12T05:18:20.072Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rs-nayak.github.io/projects/career-analytics.html</loc>
+    <lastmod>2026-12-12T05:18:20.074Z</lastmod>
   </url>
 </urlset>
