@@ -1,3 +1,4 @@
+
 ---
 title: "About Me"
 ---
@@ -27,18 +28,24 @@ title: "About Me"
 
 I’m a graduate student studying analytics at Boston University with a background in cognitive science and computer science. I’ve always been interested in understanding how things work, especially when it comes to the connection between people, technology, and data.
 
-Through school and my professional experience, I’ve had the opportunity to work with real datasets and business problems across several industries, including EV charging and energy infrastructure, HVAC and building technology, sales, logistics and delivery operations, digital health and telehealth, short-term rentals, and the job market. These experiences have exposed me to different types of data and business questions, from analyzing sales and operational performance to exploring user behavior, customer needs, and market trends.
+Alongside my academic background, I’ve gained hands-on industry experience as a **Data Analytics Intern on the Business Intelligence team at Bosch USA (Home Comfort division)** and as a **Business & Data Analyst at Terravanta**, a project management and construction management (PM/CM) firm.
 
-I’ve found that I especially enjoy working through large or messy datasets, figuring out which patterns actually matter, and using what I find to answer practical business questions and support better decisions.
+At Bosch, I’ve worked on business intelligence dashboards, sales analytics, forecasting, process automation, and AI-driven initiatives. At Terravanta, my experience has included operational analytics, EV charging infrastructure performance, ERP implementation, business process improvement, and AI-powered workflow automation.
+
+Through my professional experience and academic projects, I’ve had the opportunity to work with real datasets and business problems across several industries, including EV charging and energy infrastructure, HVAC and building technology, sales, logistics and delivery operations, digital health and telehealth, short-term rentals, and labor market analytics.
+
+What I enjoy most is working through large or messy datasets, figuring out which patterns actually matter, and translating those findings into meaningful insights that support practical business decisions.
 
 <div class="industry-tags">
 
 <span>EV Charging & Energy</span>
-<span>HVAC Manufacturing</span>
+<span>HVAC & Building Technology</span>
+<span>Project & Construction Management</span>
 <span>Sales</span>
 <span>Logistics & Delivery</span>
 <span>Digital Health & Telehealth</span>
-<span>Job Market Analytics</span>
+<span>Short-Term Rentals</span>
+<span>Labor Market Analytics</span>
 
 </div>
 
@@ -50,6 +57,8 @@ I’ve found that I especially enjoy working through large or messy datasets, fi
 <span>Business Intelligence</span>
 <span>Machine Learning</span>
 <span>AI & LLMs</span>
+<span>Cloud Computing</span>
+<span>Data Engineering</span>
 <span>Data Visualization</span>
 <span>Operations Analytics</span>
 <span>Process Improvement</span>
@@ -58,13 +67,19 @@ I’ve found that I especially enjoy working through large or messy datasets, fi
 
 I’m especially interested in the point where technical analysis meets real business decisions. I enjoy exploring why performance changes, identifying patterns that are not immediately obvious, and thinking about how data can be used to improve operations, strategy, and decision-making.
 
-More recently, I’ve also been interested in how AI tools such as large language models and retrieval systems can be incorporated into practical applications. As I continue learning, I’m interested in building experience across both traditional analytics and newer AI-driven technologies.
+More recently, I’ve been exploring how emerging technologies such as large language models, retrieval-augmented generation (RAG), agentic AI, and cloud computing can be incorporated into practical business applications.
+
+I’m particularly interested in building solutions that go beyond analyzing data, whether that involves automating repetitive workflows, developing interactive analytical tools, or integrating AI into existing business processes.
+
+As I continue learning, I hope to deepen my experience across both traditional analytics and newer AI-driven technologies.
 
 ## Career Goals
 
 As I continue building my experience, I hope to pursue roles in data analytics, business intelligence, and related areas where I can work with real business problems from beginning to end.
 
-I’m particularly interested in opportunities where I can combine technical analysis with business context, whether that means investigating performance trends, building dashboards and analytical tools, developing data-driven recommendations, or working with emerging technologies.
+I’m particularly interested in opportunities where I can combine technical expertise with business context, whether that means investigating performance trends, building dashboards and analytical tools, developing data-driven recommendations, or implementing emerging technologies.
+
+My long-term goal is to bridge the gap between data, technology, and business strategy by developing solutions that are not only technically effective but also practical, accessible, and meaningful to the people who use them.
 
 <script>
 const words = [
@@ -72,6 +87,7 @@ const words = [
   "Business Intelligence",
   "Machine Learning",
   "AI & LLMs",
+  "Cloud Computing",
   "Data Visualization"
 ];
 

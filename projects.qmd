@@ -3,7 +3,7 @@
 title: "Projects"
 ---
 
-Selected work across AI engineering, cloud computing, machine learning, and business analytics.
+Beyond my professional experience, I have worked on several projects that reflect my interests and technical capabilities across business intelligence, data analytics, cloud computing, machine learning, and artificial intelligence. These projects demonstrate my ability to apply technical concepts to real-world problems, develop end-to-end analytical solutions, and translate data into meaningful insights.
 
 :::: {.grid .portfolio-projects}
 
