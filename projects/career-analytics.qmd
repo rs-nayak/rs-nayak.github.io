@@ -1,0 +1,478 @@
+
+---
+title: "Data Science Career Market Analytics | AWS & PySpark"
+---
+
+[← Back to Projects](../projects.qmd){.back-projects-btn}
+
+**Cloud Computing & Machine Learning Project | Boston University — AD688**
+
+**Status:** Completed
+
+**Project Type:** Collaborative Graduate Academic Project
+
+**Team:** Richa Nayak, Benjamin Nagle, James Lillis, Victoria Loukas
+
+<div class="project-tech">
+<span>AWS</span>
+<span>Python</span>
+<span>PySpark</span>
+<span>Apache Spark</span>
+<span>Parquet</span>
+<span>Pandas</span>
+<span>Scikit-learn</span>
+<span>Machine Learning</span>
+<span>Plotly</span>
+<span>Quarto</span>
+<span>GitHub</span>
+</div>
+
+[View Live Project](https://rs-nayak.github.io/ad688-career-evaluation-group5/){.btn .btn-primary target="_blank"}
+
+[View GitHub Repository](https://github.com/rs-nayak/ad688-career-evaluation-group5){.btn .btn-outline-primary target="_blank"}
+
+## Project Overview
+
+This project explores career opportunities for Data Scientists within the Scientific Research and Development Services industry (NAICS 5417) using real-world labor market data from the Boston University MET Career Compass dataset.
+
+As part of a four-person graduate project team, I worked on an end-to-end analytics workflow combining cloud computing, data engineering, exploratory data analysis, skill gap evaluation, and unsupervised machine learning.
+
+The project translates raw job-posting data into actionable insights that help students, early-career professionals, and career transitioners understand employer expectations, identify technical skill gaps, and make informed career decisions.
+
+Our final deliverable was a publicly accessible analytics website developed using Quarto, supported by a documented GitHub repository.
+
+## Project at a Glance
+
+| Metric | Result |
+|---|---:|
+| Job postings analyzed | 760 |
+| Analytical variables | 27 |
+| Duplicate records removed | 190 |
+| Median advertised salary midpoint | $187,675 |
+| Remote or hybrid opportunities | 320 |
+| Machine learning segments | 5 |
+| Clustering silhouette score | 0.40 |
+
+## Business Problem
+
+The technical requirements for Data Scientist positions vary significantly across employers, industries, experience levels, and job responsibilities.
+
+Job seekers often face uncertainty about which technical skills to prioritize, what salary ranges to expect, and which types of opportunities align with their qualifications.
+
+Our project addressed the following central research question:
+
+**What skills are most in demand for Data Scientists within Scientific Research and Development Services?**
+
+To answer this question, we evaluated:
+
+- Technical and software skill requirements.
+- Salary distributions and compensation expectations.
+- Geographic concentration of job opportunities.
+- Experience and education requirements.
+- Remote, hybrid, and onsite work arrangements.
+- Hiring employers and related job titles.
+- Skill gaps between current capabilities and market demand.
+
+## Cloud Computing and Technical Workflow
+
+We leveraged Amazon EC2 (Elastic Compute Cloud) to establish a
+cloud-based computing environment for data processing and analytics.
+
+Using PySpark within the AWS environment, we processed raw Parquet
+files, performed data cleaning and transformations, and prepared
+structured datasets for exploratory analysis and machine learning.
+
+The overall workflow followed:
+
+**AWS EC2 → PySpark → Parquet Data Processing → Data Cleaning →
+Feature Engineering → Exploratory Analysis → Machine Learning →
+Quarto Website**
+
+## Data Source
+
+The project utilized the MET Career Compass 2026 job-posting dataset provided by Boston University Metropolitan College.
+
+The source data was supplied in Apache Parquet format and contained structured information about job advertisements, employers, compensation, location, technical skills, education, and experience requirements.
+
+| Component | Selection |
+|---|---|
+| Industry | Scientific Research and Development Services |
+| NAICS code | 5417 |
+| O*NET occupation | Data Scientists |
+| Analysis period | January 6 – August 23, 2026 |
+| Final dataset | 760 postings |
+| Analytical variables | 27 |
+| Source file format | Apache Parquet |
+
+Rather than filtering exclusively by job title, we used the O*NET occupational classification to capture related positions such as Machine Learning Engineer, AI Engineer, and Machine Learning Research Engineer.
+
+## Data Engineering and Preparation
+
+### 1. Data Ingestion and Filtering
+
+We processed the raw Parquet files using PySpark and applied industry, occupation, and date filters to create a focused analytical dataset.
+
+The data preparation workflow reduced the initial filtered dataset as follows:
+
+| Processing Stage | Records |
+|---|---:|
+| Initial industry and occupation filter | 1,120 |
+| After duplicate removal | 930 |
+| Final 2026 analytical dataset | 760 |
+
+Potential duplicate advertisements were identified using posting-level characteristics, including employer, job title, location, posting date, and salary information.
+
+### 2. Data Cleaning
+
+We implemented several data cleaning and transformation procedures:
+
+- Removed duplicate job advertisements.
+- Standardized inconsistent categorical values.
+- Corrected identifiable city and state formatting inconsistencies.
+- Converted salary and experience fields into numerical formats.
+- Retained missing information without making unsupported assumptions.
+- Standardized education and work arrangement categories.
+- Flagged potential salary outliers using the interquartile range method.
+
+These procedures improved consistency while preserving useful information from incomplete job postings.
+
+### 3. Salary Standardization
+
+Job postings reported compensation using different pay periods, making direct comparisons difficult.
+
+We standardized reported compensation to an annual basis and calculated annual salary midpoints for usable salary ranges.
+
+Potential extreme values were flagged rather than automatically removed.
+
+Missing salary information was not imputed, ensuring that compensation findings reflected actual reported values.
+
+### 4. Feature Engineering
+
+We prepared analytical features to support market analysis and machine learning, including:
+
+- Annual salary midpoint.
+- Minimum experience requirements.
+- Standardized experience categories.
+- Standardized work arrangements.
+- Cleaned geographic fields.
+- Technical and software skill information.
+- Number of listed skills.
+- Number of listed software skills.
+
+### 5. Analytical Dataset
+
+The final cleaned dataset contained 760 job postings and 27 variables.
+
+We exported the analytical dataset and accompanying data dictionary to:
+
+- `output/career_market_panel.csv`
+- `output/data_dictionary.csv`
+
+These files provided a consistent foundation for the subsequent analytical stages.
+
+## Exploratory Data Analysis
+
+We conducted exploratory data analysis to establish a baseline understanding of the selected Data Scientist labor market.
+
+### Salary Analysis
+
+Among the 240 postings with usable compensation information:
+
+| Salary Metric | Result |
+|---|---:|
+| Median annual salary midpoint | $187,675 |
+| Mean annual salary midpoint | $195,417 |
+| Salary data coverage | 31.6% |
+
+Salary distributions were examined using descriptive statistics and box plots to understand compensation variability and identify potential outliers.
+
+Because only 31.6% of postings contained usable salary information, these figures represent salary-reporting postings rather than the entire labor market.
+
+### Geographic Analysis
+
+California had the largest number of postings among identifiable states, followed by New York and Virginia.
+
+| State | Job Postings |
+|---|---:|
+| California | 136 |
+| New York | 75 |
+| Virginia | 37 |
+
+Geographic analysis helped identify potential hiring hubs, although incomplete location information limited the conclusions that could be drawn.
+
+### Work Arrangement Analysis
+
+We standardized work arrangements into four categories.
+
+| Work Arrangement | Job Postings |
+|---|---:|
+| Remote | 150 |
+| Hybrid | 170 |
+| Onsite | 51 |
+| Unknown | 389 |
+
+A total of 320 postings explicitly offered remote or hybrid work.
+
+This represents approximately 86.3% of postings with a known work arrangement.
+
+### Employer and Job Title Analysis
+
+We examined hiring activity across employers and related job titles.
+
+Amazon was the most frequently identified employer in the dataset, with 55 postings.
+
+The occupational classification also included related roles such as:
+
+- Data Scientist.
+- Machine Learning Engineer.
+- Senior Data Scientist.
+- AI Engineer.
+- Machine Learning Research Engineer.
+- Agentic AI Engineer.
+
+This demonstrated the importance of exploring related job titles rather than limiting a job search to one specific position name.
+
+## Technical Skill Demand Analysis
+
+A central objective of the project was identifying the technical skills employers most frequently requested.
+
+We examined skill information across the cleaned job-posting dataset and identified Python, Machine Learning, and SQL as the leading skill priorities.
+
+Additional skills examined included:
+
+- TensorFlow.
+- Statistics.
+- Deep Learning.
+- Data Pipelines.
+- Tableau.
+- Databricks.
+- Kubernetes.
+- Power BI.
+- Cloud Computing.
+
+Python appeared in 416 postings, making it the most frequently identified skill in the market analysis.
+
+The results demonstrate the importance of combining foundational programming and analytical capabilities with machine learning and complementary technical tools.
+
+## Skill Gap Analysis
+
+We developed a skill gap analysis to compare our team's self-assessed technical capabilities against observed market demand.
+
+The analysis involved:
+
+1. Identifying frequently requested technical skills.
+2. Assessing current team proficiency using a standardized rating scale.
+3. Constructing a market-demand-based skill benchmark.
+4. Comparing current proficiency with the benchmark.
+5. Identifying priority areas for professional development.
+
+| Skill | Average Team Skill Gap |
+|---|---:|
+| Machine Learning | 2.6 |
+| Python | 2.0 |
+| SQL | 0.4 |
+| TensorFlow | 0.1 |
+
+Machine Learning and Python emerged as the largest development priorities.
+
+We used heatmaps and comparative visualizations to communicate skill differences and develop targeted learning recommendations.
+
+The market benchmark was a project-defined prioritization measure rather than a directly observed employer proficiency requirement.
+
+## Machine Learning and Career Segmentation
+
+### Objective
+
+Beyond descriptive analysis, we applied unsupervised machine learning to identify groups of job postings with similar characteristics.
+
+The goal was to uncover meaningful career segments that could help job seekers evaluate opportunities based on experience requirements, technical expectations, and work arrangements.
+
+### K-Means Clustering
+
+We implemented K-Means clustering using Scikit-learn.
+
+The clustering features included:
+
+- Minimum years of experience.
+- Number of listed technical skills.
+- Number of listed software skills.
+- Work arrangement.
+
+K-Means groups observations based on similarities in their feature values, allowing patterns to emerge without requiring predefined target labels.
+
+### Principal Component Analysis
+
+Principal Component Analysis (PCA) was used to visualize the resulting clusters in a lower-dimensional representation.
+
+This helped communicate the structure of the job segments and examine their separation visually.
+
+### Model Evaluation
+
+| Model Component | Result |
+|---|---|
+| Algorithm | K-Means |
+| Learning approach | Unsupervised learning |
+| Number of clusters | 5 |
+| Visualization method | PCA |
+| Evaluation metric | Silhouette score |
+| Silhouette score | 0.40 |
+
+The silhouette score indicates moderate separation between the resulting clusters, suggesting that the segments capture meaningful patterns while retaining some overlap.
+
+The model was used for exploratory segmentation rather than predicting future salaries or hiring outcomes.
+
+## Career Segmentation Results
+
+The clustering analysis identified five job-market segments.
+
+| Segment | Postings | Work Arrangement | Median Salary |
+|---|---:|---|---:|
+| 1 | 261 | Not specified | $200,000 |
+| 2 | 170 | Hybrid | $186,125 |
+| 3 | 150 | Remote | $187,000 |
+| 4 | 128 | Not specified | $200,500 |
+| 5 | 51 | Onsite | $126,325 |
+
+The segments were further evaluated using salary distributions and experience requirements.
+
+Key observations included:
+
+- Segment 1 had a median minimum experience requirement of zero years, making it a potentially accessible starting point for early-career applicants.
+- Segment 3 represented 150 remote opportunities with a median advertised salary midpoint of approximately $187,000.
+- Segment 5 represented onsite opportunities and had the lowest median advertised salary midpoint.
+
+Salary comparisons are based on postings with usable compensation information within each segment.
+
+These findings illustrate how machine learning can supplement traditional market analysis by identifying groups of opportunities with similar characteristics.
+
+## Business and Career Recommendations
+
+We translated our analytical findings into practical recommendations for students and job seekers.
+
+### Prioritize Foundational Technical Skills
+
+Focus on Python, Machine Learning, and SQL before expanding into specialized frameworks and complementary technologies.
+
+### Explore Related Career Pathways
+
+Consider related job titles such as Machine Learning Engineer and AI Engineer rather than searching exclusively for Data Scientist positions.
+
+### Evaluate Early-Career Opportunities
+
+Review positions with limited or zero minimum experience requirements and assess the full job description before deciding whether to apply.
+
+### Consider Flexible Work Arrangements
+
+Explore remote and hybrid opportunities to broaden the potential job market.
+
+### Develop Targeted Learning Plans
+
+Use observed skill demand and individual proficiency assessments to identify professional development priorities.
+
+### Research Compensation Carefully
+
+Use advertised salary distributions as reference points while accounting for location, experience, job responsibilities, and incomplete salary coverage.
+
+## Analytics Website and Project Deliverables
+
+Our team developed a multi-page Quarto website to communicate the complete analytical workflow and findings.
+
+The website includes:
+
+- Project introduction and research scope.
+- Data preparation methodology.
+- Exploratory data analysis.
+- Market baseline findings.
+- Skill gap analysis.
+- Machine learning methodology.
+- Career evaluation.
+- Final recommendations.
+
+The GitHub repository contains the analytical code, Jupyter notebooks, Quarto source files, cleaned dataset, data dictionary, visualizations, and supporting documentation.
+
+This approach combines reproducible analytics with accessible communication for both technical and non-technical audiences.
+
+[Explore the Full Analytics Website](https://rs-nayak.github.io/ad688-career-evaluation-group5/){.btn .btn-primary target="_blank"}
+
+## Project Limitations
+
+Several limitations should be considered when interpreting the findings.
+
+- The dataset covers January through August 2026 rather than a complete calendar year.
+- The analysis focuses on one industry and occupational classification.
+- Only 240 of 760 postings contain usable salary information.
+- State information is unavailable for 264 postings.
+- Work arrangement information is unavailable for 389 postings.
+- Experience requirements are unspecified for 257 postings.
+- The clustering results depend on the selected features and model configuration.
+- Skill gap assessments are based on self-reported proficiency and a project-defined market benchmark.
+
+The findings describe the observed dataset rather than the entire Data Scientist labor market.
+
+## Future Enhancements
+
+Potential extensions of the project include:
+
+- Expanding the analysis across additional industries.
+- Comparing technical skill demand across career pathways.
+- Incorporating additional months and years of job-posting data.
+- Evaluating alternative clustering features and algorithms.
+- Improving salary and location data coverage.
+- Developing an interactive dashboard with user-controlled filters.
+- Extending the cloud-based data processing workflow to support larger datasets.
+
+## What I Learned
+
+This project strengthened my understanding of how cloud computing, data engineering, machine learning, and business analytics can work together to address a practical decision-making problem.
+
+I gained experience working with structured Parquet datasets, AWS computing concepts, PySpark transformations, data cleaning, feature engineering, exploratory analysis, unsupervised learning, and analytical communication.
+
+The project also reinforced the importance of reproducibility, collaborative development, transparent data-quality decisions, and communicating the limitations of analytical results.
+
+Beyond developing technical skills, I gained experience translating complex analytical findings into recommendations that are meaningful to real users.
+
+## Project Resources
+
+[Live Analytics Website](https://rs-nayak.github.io/ad688-career-evaluation-group5/){.btn .btn-primary target="_blank"}
+
+[GitHub Repository](https://github.com/rs-nayak/ad688-career-evaluation-group5){.btn .btn-outline-primary target="_blank"}
+
+[Data Preparation Documentation](https://rs-nayak.github.io/ad688-career-evaluation-group5/data_preparation.html){target="_blank"}
+
+---
+
+[← Back to Projects](../projects.qmd){.back-projects-btn}
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const elements = document.querySelectorAll(
+    "main h2, main h3, main p, main ul, main ol, main img, main table"
+  );
+
+  elements.forEach(function (element) {
+    element.classList.add("scroll-reveal");
+  });
+
+  const observer = new IntersectionObserver(
+    function (entries) {
+      entries.forEach(function (entry) {
+
+        if (entry.isIntersecting) {
+          entry.target.classList.add("revealed");
+          observer.unobserve(entry.target);
+        }
+
+      });
+    },
+    {
+      threshold: 0.12
+    }
+  );
+
+  elements.forEach(function (element) {
+    observer.observe(element);
+  });
+
+});
+</script>

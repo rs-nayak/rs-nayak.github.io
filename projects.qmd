@@ -40,23 +40,43 @@ Python • Pandas • NumPy • Scikit-learn • Statsmodels • DistilBERT • 
 
 ::: {.g-col-12 .g-col-md-4 .project-card}
 
-### Retrieval-Augmented Generation (RAG)
-
-<div class="project-status">
-<span class="status-dot"></span>
-In Progress
-</div>
+### SkinSense AI | Retrieval-Augmented Generation (RAG)
 
 **AI Engineering**
 
-Currently developing a RAG system that combines document retrieval, vector search, and large language models to generate responses grounded in relevant source information.
+An end-to-end AI-powered skincare assistant leveraging semantic search, vector databases, and large language models to deliver context-grounded answers with source attribution through an interactive chatbot.
 
 <div class="project-tools">
-Python • FastAPI • LLMs • Embeddings • Vector Search • RAG • NLP
+Python • FastAPI • Gemini API • ChromaDB • Streamlit • RAG • NLP
 </div>
 
 [View Project →](projects/rag-system.qmd){.project-link}
 
 :::
+
+
+## Data Science Career Market Analytics | AWS & PySpark
+
+**Boston University | Graduate Cloud Computing Project**
+
+An end-to-end cloud analytics project analyzing 760 Data Scientist job postings using AWS, PySpark, exploratory data analysis, skill gap assessment, and K-Means clustering to identify market trends and develop actionable career recommendations.
+
+<div class="project-tech">
+<span>AWS</span>
+<span>Amazon EC2</span>
+<span>Python</span>
+<span>PySpark</span>
+<span>Apache Spark</span>
+<span>Parquet</span>
+<span>Scikit-learn</span>
+<span>Machine Learning</span>
+
+**Status:** Completed
+
+[View Project](projects/career-analytics.qmd){.btn .btn-outline-primary}
+
+[Live Website](https://rs-nayak.github.io/ad688-career-evaluation-group5/){.btn .btn-outline-primary target="_blank"}
+
+[GitHub](https://github.com/rs-nayak/ad688-career-evaluation-group5){.btn .btn-outline-primary target="_blank"}
 
 :::

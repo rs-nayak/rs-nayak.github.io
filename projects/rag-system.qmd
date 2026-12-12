@@ -1,84 +1,275 @@
+
 ---
-title: "Retrieval-Augmented Generation (RAG) System"
+title: "SkinSense AI | Retrieval-Augmented Generation (RAG)"
 ---
 
 [← Back to Projects](../projects.qmd){.back-projects-btn}
 
 **AI Engineering Project | The Build Fellowship, Open Avenues Foundation**
 
-**Status:** In Progress
+**Status:** Completed Functional Prototype
 
 <div class="project-tech">
 <span>Python</span>
+<span>Gemini API</span>
+<span>ChromaDB</span>
 <span>FastAPI</span>
+<span>Streamlit</span>
 <span>LLMs</span>
 <span>Embeddings</span>
-<span>Vector Search</span>
+<span>Semantic Search</span>
 <span>RAG</span>
 </div>
 
+[View GitHub Repository](https://github.com/rs-nayak/oaf-rag-build-project){.btn .btn-outline-primary target="_blank"}
+
 ## Project Overview
 
-I am currently working on a Retrieval-Augmented Generation (RAG) project focused on building a system that can answer questions using information retrieved from a collection of documents.
+SkinSense AI is an end-to-end Retrieval-Augmented Generation (RAG) application designed to make skincare knowledge more accessible, traceable, and conversational.
 
-The goal of the project is to explore how large language models can be combined with external information sources so that generated responses are grounded in relevant document content rather than relying only on the model's existing knowledge.
+The application allows users to ask natural-language questions about skincare routines, acne prevention, moisturizers, retinoids, and healthy skin habits.
+
+Rather than relying solely on a large language model's existing knowledge, SkinSense AI retrieves relevant information from a curated collection of skincare reference documents before generating a response.
+
+I developed a modular document ingestion and retrieval pipeline, integrated Google's Gemini API and ChromaDB, and connected the AI system to an interactive Streamlit frontend through a FastAPI backend.
+
+## Application Demo
+
+The application provides a chat-style interface where users can submit skincare questions, receive context-grounded responses, and inspect the retrieved source references.
+
+![SkinSense AI application demonstrating natural-language question answering and document-based retrieval.](assets/skinsense-demo.png){width=100%}
+
+The interface makes the underlying AI system accessible without requiring users to interact directly with the code, API, or vector database.
+
+## The Problem
+
+Although skincare information is widely available, finding relevant and reliable guidance can be challenging.
+
+- **Fragmented information:** Users often need to search across multiple articles and reference documents.
+- **Limited transparency:** General-purpose AI chatbots may generate responses without identifying their supporting sources.
+- **Accessibility:** Technical terminology and lengthy documents can make skincare information difficult to navigate.
+
+SkinSense AI addresses these challenges by combining semantic search, generative AI, and visible source references within a single application.
 
 ## What is RAG?
 
-Retrieval-Augmented Generation combines information retrieval with a large language model.
+Retrieval-Augmented Generation combines information retrieval with a large language model to generate responses grounded in external knowledge.
 
-Instead of sending a question directly to the language model, the system first searches a collection of documents for information that is relevant to the user's question. The retrieved context is then provided to the language model along with the question so it can generate a more informed and grounded response.
+Instead of sending a question directly to the language model, the system first searches a knowledge base for relevant information. The retrieved context is then provided to the model alongside the user's question.
 
-At a high level, the process follows:
+This approach allows AI applications to incorporate domain-specific information without retraining the underlying language model.
 
-**Documents → Processing & Chunking → Embeddings → Vector Search → Relevant Context → LLM → Response**
+## System Architecture
 
-## What I'm Working On
+The application consists of two primary workflows: preparing the knowledge base and answering user questions.
 
-My work on the project involves developing and connecting the different components of the RAG pipeline, including:
+### 1. Document Ingestion Pipeline
 
-- Preparing and processing source documents for retrieval.
-- Breaking larger documents into smaller chunks that can be searched more effectively.
-- Creating embeddings that represent the meaning of document content numerically.
-- Using vector similarity search to identify document chunks that are most relevant to a user's question.
-- Providing retrieved context to a large language model before generating a response.
-- Developing the backend workflow needed to connect retrieval and generation.
-- Using FastAPI to support communication between different components of the system.
-- Testing different approaches to improve the relevance and quality of retrieved information.
+**Reference PDFs → Document Processing → Chunking → Embeddings → ChromaDB**
 
-## Why Retrieval Matters
+- Load and process skincare reference documents.
+- Divide documents into overlapping text passages.
+- Generate embeddings that numerically represent the semantic meaning of each passage.
+- Store embeddings, document content, and source metadata in ChromaDB.
 
-One of the main challenges in a RAG system is making sure the model receives the right information before it generates an answer.
+### 2. Retrieval and Generation Pipeline
 
-If the retrieval step returns irrelevant or incomplete context, even a strong language model may produce a weak response. Because of this, I am learning that building a RAG system involves more than simply connecting a vector database to an LLM. Decisions around document preparation, chunking, embeddings, retrieval, and prompting can all affect the final result.
+**User Question → Query Embedding → Semantic Search → Retrieved Context → Gemini LLM → Answer with Sources**
 
-## Current Focus
+- Convert the user's question into an embedding.
+- Perform vector similarity search against the knowledge base.
+- Retrieve the four most relevant passages by default.
+- Provide the retrieved context and question to the language model.
+- Generate a context-grounded response and display retrieved source references.
 
-Since this project is still in progress, I am continuing to develop and test the different parts of the pipeline.
+## Knowledge Base and Retrieval Strategy
 
-My current focus is on understanding how the retrieval and generation components work together, improving the quality of retrieved context, and building a reliable workflow for moving from a user's question to a grounded response.
+The knowledge base consists of seven focused skincare reference documents covering acne prevention, acne treatment, healthy skincare habits, moisturizers, retinoids, and skincare routines.
 
-As the project progresses, I plan to continue evaluating the system and documenting the final architecture, implementation decisions, and results.
+| Component | Configuration |
+|---|---|
+| Reference documents | 7 skincare PDFs |
+| Indexed passages | 49 chunks |
+| Chunk size | 1,250 characters |
+| Chunk overlap | 50 characters |
+| Default retrieval | Top 4 relevant chunks |
+| Vector database | ChromaDB |
+| AI provider | Google Gemini |
+| Backend | FastAPI |
+| Frontend | Streamlit |
 
-## What I'm Learning
+I experimented with document chunking and retrieval configurations to understand how different parameters influence the information provided to the language model.
 
-This project is giving me hands-on experience with a different area of data and AI than my previous analytics projects. In addition to working with Python, I am learning how unstructured documents can be transformed into searchable representations and how retrieval systems can be integrated with large language models.
+Larger chunks were selected to preserve more contextual information, while overlapping text helps retain continuity between adjacent passages.
 
-It has also helped me better understand the importance of the systems surrounding an AI model. The quality of an AI application depends not only on the model itself, but also on how information is processed, retrieved, passed to the model, and returned to the user.
+Semantic search allows the application to retrieve information based on meaning rather than relying exclusively on exact keyword matches.
 
-## Project Status
+## Technical Implementation
 
-**Currently in development.**
+### Modular RAG Pipeline
 
-I will continue updating this project as I complete the RAG pipeline and evaluate its performance.
+I developed a modular Python pipeline that separates the core responsibilities of the application:
 
-[← Back to Projects](../projects.qmd)
+- Document loading and processing.
+- Text chunking.
+- Embedding generation.
+- Vector storage.
+- Semantic retrieval.
+- Prompt construction and response generation.
+
+This architecture makes individual components easier to test, maintain, and modify independently.
+
+### FastAPI Backend
+
+I developed a REST API backend to connect the retrieval and generation pipeline with the user interface.
+
+The backend includes three primary endpoints:
+
+| Endpoint | Function |
+|---|---|
+| `/ask` | Processes questions and returns generated answers with retrieved sources |
+| `/ingest` | Processes documents and adds them to the knowledge base |
+| `/health` | Reports application, provider, and vector index status |
+
+Separating the backend from the frontend allows the underlying AI pipeline to operate independently of the user interface.
+
+### Streamlit Frontend
+
+I developed an interactive Streamlit chatbot that communicates with the FastAPI backend.
+
+The interface allows users to:
+
+- Submit natural-language skincare questions.
+- Receive AI-generated responses based on retrieved context.
+- Expand and inspect retrieved source references.
+- Interact with the application without accessing the underlying technical infrastructure.
+
+## Example Use Cases
+
+SkinSense AI supports questions such as:
+
+- What are some common skincare habits that can worsen acne, and how can I avoid them?
+- I'm in my 20s with oily skin. Can you recommend a morning skincare routine?
+- What is the difference between retinol and retinoids, and which should a beginner consider?
+- Why is moisturizing important for acne-prone skin?
+
+These examples demonstrate how users can interact with domain-specific knowledge through everyday language rather than manually searching individual documents.
+
+The application is intended for educational purposes and is not designed to diagnose skin conditions or replace professional medical advice.
+
+## Key Outcomes
+
+Through this project, I developed a functional end-to-end AI application that:
+
+- Transforms seven unstructured PDF documents into a searchable knowledge base containing 49 indexed passages.
+- Uses embeddings and vector similarity search to retrieve relevant information.
+- Integrates retrieved context with a large language model to generate responses.
+- Preserves document metadata to provide source visibility.
+- Connects a modular Python backend with an interactive frontend through REST APIs.
+
+The project demonstrates the practical application of generative AI, semantic search, vector databases, API development, and full-stack AI application engineering.
+
+## Challenges and Technical Decisions
+
+One of the most important challenges in developing a RAG application is ensuring that the language model receives relevant and sufficiently detailed context.
+
+During development, I explored several technical considerations:
+
+- **Chunking strategy:** Balancing passage size with contextual completeness.
+- **Retrieval configuration:** Determining how many relevant passages to retrieve for each question.
+- **Source attribution:** Preserving document metadata throughout the retrieval pipeline.
+- **Prompt engineering:** Structuring retrieved information to support context-grounded responses.
+- **System architecture:** Separating backend functionality from the frontend to improve maintainability.
+
+These decisions reinforced that the effectiveness of an AI application depends not only on the language model, but also on the quality of the data, retrieval strategy, and surrounding system architecture.
+
+## Current Limitations
+
+Although SkinSense AI is a functional prototype, several opportunities remain for improvement.
+
+- The knowledge base is currently limited to seven reference documents.
+- Each question is processed independently without persistent conversational memory.
+- Some generated responses may be incomplete due to generation limits.
+- Formal benchmarking of retrieval relevance, answer accuracy, completeness, and response time remains a future step.
+- The application currently runs locally rather than through a publicly hosted deployment.
+
+## Future Enhancements
+
+Future development opportunities include:
+
+- Expanding the knowledge base with additional reviewed skincare resources.
+- Introducing conversational memory to support contextual follow-up questions.
+- Developing an evaluation framework to measure retrieval quality, answer accuracy, and response latency.
+- Improving response completeness and generation reliability.
+- Deploying the frontend and backend to make the application publicly accessible.
+
+## What I Learned
+
+This project expanded my experience beyond traditional data analytics into applied AI engineering and full-stack AI application development.
+
+I gained hands-on experience with document processing, embeddings, vector databases, semantic search, large language model integration, REST API development, and interactive application design.
+
+More importantly, I developed a deeper understanding of how individual AI components work together to create a functional product.
+
+Building a reliable AI application requires thoughtful decisions about data preparation, retrieval, system architecture, response generation, and the overall user experience.
+
+## Running the Application
+
+The application can be run locally using Git, Python 3.11+, uv, and a Gemini API key.
+
+### Step 1: Clone the repository
+
+```bash
+git clone -b student-starter https://github.com/rs-nayak/oaf-rag-build-project.git
+cd oaf-rag-build-project
+uv sync
+```
+
+### Step 2: Configure the environment
+
+```bash
+cp .env.example .env
+```
+
+Add your Gemini API key to the `.env` file and configure the language model and embedding provider settings.
+
+### Step 3: Initialize the knowledge base
+
+```bash
+uv run python scripts/ingest.py --path data/skincare_ingredients --chunk-size 1250 --chunk-overlap 50
+```
+
+### Step 4: Start the FastAPI backend
+
+```bash
+uv run uvicorn rag.api.main:app --reload
+```
+
+### Step 5: Launch the Streamlit frontend
+
+Open a separate terminal and run:
+
+```bash
+uv run streamlit run frontend.py
+```
+
+Open [http://localhost:8501](http://localhost:8501) or the local URL displayed in the terminal.
+
+## Project Repository
+
+The source code, technical implementation, and project structure are available on GitHub.
+
+[View SkinSense AI on GitHub](https://github.com/rs-nayak/oaf-rag-build-project){.btn .btn-outline-primary target="_blank"}
+
+---
+
+[← Back to Projects](../projects.qmd){.back-projects-btn}
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
 
   const elements = document.querySelectorAll(
-    "main h2, main h3, main p, main ul, main ol, main img"
+    "main h2, main h3, main p, main ul, main ol, main img, main table"
   );
 
   elements.forEach(function (element) {
