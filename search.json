@@ -1,96 +1,5 @@
 [
   {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
-    "section": "",
-    "text": "Thanks for visiting my portfolio! I’m always happy to connect with people in analytics, technology, and related fields.\nWhether you’d like to discuss an opportunity, a project, or just connect, feel free to reach out.\n\n\nEmail\nrsnayak@bu.edu\nGitHub\nView my GitHub!"
-  },
-  {
-    "objectID": "contact.html#contact-me",
-    "href": "contact.html#contact-me",
-    "title": "Contact",
-    "section": "",
-    "text": "Email\nrsnayak@bu.edu\nGitHub\nView my GitHub!"
-  },
-  {
-    "objectID": "projects/delivery-analysis.html",
-    "href": "projects/delivery-analysis.html",
-    "title": "Delivery Performance Analysis",
-    "section": "",
-    "text": "← Back to Projects\nBusiness Intelligence Project | The Build Fellowship, Open Avenues Foundation"
-  },
-  {
-    "objectID": "projects/delivery-analysis.html#project-overview",
-    "href": "projects/delivery-analysis.html#project-overview",
-    "title": "Delivery Performance Analysis",
-    "section": "Project Overview",
-    "text": "Project Overview\nThis project focused on understanding what drives changes in delivery performance and truck capacity. I analyzed delivery operations from 2022–2025 and combined the data with historical temperature patterns from Dallas, Texas to explore whether changes in temperature were related to delivery demand, truck planning, and rescheduling.\nThe main goal was to separate the effects of seasonal demand from temperature and identify where operational planning could be improved."
-  },
-  {
-    "objectID": "projects/delivery-analysis.html#business-questions",
-    "href": "projects/delivery-analysis.html#business-questions",
-    "title": "Delivery Performance Analysis",
-    "section": "Business Questions",
-    "text": "Business Questions\nI focused the analysis around three main questions:\n\nWhen does delivery demand peak throughout the year?\nHow closely does actual truck capacity match expected capacity?\nDoes temperature have a meaningful relationship with delivery demand, truck capacity, or rescheduling?"
-  },
-  {
-    "objectID": "projects/delivery-analysis.html#delivery-demand",
-    "href": "projects/delivery-analysis.html#delivery-demand",
-    "title": "Delivery Performance Analysis",
-    "section": "Delivery Demand",
-    "text": "Delivery Demand\n\nDelivery volume shows a clear seasonal pattern. Average volume increased from approximately 12.8 million pounds in January to 17.3 million pounds in April, making March and April the busiest period of the year.\nAfter the spring peak, volume generally declined, although there was another increase in July. This pattern suggested that demand was not evenly distributed throughout the year and that capacity planning should account for predictable seasonal changes."
-  },
-  {
-    "objectID": "projects/delivery-analysis.html#truck-capacity",
-    "href": "projects/delivery-analysis.html#truck-capacity",
-    "title": "Delivery Performance Analysis",
-    "section": "Truck Capacity",
-    "text": "Truck Capacity\n\nComparing expected and actual trucks revealed a consistent capacity gap. Actual truck availability remained below expected truck requirements throughout the year.\nThe largest shortage occurred around June, when expected trucks reached approximately 50.7 while actual trucks were only around 40.2. The consistently negative truck variance showed that the operation was regularly working with fewer trucks than expected.\nThis was important because it showed that the challenge was not simply changing delivery demand. There was also a persistent difference between planned capacity and the resources actually available."
-  },
-  {
-    "objectID": "projects/delivery-analysis.html#relationship-between-operational-variables",
-    "href": "projects/delivery-analysis.html#relationship-between-operational-variables",
-    "title": "Delivery Performance Analysis",
-    "section": "Relationship Between Operational Variables",
-    "text": "Relationship Between Operational Variables\n\nI used a correlation matrix to better understand how the operational variables moved together.\nSome of the strongest relationships included:\n\nDelivery pounds and delivery quantity: 0.93\nExpected and actual trucks: 0.61\nTemperature and expected trucks: 0.79\nTemperature and actual trucks: 0.61\nRescheduled quantity and reschedule rate: 0.79\n\nOne result that stood out was the difference between temperature’s relationship with expected trucks and its relationship with actual delivery activity. Temperature had a relatively strong relationship with expected truck requirements, but weaker relationships with total delivery pounds (0.39) and delivery quantity (0.49).\nThis suggested that temperature and seasonality may be more closely connected to planning decisions than to actual delivery demand itself."
-  },
-  {
-    "objectID": "projects/delivery-analysis.html#temperature-and-truck-planning",
-    "href": "projects/delivery-analysis.html#temperature-and-truck-planning",
-    "title": "Delivery Performance Analysis",
-    "section": "Temperature and Truck Planning",
-    "text": "Temperature and Truck Planning\nThe temperature relationship became clearer when I looked at expected and actual trucks separately.\n\n\nExpected Trucks\n\nTemperature had a relatively strong positive relationship with expected truck requirements (r = 0.79). As average temperatures increased, the number of trucks expected by the operation generally increased as well.\n\n\nActual Trucks\n\nThe relationship between temperature and actual trucks was weaker (r = 0.61). Actual truck availability varied more and did not increase as consistently with temperature.\n\n\nLooking at these results together helped distinguish planning from actual capacity. Expected truck requirements responded more closely to seasonal temperature patterns, while the number of trucks actually available did not follow those patterns as strongly."
-  },
-  {
-    "objectID": "projects/delivery-analysis.html#key-findings",
-    "href": "projects/delivery-analysis.html#key-findings",
-    "title": "Delivery Performance Analysis",
-    "section": "Key Findings",
-    "text": "Key Findings\nOverall, the analysis showed that seasonal demand and capacity constraints were more important drivers of delivery performance than temperature alone.\n\nDelivery demand increased significantly during the spring and peaked around March and April.\nActual truck capacity remained below expected capacity throughout the year.\nTruck shortages continued during periods of high demand and were particularly large around June.\nHigher demand was associated with increased rescheduling.\nTemperature had relatively weak relationships with actual delivery activity.\nTemperature had a stronger relationship with expected truck requirements, suggesting a greater connection to operational planning than to delivery performance itself."
-  },
-  {
-    "objectID": "projects/delivery-analysis.html#business-recommendations",
-    "href": "projects/delivery-analysis.html#business-recommendations",
-    "title": "Delivery Performance Analysis",
-    "section": "Business Recommendations",
-    "text": "Business Recommendations\nBased on these findings, I identified three areas where operational planning could be improved:\n\nImprove truck allocation during peak spring demand. March and April consistently showed some of the highest delivery activity, so additional capacity should be planned before the seasonal increase occurs.\nIncrease capacity planning during periods with larger truck shortages. The gap between expected and actual trucks was especially noticeable around June, suggesting that expected demand was not always matched by available resources.\nPlan around demand patterns rather than temperature alone. Temperature provides useful seasonal context, but the analysis showed that actual delivery demand and capacity constraints are more important indicators for resource allocation."
-  },
-  {
-    "objectID": "projects/delivery-analysis.html#limitations",
-    "href": "projects/delivery-analysis.html#limitations",
-    "title": "Delivery Performance Analysis",
-    "section": "Limitations",
-    "text": "Limitations\nThere were several limitations to consider when interpreting the results.\nThe temperature data represented long-term historical averages from 1948–2022, while the operational delivery data covered 2022–2025. This required the analysis to assume that more recent temperature patterns were reasonably consistent with historical seasonal averages.\nAggregating the data by month also resulted in only 12 monthly observations, which limits the depth of statistical analysis that can be performed.\nFinally, other factors that could affect delivery performance, such as labor availability, fuel costs, holidays, and other operational conditions, were not included in the dataset."
-  },
-  {
-    "objectID": "projects/delivery-analysis.html#takeaway",
-    "href": "projects/delivery-analysis.html#takeaway",
-    "title": "Delivery Performance Analysis",
-    "section": "Takeaway",
-    "text": "Takeaway\nThis project helped me see how an initial question about weather developed into a broader operational finding. Temperature showed some relationship with truck planning, but the larger issue was the mismatch between seasonal demand and available capacity.\nThe analysis ultimately shifted the focus from simply asking whether weather affects deliveries to identifying when capacity shortages occur and how historical demand patterns can be used to plan resources more effectively.\n← Back to Projects"
-  },
-  {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About Me",
@@ -123,63 +32,7 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Here are a few projects that highlight my experience across business intelligence, data analytics, machine learning, and AI. Click on a project to learn more about the methods, analysis, and results.\n\n\nDelivery Performance Analysis\nBusiness Intelligence & Operations Analytics\nAnalyzed delivery operations from 2022–2025 to understand seasonal demand, truck capacity constraints, rescheduling patterns, and the relationship between temperature and operational performance.\n\nPython • Pandas • NumPy • Matplotlib • Seaborn • Statistical Analysis • Correlation Analysis\n\nView Project →\n\n\nAirbnb Rentals in Zurich\nMachine Learning & Market Analytics\nAnalyzed 2,534 Airbnb listings across Zurich using statistical modeling, machine learning, NLP, and clustering to explore pricing, host behavior, and distinct market segments.\n\nPython • Pandas • NumPy • Scikit-learn • Statsmodels • DistilBERT • K-Means • NLP\n\nView Project →\n\n\nRetrieval-Augmented Generation (RAG)\n\n In Progress\n\nAI Engineering\nCurrently developing a RAG system that combines document retrieval, vector search, and large language models to generate responses grounded in relevant source information.\n\nPython • FastAPI • LLMs • Embeddings • Vector Search • RAG • NLP\n\nView Project →"
-  },
-  {
-    "objectID": "projects/rag-system.html",
-    "href": "projects/rag-system.html",
-    "title": "Retrieval-Augmented Generation (RAG) System",
-    "section": "",
-    "text": "← Back to Projects\nAI Engineering Project | The Build Fellowship, Open Avenues Foundation\nStatus: In Progress"
-  },
-  {
-    "objectID": "projects/rag-system.html#project-overview",
-    "href": "projects/rag-system.html#project-overview",
-    "title": "Retrieval-Augmented Generation (RAG) System",
-    "section": "Project Overview",
-    "text": "Project Overview\nI am currently working on a Retrieval-Augmented Generation (RAG) project focused on building a system that can answer questions using information retrieved from a collection of documents.\nThe goal of the project is to explore how large language models can be combined with external information sources so that generated responses are grounded in relevant document content rather than relying only on the model’s existing knowledge."
-  },
-  {
-    "objectID": "projects/rag-system.html#what-is-rag",
-    "href": "projects/rag-system.html#what-is-rag",
-    "title": "Retrieval-Augmented Generation (RAG) System",
-    "section": "What is RAG?",
-    "text": "What is RAG?\nRetrieval-Augmented Generation combines information retrieval with a large language model.\nInstead of sending a question directly to the language model, the system first searches a collection of documents for information that is relevant to the user’s question. The retrieved context is then provided to the language model along with the question so it can generate a more informed and grounded response.\nAt a high level, the process follows:\nDocuments → Processing & Chunking → Embeddings → Vector Search → Relevant Context → LLM → Response"
-  },
-  {
-    "objectID": "projects/rag-system.html#what-im-working-on",
-    "href": "projects/rag-system.html#what-im-working-on",
-    "title": "Retrieval-Augmented Generation (RAG) System",
-    "section": "What I’m Working On",
-    "text": "What I’m Working On\nMy work on the project involves developing and connecting the different components of the RAG pipeline, including:\n\nPreparing and processing source documents for retrieval.\nBreaking larger documents into smaller chunks that can be searched more effectively.\nCreating embeddings that represent the meaning of document content numerically.\nUsing vector similarity search to identify document chunks that are most relevant to a user’s question.\nProviding retrieved context to a large language model before generating a response.\nDeveloping the backend workflow needed to connect retrieval and generation.\nUsing FastAPI to support communication between different components of the system.\nTesting different approaches to improve the relevance and quality of retrieved information."
-  },
-  {
-    "objectID": "projects/rag-system.html#why-retrieval-matters",
-    "href": "projects/rag-system.html#why-retrieval-matters",
-    "title": "Retrieval-Augmented Generation (RAG) System",
-    "section": "Why Retrieval Matters",
-    "text": "Why Retrieval Matters\nOne of the main challenges in a RAG system is making sure the model receives the right information before it generates an answer.\nIf the retrieval step returns irrelevant or incomplete context, even a strong language model may produce a weak response. Because of this, I am learning that building a RAG system involves more than simply connecting a vector database to an LLM. Decisions around document preparation, chunking, embeddings, retrieval, and prompting can all affect the final result."
-  },
-  {
-    "objectID": "projects/rag-system.html#current-focus",
-    "href": "projects/rag-system.html#current-focus",
-    "title": "Retrieval-Augmented Generation (RAG) System",
-    "section": "Current Focus",
-    "text": "Current Focus\nSince this project is still in progress, I am continuing to develop and test the different parts of the pipeline.\nMy current focus is on understanding how the retrieval and generation components work together, improving the quality of retrieved context, and building a reliable workflow for moving from a user’s question to a grounded response.\nAs the project progresses, I plan to continue evaluating the system and documenting the final architecture, implementation decisions, and results."
-  },
-  {
-    "objectID": "projects/rag-system.html#what-im-learning",
-    "href": "projects/rag-system.html#what-im-learning",
-    "title": "Retrieval-Augmented Generation (RAG) System",
-    "section": "What I’m Learning",
-    "text": "What I’m Learning\nThis project is giving me hands-on experience with a different area of data and AI than my previous analytics projects. In addition to working with Python, I am learning how unstructured documents can be transformed into searchable representations and how retrieval systems can be integrated with large language models.\nIt has also helped me better understand the importance of the systems surrounding an AI model. The quality of an AI application depends not only on the model itself, but also on how information is processed, retrieved, passed to the model, and returned to the user."
-  },
-  {
-    "objectID": "projects/rag-system.html#project-status",
-    "href": "projects/rag-system.html#project-status",
-    "title": "Retrieval-Augmented Generation (RAG) System",
-    "section": "Project Status",
-    "text": "Project Status\nCurrently in development.\nI will continue updating this project as I complete the RAG pipeline and evaluate its performance.\n← Back to Projects"
+    "text": "Here are a few projects that highlight my experience across business intelligence, data analytics, cloud computing, machine learning, and AI. Click on a project to learn more about the methods, analysis, and results.\n\n\nDelivery Performance Analysis\nBusiness Intelligence & Operations Analytics\nAnalyzed delivery operations from 2022–2025 to understand seasonal demand, truck capacity constraints, rescheduling patterns, and the relationship between temperature and operational performance.\n\nPython • Pandas • NumPy • Matplotlib • Seaborn • Statistical Analysis • Correlation Analysis\n\nView Project →\n\n\nAirbnb Rentals in Zurich\nMachine Learning & Market Analytics\nAnalyzed 2,534 Airbnb listings across Zurich using statistical modeling, machine learning, NLP, and clustering to explore pricing, host behavior, and distinct market segments.\n\nPython • Pandas • NumPy • Scikit-learn • Statsmodels • DistilBERT • K-Means • NLP\n\nView Project →\n\n\nSkinSense AI | Retrieval-Augmented Generation (RAG)\nAI Engineering\nAn end-to-end AI-powered skincare assistant leveraging semantic search, vector databases, and large language models to deliver context-grounded answers with source attribution through an interactive chatbot.\n\nPython • FastAPI • Gemini API • ChromaDB • Streamlit • RAG • NLP\n\nView Project →\n\n\nData Science Career Market Analytics\nCloud Computing & Machine Learning\nCollaborative graduate project analyzing 760 Data Scientist job postings using AWS, PySpark, exploratory data analysis, skill gap assessment, and K-Means clustering to identify labor market trends and develop actionable career recommendations.\n\nAWS • Amazon EC2 • Python • PySpark • Apache Spark • Parquet • Scikit-learn • K-Means • Quarto\n\nView Project →"
   },
   {
     "objectID": "projects/airbnb-zurich.html",
@@ -264,5 +117,334 @@
     "title": "Airbnb Rentals in Zurich",
     "section": "Takeaway",
     "text": "Takeaway\nThe biggest takeaway from this project was that there was no single model that explained the entire Airbnb market. Regression helped us investigate price, classification models explored listing and host behavior, the transformer allowed us to work with unstructured text, and clustering revealed broader market segments.\nWorking with several approaches on the same dataset also showed me how important it is to choose a method based on the question being asked rather than simply applying the most complex model available.\n← Back to Projects"
+  },
+  {
+    "objectID": "projects/rag-system.html",
+    "href": "projects/rag-system.html",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "",
+    "text": "← Back to Projects\nAI Engineering Project | The Build Fellowship, Open Avenues Foundation\nStatus: Completed Functional Prototype\nView GitHub Repository"
+  },
+  {
+    "objectID": "projects/rag-system.html#project-overview",
+    "href": "projects/rag-system.html#project-overview",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "Project Overview",
+    "text": "Project Overview\nSkinSense AI is an end-to-end Retrieval-Augmented Generation (RAG) application designed to make skincare knowledge more accessible, traceable, and conversational.\nThe application allows users to ask natural-language questions about skincare routines, acne prevention, moisturizers, retinoids, and healthy skin habits.\nRather than relying solely on a large language model’s existing knowledge, SkinSense AI retrieves relevant information from a curated collection of skincare reference documents before generating a response.\nI developed a modular document ingestion and retrieval pipeline, integrated Google’s Gemini API and ChromaDB, and connected the AI system to an interactive Streamlit frontend through a FastAPI backend."
+  },
+  {
+    "objectID": "projects/rag-system.html#application-demo",
+    "href": "projects/rag-system.html#application-demo",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "Application Demo",
+    "text": "Application Demo\nThe application provides a chat-style interface where users can submit skincare questions, receive context-grounded responses, and inspect the retrieved source references.\n\n\n\nSkinSense AI application demonstrating natural-language question answering and document-based retrieval.\n\n\nThe interface makes the underlying AI system accessible without requiring users to interact directly with the code, API, or vector database."
+  },
+  {
+    "objectID": "projects/rag-system.html#the-problem",
+    "href": "projects/rag-system.html#the-problem",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "The Problem",
+    "text": "The Problem\nAlthough skincare information is widely available, finding relevant and reliable guidance can be challenging.\n\nFragmented information: Users often need to search across multiple articles and reference documents.\nLimited transparency: General-purpose AI chatbots may generate responses without identifying their supporting sources.\nAccessibility: Technical terminology and lengthy documents can make skincare information difficult to navigate.\n\nSkinSense AI addresses these challenges by combining semantic search, generative AI, and visible source references within a single application."
+  },
+  {
+    "objectID": "projects/rag-system.html#what-is-rag",
+    "href": "projects/rag-system.html#what-is-rag",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "What is RAG?",
+    "text": "What is RAG?\nRetrieval-Augmented Generation combines information retrieval with a large language model to generate responses grounded in external knowledge.\nInstead of sending a question directly to the language model, the system first searches a knowledge base for relevant information. The retrieved context is then provided to the model alongside the user’s question.\nThis approach allows AI applications to incorporate domain-specific information without retraining the underlying language model."
+  },
+  {
+    "objectID": "projects/rag-system.html#system-architecture",
+    "href": "projects/rag-system.html#system-architecture",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "System Architecture",
+    "text": "System Architecture\nThe application consists of two primary workflows: preparing the knowledge base and answering user questions.\n\n1. Document Ingestion Pipeline\nReference PDFs → Document Processing → Chunking → Embeddings → ChromaDB\n\nLoad and process skincare reference documents.\nDivide documents into overlapping text passages.\nGenerate embeddings that numerically represent the semantic meaning of each passage.\nStore embeddings, document content, and source metadata in ChromaDB.\n\n\n\n2. Retrieval and Generation Pipeline\nUser Question → Query Embedding → Semantic Search → Retrieved Context → Gemini LLM → Answer with Sources\n\nConvert the user’s question into an embedding.\nPerform vector similarity search against the knowledge base.\nRetrieve the four most relevant passages by default.\nProvide the retrieved context and question to the language model.\nGenerate a context-grounded response and display retrieved source references."
+  },
+  {
+    "objectID": "projects/rag-system.html#knowledge-base-and-retrieval-strategy",
+    "href": "projects/rag-system.html#knowledge-base-and-retrieval-strategy",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "Knowledge Base and Retrieval Strategy",
+    "text": "Knowledge Base and Retrieval Strategy\nThe knowledge base consists of seven focused skincare reference documents covering acne prevention, acne treatment, healthy skincare habits, moisturizers, retinoids, and skincare routines.\n\n\n\nComponent\nConfiguration\n\n\n\n\nReference documents\n7 skincare PDFs\n\n\nIndexed passages\n49 chunks\n\n\nChunk size\n1,250 characters\n\n\nChunk overlap\n50 characters\n\n\nDefault retrieval\nTop 4 relevant chunks\n\n\nVector database\nChromaDB\n\n\nAI provider\nGoogle Gemini\n\n\nBackend\nFastAPI\n\n\nFrontend\nStreamlit\n\n\n\nI experimented with document chunking and retrieval configurations to understand how different parameters influence the information provided to the language model.\nLarger chunks were selected to preserve more contextual information, while overlapping text helps retain continuity between adjacent passages.\nSemantic search allows the application to retrieve information based on meaning rather than relying exclusively on exact keyword matches."
+  },
+  {
+    "objectID": "projects/rag-system.html#technical-implementation",
+    "href": "projects/rag-system.html#technical-implementation",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "Technical Implementation",
+    "text": "Technical Implementation\n\nModular RAG Pipeline\nI developed a modular Python pipeline that separates the core responsibilities of the application:\n\nDocument loading and processing.\nText chunking.\nEmbedding generation.\nVector storage.\nSemantic retrieval.\nPrompt construction and response generation.\n\nThis architecture makes individual components easier to test, maintain, and modify independently.\n\n\nFastAPI Backend\nI developed a REST API backend to connect the retrieval and generation pipeline with the user interface.\nThe backend includes three primary endpoints:\n\n\n\n\n\n\n\nEndpoint\nFunction\n\n\n\n\n/ask\nProcesses questions and returns generated answers with retrieved sources\n\n\n/ingest\nProcesses documents and adds them to the knowledge base\n\n\n/health\nReports application, provider, and vector index status\n\n\n\nSeparating the backend from the frontend allows the underlying AI pipeline to operate independently of the user interface.\n\n\nStreamlit Frontend\nI developed an interactive Streamlit chatbot that communicates with the FastAPI backend.\nThe interface allows users to:\n\nSubmit natural-language skincare questions.\nReceive AI-generated responses based on retrieved context.\nExpand and inspect retrieved source references.\nInteract with the application without accessing the underlying technical infrastructure."
+  },
+  {
+    "objectID": "projects/rag-system.html#example-use-cases",
+    "href": "projects/rag-system.html#example-use-cases",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "Example Use Cases",
+    "text": "Example Use Cases\nSkinSense AI supports questions such as:\n\nWhat are some common skincare habits that can worsen acne, and how can I avoid them?\nI’m in my 20s with oily skin. Can you recommend a morning skincare routine?\nWhat is the difference between retinol and retinoids, and which should a beginner consider?\nWhy is moisturizing important for acne-prone skin?\n\nThese examples demonstrate how users can interact with domain-specific knowledge through everyday language rather than manually searching individual documents.\nThe application is intended for educational purposes and is not designed to diagnose skin conditions or replace professional medical advice."
+  },
+  {
+    "objectID": "projects/rag-system.html#key-outcomes",
+    "href": "projects/rag-system.html#key-outcomes",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "Key Outcomes",
+    "text": "Key Outcomes\nThrough this project, I developed a functional end-to-end AI application that:\n\nTransforms seven unstructured PDF documents into a searchable knowledge base containing 49 indexed passages.\nUses embeddings and vector similarity search to retrieve relevant information.\nIntegrates retrieved context with a large language model to generate responses.\nPreserves document metadata to provide source visibility.\nConnects a modular Python backend with an interactive frontend through REST APIs.\n\nThe project demonstrates the practical application of generative AI, semantic search, vector databases, API development, and full-stack AI application engineering."
+  },
+  {
+    "objectID": "projects/rag-system.html#challenges-and-technical-decisions",
+    "href": "projects/rag-system.html#challenges-and-technical-decisions",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "Challenges and Technical Decisions",
+    "text": "Challenges and Technical Decisions\nOne of the most important challenges in developing a RAG application is ensuring that the language model receives relevant and sufficiently detailed context.\nDuring development, I explored several technical considerations:\n\nChunking strategy: Balancing passage size with contextual completeness.\nRetrieval configuration: Determining how many relevant passages to retrieve for each question.\nSource attribution: Preserving document metadata throughout the retrieval pipeline.\nPrompt engineering: Structuring retrieved information to support context-grounded responses.\nSystem architecture: Separating backend functionality from the frontend to improve maintainability.\n\nThese decisions reinforced that the effectiveness of an AI application depends not only on the language model, but also on the quality of the data, retrieval strategy, and surrounding system architecture."
+  },
+  {
+    "objectID": "projects/rag-system.html#current-limitations",
+    "href": "projects/rag-system.html#current-limitations",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "Current Limitations",
+    "text": "Current Limitations\nAlthough SkinSense AI is a functional prototype, several opportunities remain for improvement.\n\nThe knowledge base is currently limited to seven reference documents.\nEach question is processed independently without persistent conversational memory.\nSome generated responses may be incomplete due to generation limits.\nFormal benchmarking of retrieval relevance, answer accuracy, completeness, and response time remains a future step.\nThe application currently runs locally rather than through a publicly hosted deployment."
+  },
+  {
+    "objectID": "projects/rag-system.html#future-enhancements",
+    "href": "projects/rag-system.html#future-enhancements",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "Future Enhancements",
+    "text": "Future Enhancements\nFuture development opportunities include:\n\nExpanding the knowledge base with additional reviewed skincare resources.\nIntroducing conversational memory to support contextual follow-up questions.\nDeveloping an evaluation framework to measure retrieval quality, answer accuracy, and response latency.\nImproving response completeness and generation reliability.\nDeploying the frontend and backend to make the application publicly accessible."
+  },
+  {
+    "objectID": "projects/rag-system.html#what-i-learned",
+    "href": "projects/rag-system.html#what-i-learned",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "What I Learned",
+    "text": "What I Learned\nThis project expanded my experience beyond traditional data analytics into applied AI engineering and full-stack AI application development.\nI gained hands-on experience with document processing, embeddings, vector databases, semantic search, large language model integration, REST API development, and interactive application design.\nMore importantly, I developed a deeper understanding of how individual AI components work together to create a functional product.\nBuilding a reliable AI application requires thoughtful decisions about data preparation, retrieval, system architecture, response generation, and the overall user experience."
+  },
+  {
+    "objectID": "projects/rag-system.html#running-the-application",
+    "href": "projects/rag-system.html#running-the-application",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "Running the Application",
+    "text": "Running the Application\nThe application can be run locally using Git, Python 3.11+, uv, and a Gemini API key.\n\nStep 1: Clone the repository\ngit clone -b student-starter https://github.com/rs-nayak/oaf-rag-build-project.git\ncd oaf-rag-build-project\nuv sync\n\n\nStep 2: Configure the environment\ncp .env.example .env\nAdd your Gemini API key to the .env file and configure the language model and embedding provider settings.\n\n\nStep 3: Initialize the knowledge base\nuv run python scripts/ingest.py --path data/skincare_ingredients --chunk-size 1250 --chunk-overlap 50\n\n\nStep 4: Start the FastAPI backend\nuv run uvicorn rag.api.main:app --reload\n\n\nStep 5: Launch the Streamlit frontend\nOpen a separate terminal and run:\nuv run streamlit run frontend.py\nOpen http://localhost:8501 or the local URL displayed in the terminal."
+  },
+  {
+    "objectID": "projects/rag-system.html#project-repository",
+    "href": "projects/rag-system.html#project-repository",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "Project Repository",
+    "text": "Project Repository\nThe source code, technical implementation, and project structure are available on GitHub.\nView SkinSense AI on GitHub\n\n← Back to Projects"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Thanks for visiting my portfolio! I’m always happy to connect with people in analytics, technology, and related fields.\nWhether you’d like to discuss an opportunity, a project, or just connect, feel free to reach out.\n\n\nEmail\nrsnayak@bu.edu\nGitHub\nView my GitHub!"
+  },
+  {
+    "objectID": "contact.html#contact-me",
+    "href": "contact.html#contact-me",
+    "title": "Contact",
+    "section": "",
+    "text": "Email\nrsnayak@bu.edu\nGitHub\nView my GitHub!"
+  },
+  {
+    "objectID": "projects/career-analytics.html",
+    "href": "projects/career-analytics.html",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "",
+    "text": "← Back to Projects\nCloud Computing & Machine Learning Project | Boston University — AD688\nStatus: Completed\nProject Type: Collaborative Graduate Academic Project\nTeam: Richa Nayak, Benjamin Nagle, James Lillis, Victoria Loukas\nView Live Project\nView GitHub Repository"
+  },
+  {
+    "objectID": "projects/career-analytics.html#project-overview",
+    "href": "projects/career-analytics.html#project-overview",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Project Overview",
+    "text": "Project Overview\nThis project explores career opportunities for Data Scientists within the Scientific Research and Development Services industry (NAICS 5417) using real-world labor market data from the Boston University MET Career Compass dataset.\nAs part of a four-person graduate project team, I worked on an end-to-end analytics workflow combining cloud computing, data engineering, exploratory data analysis, skill gap evaluation, and unsupervised machine learning.\nThe project translates raw job-posting data into actionable insights that help students, early-career professionals, and career transitioners understand employer expectations, identify technical skill gaps, and make informed career decisions.\nOur final deliverable was a publicly accessible analytics website developed using Quarto, supported by a documented GitHub repository."
+  },
+  {
+    "objectID": "projects/career-analytics.html#project-at-a-glance",
+    "href": "projects/career-analytics.html#project-at-a-glance",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Project at a Glance",
+    "text": "Project at a Glance\n\n\n\nMetric\nResult\n\n\n\n\nJob postings analyzed\n760\n\n\nAnalytical variables\n27\n\n\nDuplicate records removed\n190\n\n\nMedian advertised salary midpoint\n$187,675\n\n\nRemote or hybrid opportunities\n320\n\n\nMachine learning segments\n5\n\n\nClustering silhouette score\n0.40"
+  },
+  {
+    "objectID": "projects/career-analytics.html#business-problem",
+    "href": "projects/career-analytics.html#business-problem",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Business Problem",
+    "text": "Business Problem\nThe technical requirements for Data Scientist positions vary significantly across employers, industries, experience levels, and job responsibilities.\nJob seekers often face uncertainty about which technical skills to prioritize, what salary ranges to expect, and which types of opportunities align with their qualifications.\nOur project addressed the following central research question:\nWhat skills are most in demand for Data Scientists within Scientific Research and Development Services?\nTo answer this question, we evaluated:\n\nTechnical and software skill requirements.\nSalary distributions and compensation expectations.\nGeographic concentration of job opportunities.\nExperience and education requirements.\nRemote, hybrid, and onsite work arrangements.\nHiring employers and related job titles.\nSkill gaps between current capabilities and market demand."
+  },
+  {
+    "objectID": "projects/career-analytics.html#cloud-computing-and-technical-workflow",
+    "href": "projects/career-analytics.html#cloud-computing-and-technical-workflow",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Cloud Computing and Technical Workflow",
+    "text": "Cloud Computing and Technical Workflow\nWe leveraged Amazon EC2 (Elastic Compute Cloud) to establish a cloud-based computing environment for data processing and analytics.\nUsing PySpark within the AWS environment, we processed raw Parquet files, performed data cleaning and transformations, and prepared structured datasets for exploratory analysis and machine learning.\nThe overall workflow followed:\nAWS EC2 → PySpark → Parquet Data Processing → Data Cleaning → Feature Engineering → Exploratory Analysis → Machine Learning → Quarto Website"
+  },
+  {
+    "objectID": "projects/career-analytics.html#data-source",
+    "href": "projects/career-analytics.html#data-source",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Data Source",
+    "text": "Data Source\nThe project utilized the MET Career Compass 2026 job-posting dataset provided by Boston University Metropolitan College.\nThe source data was supplied in Apache Parquet format and contained structured information about job advertisements, employers, compensation, location, technical skills, education, and experience requirements.\n\n\n\nComponent\nSelection\n\n\n\n\nIndustry\nScientific Research and Development Services\n\n\nNAICS code\n5417\n\n\nO*NET occupation\nData Scientists\n\n\nAnalysis period\nJanuary 6 – August 23, 2026\n\n\nFinal dataset\n760 postings\n\n\nAnalytical variables\n27\n\n\nSource file format\nApache Parquet\n\n\n\nRather than filtering exclusively by job title, we used the O*NET occupational classification to capture related positions such as Machine Learning Engineer, AI Engineer, and Machine Learning Research Engineer."
+  },
+  {
+    "objectID": "projects/career-analytics.html#data-engineering-and-preparation",
+    "href": "projects/career-analytics.html#data-engineering-and-preparation",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Data Engineering and Preparation",
+    "text": "Data Engineering and Preparation\n\n1. Data Ingestion and Filtering\nWe processed the raw Parquet files using PySpark and applied industry, occupation, and date filters to create a focused analytical dataset.\nThe data preparation workflow reduced the initial filtered dataset as follows:\n\n\n\nProcessing Stage\nRecords\n\n\n\n\nInitial industry and occupation filter\n1,120\n\n\nAfter duplicate removal\n930\n\n\nFinal 2026 analytical dataset\n760\n\n\n\nPotential duplicate advertisements were identified using posting-level characteristics, including employer, job title, location, posting date, and salary information.\n\n\n2. Data Cleaning\nWe implemented several data cleaning and transformation procedures:\n\nRemoved duplicate job advertisements.\nStandardized inconsistent categorical values.\nCorrected identifiable city and state formatting inconsistencies.\nConverted salary and experience fields into numerical formats.\nRetained missing information without making unsupported assumptions.\nStandardized education and work arrangement categories.\nFlagged potential salary outliers using the interquartile range method.\n\nThese procedures improved consistency while preserving useful information from incomplete job postings.\n\n\n3. Salary Standardization\nJob postings reported compensation using different pay periods, making direct comparisons difficult.\nWe standardized reported compensation to an annual basis and calculated annual salary midpoints for usable salary ranges.\nPotential extreme values were flagged rather than automatically removed.\nMissing salary information was not imputed, ensuring that compensation findings reflected actual reported values.\n\n\n4. Feature Engineering\nWe prepared analytical features to support market analysis and machine learning, including:\n\nAnnual salary midpoint.\nMinimum experience requirements.\nStandardized experience categories.\nStandardized work arrangements.\nCleaned geographic fields.\nTechnical and software skill information.\nNumber of listed skills.\nNumber of listed software skills.\n\n\n\n5. Analytical Dataset\nThe final cleaned dataset contained 760 job postings and 27 variables.\nWe exported the analytical dataset and accompanying data dictionary to:\n\noutput/career_market_panel.csv\noutput/data_dictionary.csv\n\nThese files provided a consistent foundation for the subsequent analytical stages."
+  },
+  {
+    "objectID": "projects/career-analytics.html#exploratory-data-analysis",
+    "href": "projects/career-analytics.html#exploratory-data-analysis",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Exploratory Data Analysis",
+    "text": "Exploratory Data Analysis\nWe conducted exploratory data analysis to establish a baseline understanding of the selected Data Scientist labor market.\n\nSalary Analysis\nAmong the 240 postings with usable compensation information:\n\n\n\nSalary Metric\nResult\n\n\n\n\nMedian annual salary midpoint\n$187,675\n\n\nMean annual salary midpoint\n$195,417\n\n\nSalary data coverage\n31.6%\n\n\n\nSalary distributions were examined using descriptive statistics and box plots to understand compensation variability and identify potential outliers.\nBecause only 31.6% of postings contained usable salary information, these figures represent salary-reporting postings rather than the entire labor market.\n\n\nGeographic Analysis\nCalifornia had the largest number of postings among identifiable states, followed by New York and Virginia.\n\n\n\nState\nJob Postings\n\n\n\n\nCalifornia\n136\n\n\nNew York\n75\n\n\nVirginia\n37\n\n\n\nGeographic analysis helped identify potential hiring hubs, although incomplete location information limited the conclusions that could be drawn.\n\n\nWork Arrangement Analysis\nWe standardized work arrangements into four categories.\n\n\n\nWork Arrangement\nJob Postings\n\n\n\n\nRemote\n150\n\n\nHybrid\n170\n\n\nOnsite\n51\n\n\nUnknown\n389\n\n\n\nA total of 320 postings explicitly offered remote or hybrid work.\nThis represents approximately 86.3% of postings with a known work arrangement.\n\n\nEmployer and Job Title Analysis\nWe examined hiring activity across employers and related job titles.\nAmazon was the most frequently identified employer in the dataset, with 55 postings.\nThe occupational classification also included related roles such as:\n\nData Scientist.\nMachine Learning Engineer.\nSenior Data Scientist.\nAI Engineer.\nMachine Learning Research Engineer.\nAgentic AI Engineer.\n\nThis demonstrated the importance of exploring related job titles rather than limiting a job search to one specific position name."
+  },
+  {
+    "objectID": "projects/career-analytics.html#technical-skill-demand-analysis",
+    "href": "projects/career-analytics.html#technical-skill-demand-analysis",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Technical Skill Demand Analysis",
+    "text": "Technical Skill Demand Analysis\nA central objective of the project was identifying the technical skills employers most frequently requested.\nWe examined skill information across the cleaned job-posting dataset and identified Python, Machine Learning, and SQL as the leading skill priorities.\nAdditional skills examined included:\n\nTensorFlow.\nStatistics.\nDeep Learning.\nData Pipelines.\nTableau.\nDatabricks.\nKubernetes.\nPower BI.\nCloud Computing.\n\nPython appeared in 416 postings, making it the most frequently identified skill in the market analysis.\nThe results demonstrate the importance of combining foundational programming and analytical capabilities with machine learning and complementary technical tools."
+  },
+  {
+    "objectID": "projects/career-analytics.html#skill-gap-analysis",
+    "href": "projects/career-analytics.html#skill-gap-analysis",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Skill Gap Analysis",
+    "text": "Skill Gap Analysis\nWe developed a skill gap analysis to compare our team’s self-assessed technical capabilities against observed market demand.\nThe analysis involved:\n\nIdentifying frequently requested technical skills.\nAssessing current team proficiency using a standardized rating scale.\nConstructing a market-demand-based skill benchmark.\nComparing current proficiency with the benchmark.\nIdentifying priority areas for professional development.\n\n\n\n\nSkill\nAverage Team Skill Gap\n\n\n\n\nMachine Learning\n2.6\n\n\nPython\n2.0\n\n\nSQL\n0.4\n\n\nTensorFlow\n0.1\n\n\n\nMachine Learning and Python emerged as the largest development priorities.\nWe used heatmaps and comparative visualizations to communicate skill differences and develop targeted learning recommendations.\nThe market benchmark was a project-defined prioritization measure rather than a directly observed employer proficiency requirement."
+  },
+  {
+    "objectID": "projects/career-analytics.html#machine-learning-and-career-segmentation",
+    "href": "projects/career-analytics.html#machine-learning-and-career-segmentation",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Machine Learning and Career Segmentation",
+    "text": "Machine Learning and Career Segmentation\n\nObjective\nBeyond descriptive analysis, we applied unsupervised machine learning to identify groups of job postings with similar characteristics.\nThe goal was to uncover meaningful career segments that could help job seekers evaluate opportunities based on experience requirements, technical expectations, and work arrangements.\n\n\nK-Means Clustering\nWe implemented K-Means clustering using Scikit-learn.\nThe clustering features included:\n\nMinimum years of experience.\nNumber of listed technical skills.\nNumber of listed software skills.\nWork arrangement.\n\nK-Means groups observations based on similarities in their feature values, allowing patterns to emerge without requiring predefined target labels.\n\n\nPrincipal Component Analysis\nPrincipal Component Analysis (PCA) was used to visualize the resulting clusters in a lower-dimensional representation.\nThis helped communicate the structure of the job segments and examine their separation visually.\n\n\nModel Evaluation\n\n\n\nModel Component\nResult\n\n\n\n\nAlgorithm\nK-Means\n\n\nLearning approach\nUnsupervised learning\n\n\nNumber of clusters\n5\n\n\nVisualization method\nPCA\n\n\nEvaluation metric\nSilhouette score\n\n\nSilhouette score\n0.40\n\n\n\nThe silhouette score indicates moderate separation between the resulting clusters, suggesting that the segments capture meaningful patterns while retaining some overlap.\nThe model was used for exploratory segmentation rather than predicting future salaries or hiring outcomes."
+  },
+  {
+    "objectID": "projects/career-analytics.html#career-segmentation-results",
+    "href": "projects/career-analytics.html#career-segmentation-results",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Career Segmentation Results",
+    "text": "Career Segmentation Results\nThe clustering analysis identified five job-market segments.\n\n\n\nSegment\nPostings\nWork Arrangement\nMedian Salary\n\n\n\n\n1\n261\nNot specified\n$200,000\n\n\n2\n170\nHybrid\n$186,125\n\n\n3\n150\nRemote\n$187,000\n\n\n4\n128\nNot specified\n$200,500\n\n\n5\n51\nOnsite\n$126,325\n\n\n\nThe segments were further evaluated using salary distributions and experience requirements.\nKey observations included:\n\nSegment 1 had a median minimum experience requirement of zero years, making it a potentially accessible starting point for early-career applicants.\nSegment 3 represented 150 remote opportunities with a median advertised salary midpoint of approximately $187,000.\nSegment 5 represented onsite opportunities and had the lowest median advertised salary midpoint.\n\nSalary comparisons are based on postings with usable compensation information within each segment.\nThese findings illustrate how machine learning can supplement traditional market analysis by identifying groups of opportunities with similar characteristics."
+  },
+  {
+    "objectID": "projects/career-analytics.html#business-and-career-recommendations",
+    "href": "projects/career-analytics.html#business-and-career-recommendations",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Business and Career Recommendations",
+    "text": "Business and Career Recommendations\nWe translated our analytical findings into practical recommendations for students and job seekers.\n\nPrioritize Foundational Technical Skills\nFocus on Python, Machine Learning, and SQL before expanding into specialized frameworks and complementary technologies.\n\n\nExplore Related Career Pathways\nConsider related job titles such as Machine Learning Engineer and AI Engineer rather than searching exclusively for Data Scientist positions.\n\n\nEvaluate Early-Career Opportunities\nReview positions with limited or zero minimum experience requirements and assess the full job description before deciding whether to apply.\n\n\nConsider Flexible Work Arrangements\nExplore remote and hybrid opportunities to broaden the potential job market.\n\n\nDevelop Targeted Learning Plans\nUse observed skill demand and individual proficiency assessments to identify professional development priorities.\n\n\nResearch Compensation Carefully\nUse advertised salary distributions as reference points while accounting for location, experience, job responsibilities, and incomplete salary coverage."
+  },
+  {
+    "objectID": "projects/career-analytics.html#analytics-website-and-project-deliverables",
+    "href": "projects/career-analytics.html#analytics-website-and-project-deliverables",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Analytics Website and Project Deliverables",
+    "text": "Analytics Website and Project Deliverables\nOur team developed a multi-page Quarto website to communicate the complete analytical workflow and findings.\nThe website includes:\n\nProject introduction and research scope.\nData preparation methodology.\nExploratory data analysis.\nMarket baseline findings.\nSkill gap analysis.\nMachine learning methodology.\nCareer evaluation.\nFinal recommendations.\n\nThe GitHub repository contains the analytical code, Jupyter notebooks, Quarto source files, cleaned dataset, data dictionary, visualizations, and supporting documentation.\nThis approach combines reproducible analytics with accessible communication for both technical and non-technical audiences.\nExplore the Full Analytics Website"
+  },
+  {
+    "objectID": "projects/career-analytics.html#project-limitations",
+    "href": "projects/career-analytics.html#project-limitations",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Project Limitations",
+    "text": "Project Limitations\nSeveral limitations should be considered when interpreting the findings.\n\nThe dataset covers January through August 2026 rather than a complete calendar year.\nThe analysis focuses on one industry and occupational classification.\nOnly 240 of 760 postings contain usable salary information.\nState information is unavailable for 264 postings.\nWork arrangement information is unavailable for 389 postings.\nExperience requirements are unspecified for 257 postings.\nThe clustering results depend on the selected features and model configuration.\nSkill gap assessments are based on self-reported proficiency and a project-defined market benchmark.\n\nThe findings describe the observed dataset rather than the entire Data Scientist labor market."
+  },
+  {
+    "objectID": "projects/career-analytics.html#future-enhancements",
+    "href": "projects/career-analytics.html#future-enhancements",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Future Enhancements",
+    "text": "Future Enhancements\nPotential extensions of the project include:\n\nExpanding the analysis across additional industries.\nComparing technical skill demand across career pathways.\nIncorporating additional months and years of job-posting data.\nEvaluating alternative clustering features and algorithms.\nImproving salary and location data coverage.\nDeveloping an interactive dashboard with user-controlled filters.\nExtending the cloud-based data processing workflow to support larger datasets."
+  },
+  {
+    "objectID": "projects/career-analytics.html#what-i-learned",
+    "href": "projects/career-analytics.html#what-i-learned",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "What I Learned",
+    "text": "What I Learned\nThis project strengthened my understanding of how cloud computing, data engineering, machine learning, and business analytics can work together to address a practical decision-making problem.\nI gained experience working with structured Parquet datasets, AWS computing concepts, PySpark transformations, data cleaning, feature engineering, exploratory analysis, unsupervised learning, and analytical communication.\nThe project also reinforced the importance of reproducibility, collaborative development, transparent data-quality decisions, and communicating the limitations of analytical results.\nBeyond developing technical skills, I gained experience translating complex analytical findings into recommendations that are meaningful to real users."
+  },
+  {
+    "objectID": "projects/career-analytics.html#project-resources",
+    "href": "projects/career-analytics.html#project-resources",
+    "title": "Data Science Career Market Analytics | AWS & PySpark",
+    "section": "Project Resources",
+    "text": "Project Resources\nLive Analytics Website\nGitHub Repository\nData Preparation Documentation\n\n← Back to Projects"
+  },
+  {
+    "objectID": "projects/delivery-analysis.html",
+    "href": "projects/delivery-analysis.html",
+    "title": "Delivery Performance Analysis",
+    "section": "",
+    "text": "← Back to Projects\nBusiness Intelligence Project | The Build Fellowship, Open Avenues Foundation"
+  },
+  {
+    "objectID": "projects/delivery-analysis.html#project-overview",
+    "href": "projects/delivery-analysis.html#project-overview",
+    "title": "Delivery Performance Analysis",
+    "section": "Project Overview",
+    "text": "Project Overview\nThis project focused on understanding what drives changes in delivery performance and truck capacity. I analyzed delivery operations from 2022–2025 and combined the data with historical temperature patterns from Dallas, Texas to explore whether changes in temperature were related to delivery demand, truck planning, and rescheduling.\nThe main goal was to separate the effects of seasonal demand from temperature and identify where operational planning could be improved."
+  },
+  {
+    "objectID": "projects/delivery-analysis.html#business-questions",
+    "href": "projects/delivery-analysis.html#business-questions",
+    "title": "Delivery Performance Analysis",
+    "section": "Business Questions",
+    "text": "Business Questions\nI focused the analysis around three main questions:\n\nWhen does delivery demand peak throughout the year?\nHow closely does actual truck capacity match expected capacity?\nDoes temperature have a meaningful relationship with delivery demand, truck capacity, or rescheduling?"
+  },
+  {
+    "objectID": "projects/delivery-analysis.html#delivery-demand",
+    "href": "projects/delivery-analysis.html#delivery-demand",
+    "title": "Delivery Performance Analysis",
+    "section": "Delivery Demand",
+    "text": "Delivery Demand\n\nDelivery volume shows a clear seasonal pattern. Average volume increased from approximately 12.8 million pounds in January to 17.3 million pounds in April, making March and April the busiest period of the year.\nAfter the spring peak, volume generally declined, although there was another increase in July. This pattern suggested that demand was not evenly distributed throughout the year and that capacity planning should account for predictable seasonal changes."
+  },
+  {
+    "objectID": "projects/delivery-analysis.html#truck-capacity",
+    "href": "projects/delivery-analysis.html#truck-capacity",
+    "title": "Delivery Performance Analysis",
+    "section": "Truck Capacity",
+    "text": "Truck Capacity\n\nComparing expected and actual trucks revealed a consistent capacity gap. Actual truck availability remained below expected truck requirements throughout the year.\nThe largest shortage occurred around June, when expected trucks reached approximately 50.7 while actual trucks were only around 40.2. The consistently negative truck variance showed that the operation was regularly working with fewer trucks than expected.\nThis was important because it showed that the challenge was not simply changing delivery demand. There was also a persistent difference between planned capacity and the resources actually available."
+  },
+  {
+    "objectID": "projects/delivery-analysis.html#relationship-between-operational-variables",
+    "href": "projects/delivery-analysis.html#relationship-between-operational-variables",
+    "title": "Delivery Performance Analysis",
+    "section": "Relationship Between Operational Variables",
+    "text": "Relationship Between Operational Variables\n\nI used a correlation matrix to better understand how the operational variables moved together.\nSome of the strongest relationships included:\n\nDelivery pounds and delivery quantity: 0.93\nExpected and actual trucks: 0.61\nTemperature and expected trucks: 0.79\nTemperature and actual trucks: 0.61\nRescheduled quantity and reschedule rate: 0.79\n\nOne result that stood out was the difference between temperature’s relationship with expected trucks and its relationship with actual delivery activity. Temperature had a relatively strong relationship with expected truck requirements, but weaker relationships with total delivery pounds (0.39) and delivery quantity (0.49).\nThis suggested that temperature and seasonality may be more closely connected to planning decisions than to actual delivery demand itself."
+  },
+  {
+    "objectID": "projects/delivery-analysis.html#temperature-and-truck-planning",
+    "href": "projects/delivery-analysis.html#temperature-and-truck-planning",
+    "title": "Delivery Performance Analysis",
+    "section": "Temperature and Truck Planning",
+    "text": "Temperature and Truck Planning\nThe temperature relationship became clearer when I looked at expected and actual trucks separately.\n\n\nExpected Trucks\n\nTemperature had a relatively strong positive relationship with expected truck requirements (r = 0.79). As average temperatures increased, the number of trucks expected by the operation generally increased as well.\n\n\nActual Trucks\n\nThe relationship between temperature and actual trucks was weaker (r = 0.61). Actual truck availability varied more and did not increase as consistently with temperature.\n\n\nLooking at these results together helped distinguish planning from actual capacity. Expected truck requirements responded more closely to seasonal temperature patterns, while the number of trucks actually available did not follow those patterns as strongly."
+  },
+  {
+    "objectID": "projects/delivery-analysis.html#key-findings",
+    "href": "projects/delivery-analysis.html#key-findings",
+    "title": "Delivery Performance Analysis",
+    "section": "Key Findings",
+    "text": "Key Findings\nOverall, the analysis showed that seasonal demand and capacity constraints were more important drivers of delivery performance than temperature alone.\n\nDelivery demand increased significantly during the spring and peaked around March and April.\nActual truck capacity remained below expected capacity throughout the year.\nTruck shortages continued during periods of high demand and were particularly large around June.\nHigher demand was associated with increased rescheduling.\nTemperature had relatively weak relationships with actual delivery activity.\nTemperature had a stronger relationship with expected truck requirements, suggesting a greater connection to operational planning than to delivery performance itself."
+  },
+  {
+    "objectID": "projects/delivery-analysis.html#business-recommendations",
+    "href": "projects/delivery-analysis.html#business-recommendations",
+    "title": "Delivery Performance Analysis",
+    "section": "Business Recommendations",
+    "text": "Business Recommendations\nBased on these findings, I identified three areas where operational planning could be improved:\n\nImprove truck allocation during peak spring demand. March and April consistently showed some of the highest delivery activity, so additional capacity should be planned before the seasonal increase occurs.\nIncrease capacity planning during periods with larger truck shortages. The gap between expected and actual trucks was especially noticeable around June, suggesting that expected demand was not always matched by available resources.\nPlan around demand patterns rather than temperature alone. Temperature provides useful seasonal context, but the analysis showed that actual delivery demand and capacity constraints are more important indicators for resource allocation."
+  },
+  {
+    "objectID": "projects/delivery-analysis.html#limitations",
+    "href": "projects/delivery-analysis.html#limitations",
+    "title": "Delivery Performance Analysis",
+    "section": "Limitations",
+    "text": "Limitations\nThere were several limitations to consider when interpreting the results.\nThe temperature data represented long-term historical averages from 1948–2022, while the operational delivery data covered 2022–2025. This required the analysis to assume that more recent temperature patterns were reasonably consistent with historical seasonal averages.\nAggregating the data by month also resulted in only 12 monthly observations, which limits the depth of statistical analysis that can be performed.\nFinally, other factors that could affect delivery performance, such as labor availability, fuel costs, holidays, and other operational conditions, were not included in the dataset."
+  },
+  {
+    "objectID": "projects/delivery-analysis.html#takeaway",
+    "href": "projects/delivery-analysis.html#takeaway",
+    "title": "Delivery Performance Analysis",
+    "section": "Takeaway",
+    "text": "Takeaway\nThis project helped me see how an initial question about weather developed into a broader operational finding. Temperature showed some relationship with truck planning, but the larger issue was the mismatch between seasonal demand and available capacity.\nThe analysis ultimately shifted the focus from simply asking whether weather affects deliveries to identifying when capacity shortages occur and how historical demand patterns can be used to plan resources more effectively.\n← Back to Projects"
   }
 ]

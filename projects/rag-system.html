@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Retrieval-Augmented Generation (RAG) System – Richa Nayak</title>
+<title>SkinSense AI | Retrieval-Augmented Generation (RAG) – Richa Nayak</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -26,6 +26,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -42,10 +77,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-55617497126496852ff9f5a59253c640.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-445b8638c3d06994fee0907d791121c4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -125,7 +160,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Retrieval-Augmented Generation (RAG) System</h1>
+<h1 class="title">SkinSense AI | Retrieval-Augmented Generation (RAG)</h1>
 </div>
 
 
@@ -144,62 +179,288 @@ ul.task-list li input[type="checkbox"] {
 
 <p><a href="../projects.html" class="back-projects-btn">← Back to Projects</a></p>
 <p><strong>AI Engineering Project | The Build Fellowship, Open Avenues Foundation</strong></p>
-<p><strong>Status:</strong> In Progress</p>
+<p><strong>Status:</strong> Completed Functional Prototype</p>
 <div class="project-tech">
-<p><span>Python</span> <span>FastAPI</span> <span>LLMs</span> <span>Embeddings</span> <span>Vector Search</span> <span>RAG</span></p>
+<p><span>Python</span> <span>Gemini API</span> <span>ChromaDB</span> <span>FastAPI</span> <span>Streamlit</span> <span>LLMs</span> <span>Embeddings</span> <span>Semantic Search</span> <span>RAG</span></p>
 </div>
+<p><a href="https://github.com/rs-nayak/oaf-rag-build-project" class="btn btn-outline-primary" target="_blank">View GitHub Repository</a></p>
 <section id="project-overview" class="level2">
 <h2 class="anchored" data-anchor-id="project-overview">Project Overview</h2>
-<p>I am currently working on a Retrieval-Augmented Generation (RAG) project focused on building a system that can answer questions using information retrieved from a collection of documents.</p>
-<p>The goal of the project is to explore how large language models can be combined with external information sources so that generated responses are grounded in relevant document content rather than relying only on the model’s existing knowledge.</p>
+<p>SkinSense AI is an end-to-end Retrieval-Augmented Generation (RAG) application designed to make skincare knowledge more accessible, traceable, and conversational.</p>
+<p>The application allows users to ask natural-language questions about skincare routines, acne prevention, moisturizers, retinoids, and healthy skin habits.</p>
+<p>Rather than relying solely on a large language model’s existing knowledge, SkinSense AI retrieves relevant information from a curated collection of skincare reference documents before generating a response.</p>
+<p>I developed a modular document ingestion and retrieval pipeline, integrated Google’s Gemini API and ChromaDB, and connected the AI system to an interactive Streamlit frontend through a FastAPI backend.</p>
+</section>
+<section id="application-demo" class="level2">
+<h2 class="anchored" data-anchor-id="application-demo">Application Demo</h2>
+<p>The application provides a chat-style interface where users can submit skincare questions, receive context-grounded responses, and inspect the retrieved source references.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="assets/skinsense-demo.png" class="img-fluid figure-img" style="width:100.0%"></p>
+<figcaption>SkinSense AI application demonstrating natural-language question answering and document-based retrieval.</figcaption>
+</figure>
+</div>
+<p>The interface makes the underlying AI system accessible without requiring users to interact directly with the code, API, or vector database.</p>
+</section>
+<section id="the-problem" class="level2">
+<h2 class="anchored" data-anchor-id="the-problem">The Problem</h2>
+<p>Although skincare information is widely available, finding relevant and reliable guidance can be challenging.</p>
+<ul>
+<li><strong>Fragmented information:</strong> Users often need to search across multiple articles and reference documents.</li>
+<li><strong>Limited transparency:</strong> General-purpose AI chatbots may generate responses without identifying their supporting sources.</li>
+<li><strong>Accessibility:</strong> Technical terminology and lengthy documents can make skincare information difficult to navigate.</li>
+</ul>
+<p>SkinSense AI addresses these challenges by combining semantic search, generative AI, and visible source references within a single application.</p>
 </section>
 <section id="what-is-rag" class="level2">
 <h2 class="anchored" data-anchor-id="what-is-rag">What is RAG?</h2>
-<p>Retrieval-Augmented Generation combines information retrieval with a large language model.</p>
-<p>Instead of sending a question directly to the language model, the system first searches a collection of documents for information that is relevant to the user’s question. The retrieved context is then provided to the language model along with the question so it can generate a more informed and grounded response.</p>
-<p>At a high level, the process follows:</p>
-<p><strong>Documents → Processing &amp; Chunking → Embeddings → Vector Search → Relevant Context → LLM → Response</strong></p>
+<p>Retrieval-Augmented Generation combines information retrieval with a large language model to generate responses grounded in external knowledge.</p>
+<p>Instead of sending a question directly to the language model, the system first searches a knowledge base for relevant information. The retrieved context is then provided to the model alongside the user’s question.</p>
+<p>This approach allows AI applications to incorporate domain-specific information without retraining the underlying language model.</p>
 </section>
-<section id="what-im-working-on" class="level2">
-<h2 class="anchored" data-anchor-id="what-im-working-on">What I’m Working On</h2>
-<p>My work on the project involves developing and connecting the different components of the RAG pipeline, including:</p>
+<section id="system-architecture" class="level2">
+<h2 class="anchored" data-anchor-id="system-architecture">System Architecture</h2>
+<p>The application consists of two primary workflows: preparing the knowledge base and answering user questions.</p>
+<section id="document-ingestion-pipeline" class="level3">
+<h3 class="anchored" data-anchor-id="document-ingestion-pipeline">1. Document Ingestion Pipeline</h3>
+<p><strong>Reference PDFs → Document Processing → Chunking → Embeddings → ChromaDB</strong></p>
 <ul>
-<li>Preparing and processing source documents for retrieval.</li>
-<li>Breaking larger documents into smaller chunks that can be searched more effectively.</li>
-<li>Creating embeddings that represent the meaning of document content numerically.</li>
-<li>Using vector similarity search to identify document chunks that are most relevant to a user’s question.</li>
-<li>Providing retrieved context to a large language model before generating a response.</li>
-<li>Developing the backend workflow needed to connect retrieval and generation.</li>
-<li>Using FastAPI to support communication between different components of the system.</li>
-<li>Testing different approaches to improve the relevance and quality of retrieved information.</li>
+<li>Load and process skincare reference documents.</li>
+<li>Divide documents into overlapping text passages.</li>
+<li>Generate embeddings that numerically represent the semantic meaning of each passage.</li>
+<li>Store embeddings, document content, and source metadata in ChromaDB.</li>
 </ul>
 </section>
-<section id="why-retrieval-matters" class="level2">
-<h2 class="anchored" data-anchor-id="why-retrieval-matters">Why Retrieval Matters</h2>
-<p>One of the main challenges in a RAG system is making sure the model receives the right information before it generates an answer.</p>
-<p>If the retrieval step returns irrelevant or incomplete context, even a strong language model may produce a weak response. Because of this, I am learning that building a RAG system involves more than simply connecting a vector database to an LLM. Decisions around document preparation, chunking, embeddings, retrieval, and prompting can all affect the final result.</p>
+<section id="retrieval-and-generation-pipeline" class="level3">
+<h3 class="anchored" data-anchor-id="retrieval-and-generation-pipeline">2. Retrieval and Generation Pipeline</h3>
+<p><strong>User Question → Query Embedding → Semantic Search → Retrieved Context → Gemini LLM → Answer with Sources</strong></p>
+<ul>
+<li>Convert the user’s question into an embedding.</li>
+<li>Perform vector similarity search against the knowledge base.</li>
+<li>Retrieve the four most relevant passages by default.</li>
+<li>Provide the retrieved context and question to the language model.</li>
+<li>Generate a context-grounded response and display retrieved source references.</li>
+</ul>
 </section>
-<section id="current-focus" class="level2">
-<h2 class="anchored" data-anchor-id="current-focus">Current Focus</h2>
-<p>Since this project is still in progress, I am continuing to develop and test the different parts of the pipeline.</p>
-<p>My current focus is on understanding how the retrieval and generation components work together, improving the quality of retrieved context, and building a reliable workflow for moving from a user’s question to a grounded response.</p>
-<p>As the project progresses, I plan to continue evaluating the system and documenting the final architecture, implementation decisions, and results.</p>
 </section>
-<section id="what-im-learning" class="level2">
-<h2 class="anchored" data-anchor-id="what-im-learning">What I’m Learning</h2>
-<p>This project is giving me hands-on experience with a different area of data and AI than my previous analytics projects. In addition to working with Python, I am learning how unstructured documents can be transformed into searchable representations and how retrieval systems can be integrated with large language models.</p>
-<p>It has also helped me better understand the importance of the systems surrounding an AI model. The quality of an AI application depends not only on the model itself, but also on how information is processed, retrieved, passed to the model, and returned to the user.</p>
+<section id="knowledge-base-and-retrieval-strategy" class="level2">
+<h2 class="anchored" data-anchor-id="knowledge-base-and-retrieval-strategy">Knowledge Base and Retrieval Strategy</h2>
+<p>The knowledge base consists of seven focused skincare reference documents covering acne prevention, acne treatment, healthy skincare habits, moisturizers, retinoids, and skincare routines.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Component</th>
+<th>Configuration</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Reference documents</td>
+<td>7 skincare PDFs</td>
+</tr>
+<tr class="even">
+<td>Indexed passages</td>
+<td>49 chunks</td>
+</tr>
+<tr class="odd">
+<td>Chunk size</td>
+<td>1,250 characters</td>
+</tr>
+<tr class="even">
+<td>Chunk overlap</td>
+<td>50 characters</td>
+</tr>
+<tr class="odd">
+<td>Default retrieval</td>
+<td>Top 4 relevant chunks</td>
+</tr>
+<tr class="even">
+<td>Vector database</td>
+<td>ChromaDB</td>
+</tr>
+<tr class="odd">
+<td>AI provider</td>
+<td>Google Gemini</td>
+</tr>
+<tr class="even">
+<td>Backend</td>
+<td>FastAPI</td>
+</tr>
+<tr class="odd">
+<td>Frontend</td>
+<td>Streamlit</td>
+</tr>
+</tbody>
+</table>
+<p>I experimented with document chunking and retrieval configurations to understand how different parameters influence the information provided to the language model.</p>
+<p>Larger chunks were selected to preserve more contextual information, while overlapping text helps retain continuity between adjacent passages.</p>
+<p>Semantic search allows the application to retrieve information based on meaning rather than relying exclusively on exact keyword matches.</p>
 </section>
-<section id="project-status" class="level2">
-<h2 class="anchored" data-anchor-id="project-status">Project Status</h2>
-<p><strong>Currently in development.</strong></p>
-<p>I will continue updating this project as I complete the RAG pipeline and evaluate its performance.</p>
-<p><a href="../projects.html">← Back to Projects</a></p>
+<section id="technical-implementation" class="level2">
+<h2 class="anchored" data-anchor-id="technical-implementation">Technical Implementation</h2>
+<section id="modular-rag-pipeline" class="level3">
+<h3 class="anchored" data-anchor-id="modular-rag-pipeline">Modular RAG Pipeline</h3>
+<p>I developed a modular Python pipeline that separates the core responsibilities of the application:</p>
+<ul>
+<li>Document loading and processing.</li>
+<li>Text chunking.</li>
+<li>Embedding generation.</li>
+<li>Vector storage.</li>
+<li>Semantic retrieval.</li>
+<li>Prompt construction and response generation.</li>
+</ul>
+<p>This architecture makes individual components easier to test, maintain, and modify independently.</p>
+</section>
+<section id="fastapi-backend" class="level3">
+<h3 class="anchored" data-anchor-id="fastapi-backend">FastAPI Backend</h3>
+<p>I developed a REST API backend to connect the retrieval and generation pipeline with the user interface.</p>
+<p>The backend includes three primary endpoints:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Endpoint</th>
+<th>Function</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>/ask</code></td>
+<td>Processes questions and returns generated answers with retrieved sources</td>
+</tr>
+<tr class="even">
+<td><code>/ingest</code></td>
+<td>Processes documents and adds them to the knowledge base</td>
+</tr>
+<tr class="odd">
+<td><code>/health</code></td>
+<td>Reports application, provider, and vector index status</td>
+</tr>
+</tbody>
+</table>
+<p>Separating the backend from the frontend allows the underlying AI pipeline to operate independently of the user interface.</p>
+</section>
+<section id="streamlit-frontend" class="level3">
+<h3 class="anchored" data-anchor-id="streamlit-frontend">Streamlit Frontend</h3>
+<p>I developed an interactive Streamlit chatbot that communicates with the FastAPI backend.</p>
+<p>The interface allows users to:</p>
+<ul>
+<li>Submit natural-language skincare questions.</li>
+<li>Receive AI-generated responses based on retrieved context.</li>
+<li>Expand and inspect retrieved source references.</li>
+<li>Interact with the application without accessing the underlying technical infrastructure.</li>
+</ul>
+</section>
+</section>
+<section id="example-use-cases" class="level2">
+<h2 class="anchored" data-anchor-id="example-use-cases">Example Use Cases</h2>
+<p>SkinSense AI supports questions such as:</p>
+<ul>
+<li>What are some common skincare habits that can worsen acne, and how can I avoid them?</li>
+<li>I’m in my 20s with oily skin. Can you recommend a morning skincare routine?</li>
+<li>What is the difference between retinol and retinoids, and which should a beginner consider?</li>
+<li>Why is moisturizing important for acne-prone skin?</li>
+</ul>
+<p>These examples demonstrate how users can interact with domain-specific knowledge through everyday language rather than manually searching individual documents.</p>
+<p>The application is intended for educational purposes and is not designed to diagnose skin conditions or replace professional medical advice.</p>
+</section>
+<section id="key-outcomes" class="level2">
+<h2 class="anchored" data-anchor-id="key-outcomes">Key Outcomes</h2>
+<p>Through this project, I developed a functional end-to-end AI application that:</p>
+<ul>
+<li>Transforms seven unstructured PDF documents into a searchable knowledge base containing 49 indexed passages.</li>
+<li>Uses embeddings and vector similarity search to retrieve relevant information.</li>
+<li>Integrates retrieved context with a large language model to generate responses.</li>
+<li>Preserves document metadata to provide source visibility.</li>
+<li>Connects a modular Python backend with an interactive frontend through REST APIs.</li>
+</ul>
+<p>The project demonstrates the practical application of generative AI, semantic search, vector databases, API development, and full-stack AI application engineering.</p>
+</section>
+<section id="challenges-and-technical-decisions" class="level2">
+<h2 class="anchored" data-anchor-id="challenges-and-technical-decisions">Challenges and Technical Decisions</h2>
+<p>One of the most important challenges in developing a RAG application is ensuring that the language model receives relevant and sufficiently detailed context.</p>
+<p>During development, I explored several technical considerations:</p>
+<ul>
+<li><strong>Chunking strategy:</strong> Balancing passage size with contextual completeness.</li>
+<li><strong>Retrieval configuration:</strong> Determining how many relevant passages to retrieve for each question.</li>
+<li><strong>Source attribution:</strong> Preserving document metadata throughout the retrieval pipeline.</li>
+<li><strong>Prompt engineering:</strong> Structuring retrieved information to support context-grounded responses.</li>
+<li><strong>System architecture:</strong> Separating backend functionality from the frontend to improve maintainability.</li>
+</ul>
+<p>These decisions reinforced that the effectiveness of an AI application depends not only on the language model, but also on the quality of the data, retrieval strategy, and surrounding system architecture.</p>
+</section>
+<section id="current-limitations" class="level2">
+<h2 class="anchored" data-anchor-id="current-limitations">Current Limitations</h2>
+<p>Although SkinSense AI is a functional prototype, several opportunities remain for improvement.</p>
+<ul>
+<li>The knowledge base is currently limited to seven reference documents.</li>
+<li>Each question is processed independently without persistent conversational memory.</li>
+<li>Some generated responses may be incomplete due to generation limits.</li>
+<li>Formal benchmarking of retrieval relevance, answer accuracy, completeness, and response time remains a future step.</li>
+<li>The application currently runs locally rather than through a publicly hosted deployment.</li>
+</ul>
+</section>
+<section id="future-enhancements" class="level2">
+<h2 class="anchored" data-anchor-id="future-enhancements">Future Enhancements</h2>
+<p>Future development opportunities include:</p>
+<ul>
+<li>Expanding the knowledge base with additional reviewed skincare resources.</li>
+<li>Introducing conversational memory to support contextual follow-up questions.</li>
+<li>Developing an evaluation framework to measure retrieval quality, answer accuracy, and response latency.</li>
+<li>Improving response completeness and generation reliability.</li>
+<li>Deploying the frontend and backend to make the application publicly accessible.</li>
+</ul>
+</section>
+<section id="what-i-learned" class="level2">
+<h2 class="anchored" data-anchor-id="what-i-learned">What I Learned</h2>
+<p>This project expanded my experience beyond traditional data analytics into applied AI engineering and full-stack AI application development.</p>
+<p>I gained hands-on experience with document processing, embeddings, vector databases, semantic search, large language model integration, REST API development, and interactive application design.</p>
+<p>More importantly, I developed a deeper understanding of how individual AI components work together to create a functional product.</p>
+<p>Building a reliable AI application requires thoughtful decisions about data preparation, retrieval, system architecture, response generation, and the overall user experience.</p>
+</section>
+<section id="running-the-application" class="level2">
+<h2 class="anchored" data-anchor-id="running-the-application">Running the Application</h2>
+<p>The application can be run locally using Git, Python 3.11+, uv, and a Gemini API key.</p>
+<section id="step-1-clone-the-repository" class="level3">
+<h3 class="anchored" data-anchor-id="step-1-clone-the-repository">Step 1: Clone the repository</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> clone <span class="at">-b</span> student-starter https://github.com/rs-nayak/oaf-rag-build-project.git</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> oaf-rag-build-project</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> sync</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="step-2-configure-the-environment" class="level3">
+<h3 class="anchored" data-anchor-id="step-2-configure-the-environment">Step 2: Configure the environment</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">cp</span> .env.example .env</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Add your Gemini API key to the <code>.env</code> file and configure the language model and embedding provider settings.</p>
+</section>
+<section id="step-3-initialize-the-knowledge-base" class="level3">
+<h3 class="anchored" data-anchor-id="step-3-initialize-the-knowledge-base">Step 3: Initialize the knowledge base</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run python scripts/ingest.py <span class="at">--path</span> data/skincare_ingredients <span class="at">--chunk-size</span> 1250 <span class="at">--chunk-overlap</span> 50</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="step-4-start-the-fastapi-backend" class="level3">
+<h3 class="anchored" data-anchor-id="step-4-start-the-fastapi-backend">Step 4: Start the FastAPI backend</h3>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run uvicorn rag.api.main:app <span class="at">--reload</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="step-5-launch-the-streamlit-frontend" class="level3">
+<h3 class="anchored" data-anchor-id="step-5-launch-the-streamlit-frontend">Step 5: Launch the Streamlit frontend</h3>
+<p>Open a separate terminal and run:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="ex">uv</span> run streamlit run frontend.py</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Open <a href="http://localhost:8501">http://localhost:8501</a> or the local URL displayed in the terminal.</p>
+</section>
+</section>
+<section id="project-repository" class="level2">
+<h2 class="anchored" data-anchor-id="project-repository">Project Repository</h2>
+<p>The source code, technical implementation, and project structure are available on GitHub.</p>
+<p><a href="https://github.com/rs-nayak/oaf-rag-build-project" class="btn btn-outline-primary" target="_blank">View SkinSense AI on GitHub</a></p>
+<hr>
+<p><a href="../projects.html" class="back-projects-btn">← Back to Projects</a></p>
 <script>
 document.addEventListener("DOMContentLoaded", function () {
 
   const elements = document.querySelectorAll(
-    "main h2, main h3, main p, main ul, main ol, main img"
+    "main h2, main h3, main p, main ul, main ol, main img, main table"
   );
 
   elements.forEach(function (element) {
