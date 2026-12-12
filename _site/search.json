@@ -32,14 +32,7 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Here are a few projects that highlight my experience across business intelligence, data analytics, machine learning, and AI. Click on a project to learn more about the methods, analysis, and results."
-  },
-  {
-    "objectID": "projects.html#data-science-career-market-analytics-aws-pyspark",
-    "href": "projects.html#data-science-career-market-analytics-aws-pyspark",
-    "title": "Projects",
-    "section": "Data Science Career Market Analytics | AWS & PySpark",
-    "text": "Data Science Career Market Analytics | AWS & PySpark\nBoston University | Graduate Cloud Computing Project\nAn end-to-end cloud analytics project analyzing 760 Data Scientist job postings using AWS, PySpark, exploratory data analysis, skill gap assessment, and K-Means clustering to identify market trends and develop actionable career recommendations.\n\nAWS Amazon EC2 Python PySpark Apache Spark Parquet Scikit-learn Machine Learning\nStatus: Completed\nView Project\nLive Website\nGitHub\n:::"
+    "text": "Here are a few projects that highlight my experience across business intelligence, data analytics, cloud computing, machine learning, and AI. Click on a project to learn more about the methods, analysis, and results.\n\n\nDelivery Performance Analysis\nBusiness Intelligence & Operations Analytics\nAnalyzed delivery operations from 2022–2025 to understand seasonal demand, truck capacity constraints, rescheduling patterns, and the relationship between temperature and operational performance.\n\nPython • Pandas • NumPy • Matplotlib • Seaborn • Statistical Analysis • Correlation Analysis\n\nView Project →\n\n\nAirbnb Rentals in Zurich\nMachine Learning & Market Analytics\nAnalyzed 2,534 Airbnb listings across Zurich using statistical modeling, machine learning, NLP, and clustering to explore pricing, host behavior, and distinct market segments.\n\nPython • Pandas • NumPy • Scikit-learn • Statsmodels • DistilBERT • K-Means • NLP\n\nView Project →\n\n\nSkinSense AI | Retrieval-Augmented Generation (RAG)\nAI Engineering\nAn end-to-end AI-powered skincare assistant leveraging semantic search, vector databases, and large language models to deliver context-grounded answers with source attribution through an interactive chatbot.\n\nPython • FastAPI • Gemini API • ChromaDB • Streamlit • RAG • NLP\n\nView Project →\n\n\nData Science Career Market Analytics\nCloud Computing & Machine Learning\nCollaborative graduate project analyzing 760 Data Scientist job postings using AWS, PySpark, exploratory data analysis, skill gap assessment, and K-Means clustering to identify labor market trends and develop actionable career recommendations.\n\nAWS • Amazon EC2 • Python • PySpark • Apache Spark • Parquet • Scikit-learn • K-Means • Quarto\n\nView Project →"
   },
   {
     "objectID": "projects/airbnb-zurich.html",
