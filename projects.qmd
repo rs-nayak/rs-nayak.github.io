@@ -3,71 +3,97 @@
 title: "Projects"
 ---
 
-Here are a few projects that highlight my experience across business intelligence, data analytics, cloud computing, machine learning, and AI. Click on a project to learn more about the methods, analysis, and results.
+Selected work across AI engineering, cloud computing, machine learning, and business analytics.
 
-:::: {.grid}
+:::: {.grid .portfolio-projects}
 
-::: {.g-col-12 .g-col-md-4 .project-card}
+::: {.g-col-12 .g-col-md-6 .project-card}
 
-### Delivery Performance Analysis
+<div class="project-number">01</div>
 
-**Business Intelligence & Operations Analytics**
+<div class="project-category">AI Engineering</div>
 
-Analyzed delivery operations from 2022–2025 to understand seasonal demand, truck capacity constraints, rescheduling patterns, and the relationship between temperature and operational performance.
+### SkinSense AI
 
-<div class="project-tools">
-Python • Pandas • NumPy • Matplotlib • Seaborn • Statistical Analysis • Correlation Analysis
+An end-to-end RAG-powered skincare assistant combining semantic search, vector databases, and large language models to generate context-grounded answers with source attribution.
+
+<div class="project-tags">
+<span>Python</span>
+<span>Gemini API</span>
+<span>ChromaDB</span>
+<span>FastAPI</span>
+<span>Streamlit</span>
+<span>RAG</span>
 </div>
 
-[View Project →](projects/delivery-analysis.qmd){.project-link}
+[Explore Project →](projects/rag-system.qmd){.project-link}
 
 :::
 
-::: {.g-col-12 .g-col-md-4 .project-card}
+::: {.g-col-12 .g-col-md-6 .project-card}
+
+<div class="project-number">02</div>
+
+<div class="project-category">Cloud Computing & Machine Learning</div>
+
+### Career Market Analytics
+
+A collaborative cloud analytics project analyzing 760 Data Scientist job postings using distributed data processing, skill gap analysis, and machine learning.
+
+<div class="project-tags">
+<span>AWS</span>
+<span>Amazon EC2</span>
+<span>PySpark</span>
+<span>Parquet</span>
+<span>K-Means</span>
+<span>Quarto</span>
+</div>
+
+[Explore Project →](projects/career-analytics.qmd){.project-link}
+
+:::
+
+::: {.g-col-12 .g-col-md-6 .project-card}
+
+<div class="project-number">03</div>
+
+<div class="project-category">Machine Learning & Market Analytics</div>
 
 ### Airbnb Rentals in Zurich
 
-**Machine Learning & Market Analytics**
+Analyzed 2,534 Airbnb listings using statistical modeling, natural language processing, and clustering to explore pricing, host behavior, and market segmentation.
 
-Analyzed 2,534 Airbnb listings across Zurich using statistical modeling, machine learning, NLP, and clustering to explore pricing, host behavior, and distinct market segments.
-
-<div class="project-tools">
-Python • Pandas • NumPy • Scikit-learn • Statsmodels • DistilBERT • K-Means • NLP
+<div class="project-tags">
+<span>Python</span>
+<span>Scikit-learn</span>
+<span>Statsmodels</span>
+<span>DistilBERT</span>
+<span>NLP</span>
 </div>
 
-[View Project →](projects/airbnb-zurich.qmd){.project-link}
+[Explore Project →](projects/airbnb-zurich.qmd){.project-link}
 
 :::
 
-::: {.g-col-12 .g-col-md-4 .project-card}
+::: {.g-col-12 .g-col-md-6 .project-card}
 
-### SkinSense AI | Retrieval-Augmented Generation (RAG)
+<div class="project-number">04</div>
 
-**AI Engineering**
+<div class="project-category">Business Intelligence & Operations</div>
 
-An end-to-end AI-powered skincare assistant leveraging semantic search, vector databases, and large language models to deliver context-grounded answers with source attribution through an interactive chatbot.
+### Delivery Performance Analysis
 
-<div class="project-tools">
-Python • FastAPI • Gemini API • ChromaDB • Streamlit • RAG • NLP
+Analyzed delivery operations from 2022–2025 to identify seasonal demand patterns, truck capacity constraints, and factors influencing operational performance.
+
+<div class="project-tags">
+<span>Python</span>
+<span>Pandas</span>
+<span>NumPy</span>
+<span>Matplotlib</span>
+<span>Statistical Analysis</span>
 </div>
 
-[View Project →](projects/rag-system.qmd){.project-link}
-
-:::
-
-::: {.g-col-12 .g-col-md-4 .project-card}
-
-### Data Science Career Market Analytics
-
-**Cloud Computing & Machine Learning**
-
-Collaborative graduate project analyzing 760 Data Scientist job postings using AWS, PySpark, exploratory data analysis, skill gap assessment, and K-Means clustering to identify labor market trends and develop actionable career recommendations.
-
-<div class="project-tools">
-AWS • Amazon EC2 • Python • PySpark • Apache Spark • Parquet • Scikit-learn • K-Means • Quarto
-</div>
-
-[View Project →](projects/career-analytics.qmd){.project-link}
+[Explore Project →](projects/delivery-analysis.qmd){.project-link}
 
 :::
 
