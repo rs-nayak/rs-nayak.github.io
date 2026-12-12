@@ -1,236 +1,5 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About Me",
-    "section": "",
-    "text": "Exploring |"
-  },
-  {
-    "objectID": "about.html#a-little-about-me",
-    "href": "about.html#a-little-about-me",
-    "title": "About Me",
-    "section": "A Little About Me",
-    "text": "A Little About Me\nI’m a graduate student studying analytics at Boston University with a background in cognitive science and computer science. I’ve always been interested in understanding how things work, especially when it comes to the connection between people, technology, and data.\nThrough school and my professional experience, I’ve had the opportunity to work with real datasets and business problems across several industries, including EV charging and energy infrastructure, HVAC and building technology, sales, logistics and delivery operations, digital health and telehealth, short-term rentals, and the job market. These experiences have exposed me to different types of data and business questions, from analyzing sales and operational performance to exploring user behavior, customer needs, and market trends.\nI’ve found that I especially enjoy working through large or messy datasets, figuring out which patterns actually matter, and using what I find to answer practical business questions and support better decisions.\n\nEV Charging & Energy HVAC Manufacturing Sales Logistics & Delivery Digital Health & Telehealth Job Market Analytics"
-  },
-  {
-    "objectID": "about.html#my-interests",
-    "href": "about.html#my-interests",
-    "title": "About Me",
-    "section": "My Interests",
-    "text": "My Interests\n\nData Analytics Business Intelligence Machine Learning AI & LLMs Data Visualization Operations Analytics Process Improvement\n\nI’m especially interested in the point where technical analysis meets real business decisions. I enjoy exploring why performance changes, identifying patterns that are not immediately obvious, and thinking about how data can be used to improve operations, strategy, and decision-making.\nMore recently, I’ve also been interested in how AI tools such as large language models and retrieval systems can be incorporated into practical applications. As I continue learning, I’m interested in building experience across both traditional analytics and newer AI-driven technologies."
-  },
-  {
-    "objectID": "about.html#career-goals",
-    "href": "about.html#career-goals",
-    "title": "About Me",
-    "section": "Career Goals",
-    "text": "Career Goals\nAs I continue building my experience, I hope to pursue roles in data analytics, business intelligence, and related areas where I can work with real business problems from beginning to end.\nI’m particularly interested in opportunities where I can combine technical analysis with business context, whether that means investigating performance trends, building dashboards and analytical tools, developing data-driven recommendations, or working with emerging technologies."
-  },
-  {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
-    "section": "",
-    "text": "Here are a few projects that highlight my experience across business intelligence, data analytics, cloud computing, machine learning, and AI. Click on a project to learn more about the methods, analysis, and results.\n\n\nDelivery Performance Analysis\nBusiness Intelligence & Operations Analytics\nAnalyzed delivery operations from 2022–2025 to understand seasonal demand, truck capacity constraints, rescheduling patterns, and the relationship between temperature and operational performance.\n\nPython • Pandas • NumPy • Matplotlib • Seaborn • Statistical Analysis • Correlation Analysis\n\nView Project →\n\n\nAirbnb Rentals in Zurich\nMachine Learning & Market Analytics\nAnalyzed 2,534 Airbnb listings across Zurich using statistical modeling, machine learning, NLP, and clustering to explore pricing, host behavior, and distinct market segments.\n\nPython • Pandas • NumPy • Scikit-learn • Statsmodels • DistilBERT • K-Means • NLP\n\nView Project →\n\n\nSkinSense AI | Retrieval-Augmented Generation (RAG)\nAI Engineering\nAn end-to-end AI-powered skincare assistant leveraging semantic search, vector databases, and large language models to deliver context-grounded answers with source attribution through an interactive chatbot.\n\nPython • FastAPI • Gemini API • ChromaDB • Streamlit • RAG • NLP\n\nView Project →\n\n\nData Science Career Market Analytics\nCloud Computing & Machine Learning\nCollaborative graduate project analyzing 760 Data Scientist job postings using AWS, PySpark, exploratory data analysis, skill gap assessment, and K-Means clustering to identify labor market trends and develop actionable career recommendations.\n\nAWS • Amazon EC2 • Python • PySpark • Apache Spark • Parquet • Scikit-learn • K-Means • Quarto\n\nView Project →"
-  },
-  {
-    "objectID": "projects/airbnb-zurich.html",
-    "href": "projects/airbnb-zurich.html",
-    "title": "Airbnb Rentals in Zurich",
-    "section": "",
-    "text": "← Back to Projects\nMachine Learning & Analytics Project | Boston University"
-  },
-  {
-    "objectID": "projects/airbnb-zurich.html#project-overview",
-    "href": "projects/airbnb-zurich.html#project-overview",
-    "title": "Airbnb Rentals in Zurich",
-    "section": "Project Overview",
-    "text": "Project Overview\nFor this team project, we analyzed 2,534 Airbnb listings across Zurich to explore the city’s short-term rental market and understand how different listing, location, host, and review characteristics relate to price and other outcomes.\nRather than using one model to answer a single question, we applied several analytical and machine learning techniques to the same dataset. These included exploratory data analysis, multiple regression, K-nearest neighbors, a classification tree, a DistilBERT transformer model, and K-means clustering."
-  },
-  {
-    "objectID": "projects/airbnb-zurich.html#project-questions",
-    "href": "projects/airbnb-zurich.html#project-questions",
-    "title": "Airbnb Rentals in Zurich",
-    "section": "Project Questions",
-    "text": "Project Questions\nOur analysis focused on several different questions:\n\nHow do Airbnb listings differ across Zurich’s districts?\nWhich listing characteristics are associated with price?\nCan listing characteristics predict whether an Airbnb has a workspace?\nWhich factors help predict how quickly a host responds?\nCan listing text be used to classify properties into different price ranges?\nCan listings be grouped into meaningful market segments based on their characteristics?"
-  },
-  {
-    "objectID": "projects/airbnb-zurich.html#data-preparation",
-    "href": "projects/airbnb-zurich.html#data-preparation",
-    "title": "Airbnb Rentals in Zurich",
-    "section": "Data Preparation",
-    "text": "Data Preparation\nThe original dataset contained 2,534 listings and 75 variables. Before modeling, we cleaned the data by addressing missing values, removing irrelevant variables, and preparing features differently depending on the analysis being performed.\nFor the regression analysis, this also included creating new variables such as host tenure, converting bathroom information into a numerical variable, handling a price outlier, filling missing values with appropriate median or mode values, and creating dummy variables for categorical features."
-  },
-  {
-    "objectID": "projects/airbnb-zurich.html#multiple-regression-understanding-price",
-    "href": "projects/airbnb-zurich.html#multiple-regression-understanding-price",
-    "title": "Airbnb Rentals in Zurich",
-    "section": "Multiple Regression: Understanding Price",
-    "text": "Multiple Regression: Understanding Price\nOne part of the project focused on identifying which listing characteristics were associated with Airbnb prices.\nWe considered variables related to property size and type, location, availability, minimum stay requirements, host characteristics, reviews, and booking behavior. Backward elimination was then used to refine the regression model.\n\nThe final regression model was statistically significant and had an R² of 0.476, meaning the model explained approximately 47.6% of the variation in price within the modeling data.\nWhen evaluated separately on validation data, the model achieved:\n\nR²: 0.506\nRMSE: 96.30\nMAE: 67.07\nMAPE: 51.48\n\nOverall, the model showed moderate predictive performance. It captured a meaningful portion of the variation in Airbnb prices, while also showing that other factors affecting price were not fully represented by the available variables."
-  },
-  {
-    "objectID": "projects/airbnb-zurich.html#classification-models",
-    "href": "projects/airbnb-zurich.html#classification-models",
-    "title": "Airbnb Rentals in Zurich",
-    "section": "Classification Models",
-    "text": "Classification Models\nWe also explored whether listing and host characteristics could be used to predict different types of behavior.\n\nK-Nearest Neighbors\nThe K-nearest neighbors model was used to predict whether a listing included a workspace. The target was created from the amenities information, and the model used ten numerical predictors related to price, property size, geography, demand, and host scale.\nThe final KNN model provided some predictive improvement over the majority-class baseline, although the improvement was modest. It performed better at identifying listings that had a workspace than listings that did not.\n\n\nClassification Tree\nA classification tree was used to predict host response time using host behavior, listing characteristics, demand, and review information.\nThe tree achieved 73.9% test accuracy compared with a 61.9% baseline, representing approximately a 12 percentage-point improvement.\nTwo variables were especially important: host acceptance rate and host response rate. Together, they accounted for more than 75% of the model’s feature importance, suggesting that existing host behavior was particularly useful for predicting response time."
-  },
-  {
-    "objectID": "projects/airbnb-zurich.html#distilbert-using-listing-text",
-    "href": "projects/airbnb-zurich.html#distilbert-using-listing-text",
-    "title": "Airbnb Rentals in Zurich",
-    "section": "DistilBERT: Using Listing Text",
-    "text": "DistilBERT: Using Listing Text\nTo explore unstructured text data, we used DistilBERT, a pretrained transformer-based NLP model, to classify listings into four price quartiles.\nThe model combined text from listing descriptions, host information, and amenities into a single input. After cleaning and tokenizing the text, we fine-tuned DistilBERT to predict whether a listing belonged to price quartile Q1, Q2, Q3, or Q4.\n\nThe model reached its highest validation accuracy at approximately 52%.\nPerformance differed across price groups. The model performed particularly well in precision for the highest price quartile, but overall performance showed that text alone could not fully capture the factors that determine Airbnb pricing.\nOne important limitation was that the transformer only used textual information. Variables such as property size and other structured listing characteristics can be strong indicators of price but were not included in the text-based model.\nA possible improvement would be a hybrid approach that combines transformer outputs with structured numerical and categorical variables."
-  },
-  {
-    "objectID": "projects/airbnb-zurich.html#market-segmentation-with-k-means-clustering",
-    "href": "projects/airbnb-zurich.html#market-segmentation-with-k-means-clustering",
-    "title": "Airbnb Rentals in Zurich",
-    "section": "Market Segmentation with K-Means Clustering",
-    "text": "Market Segmentation with K-Means Clustering\nThe final part of the project used K-means clustering to identify groups of Airbnb listings with similar characteristics.\nThe clustering analysis used:\n\nPrice\nNumber of guests accommodated\nNumber of bathrooms\nAnnual availability\nNumber of reviews\nReview score\nPrice per person\nReview value relative to price\n\nAfter cleaning the data and handling outliers, the variables were standardized and the elbow method was used to determine an appropriate number of clusters.\nFour distinct groups emerged:\n\nCluster 0: Mid-priced, well-rounded listings\nCluster 1: Expensive, larger listings\nCluster 2: Affordable, high-value listings\nCluster 3: Overpriced or inconsistent listings\n\n\nPrice Differences Between Clusters\n\nThe price distributions showed clear differences between the four groups.\nCluster 2 contained the lowest-priced listings, while Cluster 3 contained the highest-priced listings. Clusters 0 and 1 represented more moderate price ranges, although Cluster 0 showed greater variation."
-  },
-  {
-    "objectID": "projects/airbnb-zurich.html#price-vs.-customer-value",
-    "href": "projects/airbnb-zurich.html#price-vs.-customer-value",
-    "title": "Airbnb Rentals in Zurich",
-    "section": "Price vs. Customer Value",
-    "text": "Price vs. Customer Value\nPrice alone did not tell the entire story, so we also compared the clusters using a review-versus-price measure.\n\nCluster 2 had the highest average review-to-price score, meaning these listings provided strong guest ratings relative to their price.\nIn contrast, Cluster 3 had the lowest review-to-price score despite having the highest prices. This suggested that the higher prices within this segment were not necessarily matched by proportionally stronger guest ratings.\nInterestingly, review scores themselves were generally high across all four clusters. This meant that price and value relative to price were more useful for distinguishing the market segments than review scores alone."
-  },
-  {
-    "objectID": "projects/airbnb-zurich.html#key-findings",
-    "href": "projects/airbnb-zurich.html#key-findings",
-    "title": "Airbnb Rentals in Zurich",
-    "section": "Key Findings",
-    "text": "Key Findings\nLooking across the different parts of the project, several findings stood out:\n\nZurich’s Airbnb market varies considerably across districts and listing types.\nListing characteristics explained a meaningful, but incomplete, portion of variation in price.\nHost acceptance and response behavior were strong predictors of host response time.\nListing text contained useful information about price category, but text alone was not enough to accurately capture all of the factors affecting price.\nClustering revealed distinct market segments that were not as obvious from individual variables alone.\nThe lowest-priced cluster also provided the strongest review value relative to price, while the highest-priced cluster provided the weakest relative value."
-  },
-  {
-    "objectID": "projects/airbnb-zurich.html#real-world-applications",
-    "href": "projects/airbnb-zurich.html#real-world-applications",
-    "title": "Airbnb Rentals in Zurich",
-    "section": "Real-World Applications",
-    "text": "Real-World Applications\nUsing several models on the same dataset helped show how different analytical methods can answer different questions about the same market.\nThe results could potentially help:\n\nHosts better understand pricing and how their listings are positioned within the market.\nTravelers identify listings that provide stronger value relative to price.\nInvestors compare different types of properties and market segments.\nPlatforms improve recommendation and pricing tools by incorporating both structured listing information and unstructured text."
-  },
-  {
-    "objectID": "projects/airbnb-zurich.html#takeaway",
-    "href": "projects/airbnb-zurich.html#takeaway",
-    "title": "Airbnb Rentals in Zurich",
-    "section": "Takeaway",
-    "text": "Takeaway\nThe biggest takeaway from this project was that there was no single model that explained the entire Airbnb market. Regression helped us investigate price, classification models explored listing and host behavior, the transformer allowed us to work with unstructured text, and clustering revealed broader market segments.\nWorking with several approaches on the same dataset also showed me how important it is to choose a method based on the question being asked rather than simply applying the most complex model available.\n← Back to Projects"
-  },
-  {
-    "objectID": "projects/rag-system.html",
-    "href": "projects/rag-system.html",
-    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
-    "section": "",
-    "text": "← Back to Projects\nAI Engineering Project | The Build Fellowship, Open Avenues Foundation\nStatus: Completed Functional Prototype\nView GitHub Repository"
-  },
-  {
-    "objectID": "projects/rag-system.html#project-overview",
-    "href": "projects/rag-system.html#project-overview",
-    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
-    "section": "Project Overview",
-    "text": "Project Overview\nSkinSense AI is an end-to-end Retrieval-Augmented Generation (RAG) application designed to make skincare knowledge more accessible, traceable, and conversational.\nThe application allows users to ask natural-language questions about skincare routines, acne prevention, moisturizers, retinoids, and healthy skin habits.\nRather than relying solely on a large language model’s existing knowledge, SkinSense AI retrieves relevant information from a curated collection of skincare reference documents before generating a response.\nI developed a modular document ingestion and retrieval pipeline, integrated Google’s Gemini API and ChromaDB, and connected the AI system to an interactive Streamlit frontend through a FastAPI backend."
-  },
-  {
-    "objectID": "projects/rag-system.html#application-demo",
-    "href": "projects/rag-system.html#application-demo",
-    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
-    "section": "Application Demo",
-    "text": "Application Demo\nThe application provides a chat-style interface where users can submit skincare questions, receive context-grounded responses, and inspect the retrieved source references.\n\n\n\nSkinSense AI application demonstrating natural-language question answering and document-based retrieval.\n\n\nThe interface makes the underlying AI system accessible without requiring users to interact directly with the code, API, or vector database."
-  },
-  {
-    "objectID": "projects/rag-system.html#the-problem",
-    "href": "projects/rag-system.html#the-problem",
-    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
-    "section": "The Problem",
-    "text": "The Problem\nAlthough skincare information is widely available, finding relevant and reliable guidance can be challenging.\n\nFragmented information: Users often need to search across multiple articles and reference documents.\nLimited transparency: General-purpose AI chatbots may generate responses without identifying their supporting sources.\nAccessibility: Technical terminology and lengthy documents can make skincare information difficult to navigate.\n\nSkinSense AI addresses these challenges by combining semantic search, generative AI, and visible source references within a single application."
-  },
-  {
-    "objectID": "projects/rag-system.html#what-is-rag",
-    "href": "projects/rag-system.html#what-is-rag",
-    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
-    "section": "What is RAG?",
-    "text": "What is RAG?\nRetrieval-Augmented Generation combines information retrieval with a large language model to generate responses grounded in external knowledge.\nInstead of sending a question directly to the language model, the system first searches a knowledge base for relevant information. The retrieved context is then provided to the model alongside the user’s question.\nThis approach allows AI applications to incorporate domain-specific information without retraining the underlying language model."
-  },
-  {
-    "objectID": "projects/rag-system.html#system-architecture",
-    "href": "projects/rag-system.html#system-architecture",
-    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
-    "section": "System Architecture",
-    "text": "System Architecture\nThe application consists of two primary workflows: preparing the knowledge base and answering user questions.\n\n1. Document Ingestion Pipeline\nReference PDFs → Document Processing → Chunking → Embeddings → ChromaDB\n\nLoad and process skincare reference documents.\nDivide documents into overlapping text passages.\nGenerate embeddings that numerically represent the semantic meaning of each passage.\nStore embeddings, document content, and source metadata in ChromaDB.\n\n\n\n2. Retrieval and Generation Pipeline\nUser Question → Query Embedding → Semantic Search → Retrieved Context → Gemini LLM → Answer with Sources\n\nConvert the user’s question into an embedding.\nPerform vector similarity search against the knowledge base.\nRetrieve the four most relevant passages by default.\nProvide the retrieved context and question to the language model.\nGenerate a context-grounded response and display retrieved source references."
-  },
-  {
-    "objectID": "projects/rag-system.html#knowledge-base-and-retrieval-strategy",
-    "href": "projects/rag-system.html#knowledge-base-and-retrieval-strategy",
-    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
-    "section": "Knowledge Base and Retrieval Strategy",
-    "text": "Knowledge Base and Retrieval Strategy\nThe knowledge base consists of seven focused skincare reference documents covering acne prevention, acne treatment, healthy skincare habits, moisturizers, retinoids, and skincare routines.\n\n\n\nComponent\nConfiguration\n\n\n\n\nReference documents\n7 skincare PDFs\n\n\nIndexed passages\n49 chunks\n\n\nChunk size\n1,250 characters\n\n\nChunk overlap\n50 characters\n\n\nDefault retrieval\nTop 4 relevant chunks\n\n\nVector database\nChromaDB\n\n\nAI provider\nGoogle Gemini\n\n\nBackend\nFastAPI\n\n\nFrontend\nStreamlit\n\n\n\nI experimented with document chunking and retrieval configurations to understand how different parameters influence the information provided to the language model.\nLarger chunks were selected to preserve more contextual information, while overlapping text helps retain continuity between adjacent passages.\nSemantic search allows the application to retrieve information based on meaning rather than relying exclusively on exact keyword matches."
-  },
-  {
-    "objectID": "projects/rag-system.html#technical-implementation",
-    "href": "projects/rag-system.html#technical-implementation",
-    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
-    "section": "Technical Implementation",
-    "text": "Technical Implementation\n\nModular RAG Pipeline\nI developed a modular Python pipeline that separates the core responsibilities of the application:\n\nDocument loading and processing.\nText chunking.\nEmbedding generation.\nVector storage.\nSemantic retrieval.\nPrompt construction and response generation.\n\nThis architecture makes individual components easier to test, maintain, and modify independently.\n\n\nFastAPI Backend\nI developed a REST API backend to connect the retrieval and generation pipeline with the user interface.\nThe backend includes three primary endpoints:\n\n\n\n\n\n\n\nEndpoint\nFunction\n\n\n\n\n/ask\nProcesses questions and returns generated answers with retrieved sources\n\n\n/ingest\nProcesses documents and adds them to the knowledge base\n\n\n/health\nReports application, provider, and vector index status\n\n\n\nSeparating the backend from the frontend allows the underlying AI pipeline to operate independently of the user interface.\n\n\nStreamlit Frontend\nI developed an interactive Streamlit chatbot that communicates with the FastAPI backend.\nThe interface allows users to:\n\nSubmit natural-language skincare questions.\nReceive AI-generated responses based on retrieved context.\nExpand and inspect retrieved source references.\nInteract with the application without accessing the underlying technical infrastructure."
-  },
-  {
-    "objectID": "projects/rag-system.html#example-use-cases",
-    "href": "projects/rag-system.html#example-use-cases",
-    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
-    "section": "Example Use Cases",
-    "text": "Example Use Cases\nSkinSense AI supports questions such as:\n\nWhat are some common skincare habits that can worsen acne, and how can I avoid them?\nI’m in my 20s with oily skin. Can you recommend a morning skincare routine?\nWhat is the difference between retinol and retinoids, and which should a beginner consider?\nWhy is moisturizing important for acne-prone skin?\n\nThese examples demonstrate how users can interact with domain-specific knowledge through everyday language rather than manually searching individual documents.\nThe application is intended for educational purposes and is not designed to diagnose skin conditions or replace professional medical advice."
-  },
-  {
-    "objectID": "projects/rag-system.html#key-outcomes",
-    "href": "projects/rag-system.html#key-outcomes",
-    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
-    "section": "Key Outcomes",
-    "text": "Key Outcomes\nThrough this project, I developed a functional end-to-end AI application that:\n\nTransforms seven unstructured PDF documents into a searchable knowledge base containing 49 indexed passages.\nUses embeddings and vector similarity search to retrieve relevant information.\nIntegrates retrieved context with a large language model to generate responses.\nPreserves document metadata to provide source visibility.\nConnects a modular Python backend with an interactive frontend through REST APIs.\n\nThe project demonstrates the practical application of generative AI, semantic search, vector databases, API development, and full-stack AI application engineering."
-  },
-  {
-    "objectID": "projects/rag-system.html#challenges-and-technical-decisions",
-    "href": "projects/rag-system.html#challenges-and-technical-decisions",
-    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
-    "section": "Challenges and Technical Decisions",
-    "text": "Challenges and Technical Decisions\nOne of the most important challenges in developing a RAG application is ensuring that the language model receives relevant and sufficiently detailed context.\nDuring development, I explored several technical considerations:\n\nChunking strategy: Balancing passage size with contextual completeness.\nRetrieval configuration: Determining how many relevant passages to retrieve for each question.\nSource attribution: Preserving document metadata throughout the retrieval pipeline.\nPrompt engineering: Structuring retrieved information to support context-grounded responses.\nSystem architecture: Separating backend functionality from the frontend to improve maintainability.\n\nThese decisions reinforced that the effectiveness of an AI application depends not only on the language model, but also on the quality of the data, retrieval strategy, and surrounding system architecture."
-  },
-  {
-    "objectID": "projects/rag-system.html#current-limitations",
-    "href": "projects/rag-system.html#current-limitations",
-    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
-    "section": "Current Limitations",
-    "text": "Current Limitations\nAlthough SkinSense AI is a functional prototype, several opportunities remain for improvement.\n\nThe knowledge base is currently limited to seven reference documents.\nEach question is processed independently without persistent conversational memory.\nSome generated responses may be incomplete due to generation limits.\nFormal benchmarking of retrieval relevance, answer accuracy, completeness, and response time remains a future step.\nThe application currently runs locally rather than through a publicly hosted deployment."
-  },
-  {
-    "objectID": "projects/rag-system.html#future-enhancements",
-    "href": "projects/rag-system.html#future-enhancements",
-    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
-    "section": "Future Enhancements",
-    "text": "Future Enhancements\nFuture development opportunities include:\n\nExpanding the knowledge base with additional reviewed skincare resources.\nIntroducing conversational memory to support contextual follow-up questions.\nDeveloping an evaluation framework to measure retrieval quality, answer accuracy, and response latency.\nImproving response completeness and generation reliability.\nDeploying the frontend and backend to make the application publicly accessible."
-  },
-  {
-    "objectID": "projects/rag-system.html#what-i-learned",
-    "href": "projects/rag-system.html#what-i-learned",
-    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
-    "section": "What I Learned",
-    "text": "What I Learned\nThis project expanded my experience beyond traditional data analytics into applied AI engineering and full-stack AI application development.\nI gained hands-on experience with document processing, embeddings, vector databases, semantic search, large language model integration, REST API development, and interactive application design.\nMore importantly, I developed a deeper understanding of how individual AI components work together to create a functional product.\nBuilding a reliable AI application requires thoughtful decisions about data preparation, retrieval, system architecture, response generation, and the overall user experience."
-  },
-  {
-    "objectID": "projects/rag-system.html#running-the-application",
-    "href": "projects/rag-system.html#running-the-application",
-    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
-    "section": "Running the Application",
-    "text": "Running the Application\nThe application can be run locally using Git, Python 3.11+, uv, and a Gemini API key.\n\nStep 1: Clone the repository\ngit clone -b student-starter https://github.com/rs-nayak/oaf-rag-build-project.git\ncd oaf-rag-build-project\nuv sync\n\n\nStep 2: Configure the environment\ncp .env.example .env\nAdd your Gemini API key to the .env file and configure the language model and embedding provider settings.\n\n\nStep 3: Initialize the knowledge base\nuv run python scripts/ingest.py --path data/skincare_ingredients --chunk-size 1250 --chunk-overlap 50\n\n\nStep 4: Start the FastAPI backend\nuv run uvicorn rag.api.main:app --reload\n\n\nStep 5: Launch the Streamlit frontend\nOpen a separate terminal and run:\nuv run streamlit run frontend.py\nOpen http://localhost:8501 or the local URL displayed in the terminal."
-  },
-  {
-    "objectID": "projects/rag-system.html#project-repository",
-    "href": "projects/rag-system.html#project-repository",
-    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
-    "section": "Project Repository",
-    "text": "Project Repository\nThe source code, technical implementation, and project structure are available on GitHub.\nView SkinSense AI on GitHub\n\n← Back to Projects"
-  },
-  {
     "objectID": "contact.html",
     "href": "contact.html",
     "title": "Contact",
@@ -371,6 +140,230 @@
     "text": "Project Resources\nLive Analytics Website\nGitHub Repository\nData Preparation Documentation\n\n← Back to Projects"
   },
   {
+    "objectID": "projects/airbnb-zurich.html",
+    "href": "projects/airbnb-zurich.html",
+    "title": "Airbnb Rentals in Zurich",
+    "section": "",
+    "text": "← Back to Projects\nMachine Learning & Analytics Project | Boston University"
+  },
+  {
+    "objectID": "projects/airbnb-zurich.html#project-overview",
+    "href": "projects/airbnb-zurich.html#project-overview",
+    "title": "Airbnb Rentals in Zurich",
+    "section": "Project Overview",
+    "text": "Project Overview\nFor this team project, we analyzed 2,534 Airbnb listings across Zurich to explore the city’s short-term rental market and understand how different listing, location, host, and review characteristics relate to price and other outcomes.\nRather than using one model to answer a single question, we applied several analytical and machine learning techniques to the same dataset. These included exploratory data analysis, multiple regression, K-nearest neighbors, a classification tree, a DistilBERT transformer model, and K-means clustering."
+  },
+  {
+    "objectID": "projects/airbnb-zurich.html#project-questions",
+    "href": "projects/airbnb-zurich.html#project-questions",
+    "title": "Airbnb Rentals in Zurich",
+    "section": "Project Questions",
+    "text": "Project Questions\nOur analysis focused on several different questions:\n\nHow do Airbnb listings differ across Zurich’s districts?\nWhich listing characteristics are associated with price?\nCan listing characteristics predict whether an Airbnb has a workspace?\nWhich factors help predict how quickly a host responds?\nCan listing text be used to classify properties into different price ranges?\nCan listings be grouped into meaningful market segments based on their characteristics?"
+  },
+  {
+    "objectID": "projects/airbnb-zurich.html#data-preparation",
+    "href": "projects/airbnb-zurich.html#data-preparation",
+    "title": "Airbnb Rentals in Zurich",
+    "section": "Data Preparation",
+    "text": "Data Preparation\nThe original dataset contained 2,534 listings and 75 variables. Before modeling, we cleaned the data by addressing missing values, removing irrelevant variables, and preparing features differently depending on the analysis being performed.\nFor the regression analysis, this also included creating new variables such as host tenure, converting bathroom information into a numerical variable, handling a price outlier, filling missing values with appropriate median or mode values, and creating dummy variables for categorical features."
+  },
+  {
+    "objectID": "projects/airbnb-zurich.html#multiple-regression-understanding-price",
+    "href": "projects/airbnb-zurich.html#multiple-regression-understanding-price",
+    "title": "Airbnb Rentals in Zurich",
+    "section": "Multiple Regression: Understanding Price",
+    "text": "Multiple Regression: Understanding Price\nOne part of the project focused on identifying which listing characteristics were associated with Airbnb prices.\nWe considered variables related to property size and type, location, availability, minimum stay requirements, host characteristics, reviews, and booking behavior. Backward elimination was then used to refine the regression model.\n\nThe final regression model was statistically significant and had an R² of 0.476, meaning the model explained approximately 47.6% of the variation in price within the modeling data.\nWhen evaluated separately on validation data, the model achieved:\n\nR²: 0.506\nRMSE: 96.30\nMAE: 67.07\nMAPE: 51.48\n\nOverall, the model showed moderate predictive performance. It captured a meaningful portion of the variation in Airbnb prices, while also showing that other factors affecting price were not fully represented by the available variables."
+  },
+  {
+    "objectID": "projects/airbnb-zurich.html#classification-models",
+    "href": "projects/airbnb-zurich.html#classification-models",
+    "title": "Airbnb Rentals in Zurich",
+    "section": "Classification Models",
+    "text": "Classification Models\nWe also explored whether listing and host characteristics could be used to predict different types of behavior.\n\nK-Nearest Neighbors\nThe K-nearest neighbors model was used to predict whether a listing included a workspace. The target was created from the amenities information, and the model used ten numerical predictors related to price, property size, geography, demand, and host scale.\nThe final KNN model provided some predictive improvement over the majority-class baseline, although the improvement was modest. It performed better at identifying listings that had a workspace than listings that did not.\n\n\nClassification Tree\nA classification tree was used to predict host response time using host behavior, listing characteristics, demand, and review information.\nThe tree achieved 73.9% test accuracy compared with a 61.9% baseline, representing approximately a 12 percentage-point improvement.\nTwo variables were especially important: host acceptance rate and host response rate. Together, they accounted for more than 75% of the model’s feature importance, suggesting that existing host behavior was particularly useful for predicting response time."
+  },
+  {
+    "objectID": "projects/airbnb-zurich.html#distilbert-using-listing-text",
+    "href": "projects/airbnb-zurich.html#distilbert-using-listing-text",
+    "title": "Airbnb Rentals in Zurich",
+    "section": "DistilBERT: Using Listing Text",
+    "text": "DistilBERT: Using Listing Text\nTo explore unstructured text data, we used DistilBERT, a pretrained transformer-based NLP model, to classify listings into four price quartiles.\nThe model combined text from listing descriptions, host information, and amenities into a single input. After cleaning and tokenizing the text, we fine-tuned DistilBERT to predict whether a listing belonged to price quartile Q1, Q2, Q3, or Q4.\n\nThe model reached its highest validation accuracy at approximately 52%.\nPerformance differed across price groups. The model performed particularly well in precision for the highest price quartile, but overall performance showed that text alone could not fully capture the factors that determine Airbnb pricing.\nOne important limitation was that the transformer only used textual information. Variables such as property size and other structured listing characteristics can be strong indicators of price but were not included in the text-based model.\nA possible improvement would be a hybrid approach that combines transformer outputs with structured numerical and categorical variables."
+  },
+  {
+    "objectID": "projects/airbnb-zurich.html#market-segmentation-with-k-means-clustering",
+    "href": "projects/airbnb-zurich.html#market-segmentation-with-k-means-clustering",
+    "title": "Airbnb Rentals in Zurich",
+    "section": "Market Segmentation with K-Means Clustering",
+    "text": "Market Segmentation with K-Means Clustering\nThe final part of the project used K-means clustering to identify groups of Airbnb listings with similar characteristics.\nThe clustering analysis used:\n\nPrice\nNumber of guests accommodated\nNumber of bathrooms\nAnnual availability\nNumber of reviews\nReview score\nPrice per person\nReview value relative to price\n\nAfter cleaning the data and handling outliers, the variables were standardized and the elbow method was used to determine an appropriate number of clusters.\nFour distinct groups emerged:\n\nCluster 0: Mid-priced, well-rounded listings\nCluster 1: Expensive, larger listings\nCluster 2: Affordable, high-value listings\nCluster 3: Overpriced or inconsistent listings\n\n\nPrice Differences Between Clusters\n\nThe price distributions showed clear differences between the four groups.\nCluster 2 contained the lowest-priced listings, while Cluster 3 contained the highest-priced listings. Clusters 0 and 1 represented more moderate price ranges, although Cluster 0 showed greater variation."
+  },
+  {
+    "objectID": "projects/airbnb-zurich.html#price-vs.-customer-value",
+    "href": "projects/airbnb-zurich.html#price-vs.-customer-value",
+    "title": "Airbnb Rentals in Zurich",
+    "section": "Price vs. Customer Value",
+    "text": "Price vs. Customer Value\nPrice alone did not tell the entire story, so we also compared the clusters using a review-versus-price measure.\n\nCluster 2 had the highest average review-to-price score, meaning these listings provided strong guest ratings relative to their price.\nIn contrast, Cluster 3 had the lowest review-to-price score despite having the highest prices. This suggested that the higher prices within this segment were not necessarily matched by proportionally stronger guest ratings.\nInterestingly, review scores themselves were generally high across all four clusters. This meant that price and value relative to price were more useful for distinguishing the market segments than review scores alone."
+  },
+  {
+    "objectID": "projects/airbnb-zurich.html#key-findings",
+    "href": "projects/airbnb-zurich.html#key-findings",
+    "title": "Airbnb Rentals in Zurich",
+    "section": "Key Findings",
+    "text": "Key Findings\nLooking across the different parts of the project, several findings stood out:\n\nZurich’s Airbnb market varies considerably across districts and listing types.\nListing characteristics explained a meaningful, but incomplete, portion of variation in price.\nHost acceptance and response behavior were strong predictors of host response time.\nListing text contained useful information about price category, but text alone was not enough to accurately capture all of the factors affecting price.\nClustering revealed distinct market segments that were not as obvious from individual variables alone.\nThe lowest-priced cluster also provided the strongest review value relative to price, while the highest-priced cluster provided the weakest relative value."
+  },
+  {
+    "objectID": "projects/airbnb-zurich.html#real-world-applications",
+    "href": "projects/airbnb-zurich.html#real-world-applications",
+    "title": "Airbnb Rentals in Zurich",
+    "section": "Real-World Applications",
+    "text": "Real-World Applications\nUsing several models on the same dataset helped show how different analytical methods can answer different questions about the same market.\nThe results could potentially help:\n\nHosts better understand pricing and how their listings are positioned within the market.\nTravelers identify listings that provide stronger value relative to price.\nInvestors compare different types of properties and market segments.\nPlatforms improve recommendation and pricing tools by incorporating both structured listing information and unstructured text."
+  },
+  {
+    "objectID": "projects/airbnb-zurich.html#takeaway",
+    "href": "projects/airbnb-zurich.html#takeaway",
+    "title": "Airbnb Rentals in Zurich",
+    "section": "Takeaway",
+    "text": "Takeaway\nThe biggest takeaway from this project was that there was no single model that explained the entire Airbnb market. Regression helped us investigate price, classification models explored listing and host behavior, the transformer allowed us to work with unstructured text, and clustering revealed broader market segments.\nWorking with several approaches on the same dataset also showed me how important it is to choose a method based on the question being asked rather than simply applying the most complex model available.\n← Back to Projects"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "Exploring |"
+  },
+  {
+    "objectID": "about.html#a-little-about-me",
+    "href": "about.html#a-little-about-me",
+    "title": "About Me",
+    "section": "A Little About Me",
+    "text": "A Little About Me\nI’m a graduate student studying analytics at Boston University with a background in cognitive science and computer science. I’ve always been interested in understanding how things work, especially when it comes to the connection between people, technology, and data.\nThrough school and my professional experience, I’ve had the opportunity to work with real datasets and business problems across several industries, including EV charging and energy infrastructure, HVAC and building technology, sales, logistics and delivery operations, digital health and telehealth, short-term rentals, and the job market. These experiences have exposed me to different types of data and business questions, from analyzing sales and operational performance to exploring user behavior, customer needs, and market trends.\nI’ve found that I especially enjoy working through large or messy datasets, figuring out which patterns actually matter, and using what I find to answer practical business questions and support better decisions.\n\nEV Charging & Energy HVAC Manufacturing Sales Logistics & Delivery Digital Health & Telehealth Job Market Analytics"
+  },
+  {
+    "objectID": "about.html#my-interests",
+    "href": "about.html#my-interests",
+    "title": "About Me",
+    "section": "My Interests",
+    "text": "My Interests\n\nData Analytics Business Intelligence Machine Learning AI & LLMs Data Visualization Operations Analytics Process Improvement\n\nI’m especially interested in the point where technical analysis meets real business decisions. I enjoy exploring why performance changes, identifying patterns that are not immediately obvious, and thinking about how data can be used to improve operations, strategy, and decision-making.\nMore recently, I’ve also been interested in how AI tools such as large language models and retrieval systems can be incorporated into practical applications. As I continue learning, I’m interested in building experience across both traditional analytics and newer AI-driven technologies."
+  },
+  {
+    "objectID": "about.html#career-goals",
+    "href": "about.html#career-goals",
+    "title": "About Me",
+    "section": "Career Goals",
+    "text": "Career Goals\nAs I continue building my experience, I hope to pursue roles in data analytics, business intelligence, and related areas where I can work with real business problems from beginning to end.\nI’m particularly interested in opportunities where I can combine technical analysis with business context, whether that means investigating performance trends, building dashboards and analytical tools, developing data-driven recommendations, or working with emerging technologies."
+  },
+  {
+    "objectID": "projects/rag-system.html",
+    "href": "projects/rag-system.html",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "",
+    "text": "← Back to Projects\nAI Engineering Project | The Build Fellowship, Open Avenues Foundation\nStatus: Completed Functional Prototype\nView GitHub Repository"
+  },
+  {
+    "objectID": "projects/rag-system.html#project-overview",
+    "href": "projects/rag-system.html#project-overview",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "Project Overview",
+    "text": "Project Overview\nSkinSense AI is an end-to-end Retrieval-Augmented Generation (RAG) application designed to make skincare knowledge more accessible, traceable, and conversational.\nThe application allows users to ask natural-language questions about skincare routines, acne prevention, moisturizers, retinoids, and healthy skin habits.\nRather than relying solely on a large language model’s existing knowledge, SkinSense AI retrieves relevant information from a curated collection of skincare reference documents before generating a response.\nI developed a modular document ingestion and retrieval pipeline, integrated Google’s Gemini API and ChromaDB, and connected the AI system to an interactive Streamlit frontend through a FastAPI backend."
+  },
+  {
+    "objectID": "projects/rag-system.html#application-demo",
+    "href": "projects/rag-system.html#application-demo",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "Application Demo",
+    "text": "Application Demo\nThe application provides a chat-style interface where users can submit skincare questions, receive context-grounded responses, and inspect the retrieved source references.\n\n\n\nSkinSense AI application demonstrating natural-language question answering and document-based retrieval.\n\n\nThe interface makes the underlying AI system accessible without requiring users to interact directly with the code, API, or vector database."
+  },
+  {
+    "objectID": "projects/rag-system.html#the-problem",
+    "href": "projects/rag-system.html#the-problem",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "The Problem",
+    "text": "The Problem\nAlthough skincare information is widely available, finding relevant and reliable guidance can be challenging.\n\nFragmented information: Users often need to search across multiple articles and reference documents.\nLimited transparency: General-purpose AI chatbots may generate responses without identifying their supporting sources.\nAccessibility: Technical terminology and lengthy documents can make skincare information difficult to navigate.\n\nSkinSense AI addresses these challenges by combining semantic search, generative AI, and visible source references within a single application."
+  },
+  {
+    "objectID": "projects/rag-system.html#what-is-rag",
+    "href": "projects/rag-system.html#what-is-rag",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "What is RAG?",
+    "text": "What is RAG?\nRetrieval-Augmented Generation combines information retrieval with a large language model to generate responses grounded in external knowledge.\nInstead of sending a question directly to the language model, the system first searches a knowledge base for relevant information. The retrieved context is then provided to the model alongside the user’s question.\nThis approach allows AI applications to incorporate domain-specific information without retraining the underlying language model."
+  },
+  {
+    "objectID": "projects/rag-system.html#system-architecture",
+    "href": "projects/rag-system.html#system-architecture",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "System Architecture",
+    "text": "System Architecture\nThe application consists of two primary workflows: preparing the knowledge base and answering user questions.\n\n1. Document Ingestion Pipeline\nReference PDFs → Document Processing → Chunking → Embeddings → ChromaDB\n\nLoad and process skincare reference documents.\nDivide documents into overlapping text passages.\nGenerate embeddings that numerically represent the semantic meaning of each passage.\nStore embeddings, document content, and source metadata in ChromaDB.\n\n\n\n2. Retrieval and Generation Pipeline\nUser Question → Query Embedding → Semantic Search → Retrieved Context → Gemini LLM → Answer with Sources\n\nConvert the user’s question into an embedding.\nPerform vector similarity search against the knowledge base.\nRetrieve the four most relevant passages by default.\nProvide the retrieved context and question to the language model.\nGenerate a context-grounded response and display retrieved source references."
+  },
+  {
+    "objectID": "projects/rag-system.html#knowledge-base-and-retrieval-strategy",
+    "href": "projects/rag-system.html#knowledge-base-and-retrieval-strategy",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "Knowledge Base and Retrieval Strategy",
+    "text": "Knowledge Base and Retrieval Strategy\nThe knowledge base consists of seven focused skincare reference documents covering acne prevention, acne treatment, healthy skincare habits, moisturizers, retinoids, and skincare routines.\n\n\n\nComponent\nConfiguration\n\n\n\n\nReference documents\n7 skincare PDFs\n\n\nIndexed passages\n49 chunks\n\n\nChunk size\n1,250 characters\n\n\nChunk overlap\n50 characters\n\n\nDefault retrieval\nTop 4 relevant chunks\n\n\nVector database\nChromaDB\n\n\nAI provider\nGoogle Gemini\n\n\nBackend\nFastAPI\n\n\nFrontend\nStreamlit\n\n\n\nI experimented with document chunking and retrieval configurations to understand how different parameters influence the information provided to the language model.\nLarger chunks were selected to preserve more contextual information, while overlapping text helps retain continuity between adjacent passages.\nSemantic search allows the application to retrieve information based on meaning rather than relying exclusively on exact keyword matches."
+  },
+  {
+    "objectID": "projects/rag-system.html#technical-implementation",
+    "href": "projects/rag-system.html#technical-implementation",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "Technical Implementation",
+    "text": "Technical Implementation\n\nModular RAG Pipeline\nI developed a modular Python pipeline that separates the core responsibilities of the application:\n\nDocument loading and processing.\nText chunking.\nEmbedding generation.\nVector storage.\nSemantic retrieval.\nPrompt construction and response generation.\n\nThis architecture makes individual components easier to test, maintain, and modify independently.\n\n\nFastAPI Backend\nI developed a REST API backend to connect the retrieval and generation pipeline with the user interface.\nThe backend includes three primary endpoints:\n\n\n\n\n\n\n\nEndpoint\nFunction\n\n\n\n\n/ask\nProcesses questions and returns generated answers with retrieved sources\n\n\n/ingest\nProcesses documents and adds them to the knowledge base\n\n\n/health\nReports application, provider, and vector index status\n\n\n\nSeparating the backend from the frontend allows the underlying AI pipeline to operate independently of the user interface.\n\n\nStreamlit Frontend\nI developed an interactive Streamlit chatbot that communicates with the FastAPI backend.\nThe interface allows users to:\n\nSubmit natural-language skincare questions.\nReceive AI-generated responses based on retrieved context.\nExpand and inspect retrieved source references.\nInteract with the application without accessing the underlying technical infrastructure."
+  },
+  {
+    "objectID": "projects/rag-system.html#example-use-cases",
+    "href": "projects/rag-system.html#example-use-cases",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "Example Use Cases",
+    "text": "Example Use Cases\nSkinSense AI supports questions such as:\n\nWhat are some common skincare habits that can worsen acne, and how can I avoid them?\nI’m in my 20s with oily skin. Can you recommend a morning skincare routine?\nWhat is the difference between retinol and retinoids, and which should a beginner consider?\nWhy is moisturizing important for acne-prone skin?\n\nThese examples demonstrate how users can interact with domain-specific knowledge through everyday language rather than manually searching individual documents.\nThe application is intended for educational purposes and is not designed to diagnose skin conditions or replace professional medical advice."
+  },
+  {
+    "objectID": "projects/rag-system.html#key-outcomes",
+    "href": "projects/rag-system.html#key-outcomes",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "Key Outcomes",
+    "text": "Key Outcomes\nThrough this project, I developed a functional end-to-end AI application that:\n\nTransforms seven unstructured PDF documents into a searchable knowledge base containing 49 indexed passages.\nUses embeddings and vector similarity search to retrieve relevant information.\nIntegrates retrieved context with a large language model to generate responses.\nPreserves document metadata to provide source visibility.\nConnects a modular Python backend with an interactive frontend through REST APIs.\n\nThe project demonstrates the practical application of generative AI, semantic search, vector databases, API development, and full-stack AI application engineering."
+  },
+  {
+    "objectID": "projects/rag-system.html#challenges-and-technical-decisions",
+    "href": "projects/rag-system.html#challenges-and-technical-decisions",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "Challenges and Technical Decisions",
+    "text": "Challenges and Technical Decisions\nOne of the most important challenges in developing a RAG application is ensuring that the language model receives relevant and sufficiently detailed context.\nDuring development, I explored several technical considerations:\n\nChunking strategy: Balancing passage size with contextual completeness.\nRetrieval configuration: Determining how many relevant passages to retrieve for each question.\nSource attribution: Preserving document metadata throughout the retrieval pipeline.\nPrompt engineering: Structuring retrieved information to support context-grounded responses.\nSystem architecture: Separating backend functionality from the frontend to improve maintainability.\n\nThese decisions reinforced that the effectiveness of an AI application depends not only on the language model, but also on the quality of the data, retrieval strategy, and surrounding system architecture."
+  },
+  {
+    "objectID": "projects/rag-system.html#current-limitations",
+    "href": "projects/rag-system.html#current-limitations",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "Current Limitations",
+    "text": "Current Limitations\nAlthough SkinSense AI is a functional prototype, several opportunities remain for improvement.\n\nThe knowledge base is currently limited to seven reference documents.\nEach question is processed independently without persistent conversational memory.\nSome generated responses may be incomplete due to generation limits.\nFormal benchmarking of retrieval relevance, answer accuracy, completeness, and response time remains a future step.\nThe application currently runs locally rather than through a publicly hosted deployment."
+  },
+  {
+    "objectID": "projects/rag-system.html#future-enhancements",
+    "href": "projects/rag-system.html#future-enhancements",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "Future Enhancements",
+    "text": "Future Enhancements\nFuture development opportunities include:\n\nExpanding the knowledge base with additional reviewed skincare resources.\nIntroducing conversational memory to support contextual follow-up questions.\nDeveloping an evaluation framework to measure retrieval quality, answer accuracy, and response latency.\nImproving response completeness and generation reliability.\nDeploying the frontend and backend to make the application publicly accessible."
+  },
+  {
+    "objectID": "projects/rag-system.html#what-i-learned",
+    "href": "projects/rag-system.html#what-i-learned",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "What I Learned",
+    "text": "What I Learned\nThis project expanded my experience beyond traditional data analytics into applied AI engineering and full-stack AI application development.\nI gained hands-on experience with document processing, embeddings, vector databases, semantic search, large language model integration, REST API development, and interactive application design.\nMore importantly, I developed a deeper understanding of how individual AI components work together to create a functional product.\nBuilding a reliable AI application requires thoughtful decisions about data preparation, retrieval, system architecture, response generation, and the overall user experience."
+  },
+  {
+    "objectID": "projects/rag-system.html#running-the-application",
+    "href": "projects/rag-system.html#running-the-application",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "Running the Application",
+    "text": "Running the Application\nThe application can be run locally using Git, Python 3.11+, uv, and a Gemini API key.\n\nStep 1: Clone the repository\ngit clone -b student-starter https://github.com/rs-nayak/oaf-rag-build-project.git\ncd oaf-rag-build-project\nuv sync\n\n\nStep 2: Configure the environment\ncp .env.example .env\nAdd your Gemini API key to the .env file and configure the language model and embedding provider settings.\n\n\nStep 3: Initialize the knowledge base\nuv run python scripts/ingest.py --path data/skincare_ingredients --chunk-size 1250 --chunk-overlap 50\n\n\nStep 4: Start the FastAPI backend\nuv run uvicorn rag.api.main:app --reload\n\n\nStep 5: Launch the Streamlit frontend\nOpen a separate terminal and run:\nuv run streamlit run frontend.py\nOpen http://localhost:8501 or the local URL displayed in the terminal."
+  },
+  {
+    "objectID": "projects/rag-system.html#project-repository",
+    "href": "projects/rag-system.html#project-repository",
+    "title": "SkinSense AI | Retrieval-Augmented Generation (RAG)",
+    "section": "Project Repository",
+    "text": "Project Repository\nThe source code, technical implementation, and project structure are available on GitHub.\nView SkinSense AI on GitHub\n\n← Back to Projects"
+  },
+  {
     "objectID": "projects/delivery-analysis.html",
     "href": "projects/delivery-analysis.html",
     "title": "Delivery Performance Analysis",
@@ -446,5 +439,12 @@
     "title": "Delivery Performance Analysis",
     "section": "Takeaway",
     "text": "Takeaway\nThis project helped me see how an initial question about weather developed into a broader operational finding. Temperature showed some relationship with truck planning, but the larger issue was the mismatch between seasonal demand and available capacity.\nThe analysis ultimately shifted the focus from simply asking whether weather affects deliveries to identifying when capacity shortages occur and how historical demand patterns can be used to plan resources more effectively.\n← Back to Projects"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Here are a few projects that highlight my experience across business intelligence, data analytics, cloud computing, machine learning, and AI. Click on a project to learn more about the methods, analysis, and results.\n\n\nDelivery Performance Analysis\nBusiness Intelligence & Operations Analytics\nAnalyzed delivery operations from 2022–2025 to understand seasonal demand, truck capacity constraints, rescheduling patterns, and the relationship between temperature and operational performance.\n\nPython • Pandas • NumPy • Matplotlib • Seaborn • Statistical Analysis • Correlation Analysis\n\nView Project →\n\n\nAirbnb Rentals in Zurich\nMachine Learning & Market Analytics\nAnalyzed 2,534 Airbnb listings across Zurich using statistical modeling, machine learning, NLP, and clustering to explore pricing, host behavior, and distinct market segments.\n\nPython • Pandas • NumPy • Scikit-learn • Statsmodels • DistilBERT • K-Means • NLP\n\nView Project →\n\n\nSkinSense AI | Retrieval-Augmented Generation (RAG)\nAI Engineering\nAn end-to-end AI-powered skincare assistant leveraging semantic search, vector databases, and large language models to deliver context-grounded answers with source attribution through an interactive chatbot.\n\nPython • FastAPI • Gemini API • ChromaDB • Streamlit • RAG • NLP\n\nView Project →\n\n\nData Science Career Market Analytics\nCloud Computing & Machine Learning\nCollaborative graduate project analyzing 760 Data Scientist job postings using AWS, PySpark, exploratory data analysis, skill gap assessment, and K-Means clustering to identify labor market trends and develop actionable career recommendations.\n\nAWS • Amazon EC2 • Python • PySpark • Apache Spark • Parquet • Scikit-learn • K-Means • Quarto\n\nView Project →"
   }
 ]
